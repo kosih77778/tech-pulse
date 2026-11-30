@@ -1,24 +1,25 @@
 {
-  "updated_at": "2026-11-29 12:03 JST",
-  "updated_utc": "2026-11-29T03:03:55Z",
+  "updated_at": "2026-11-30 12:25 JST",
+  "updated_utc": "2026-11-30T03:25:38Z",
   "tabs": {
     "ai": [
       {
-        "title": "Does Task Framing Change How Claude Code Works? A Preliminary Study",
-        "url": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
-        "score": 924,
-        "comments": 359,
-        "hn_id": 50676390,
-        "published": "2026-11-28 10:37",
+        "title": "If you want failover to work well, use it often",
+        "url": "https://bencane.com/posts/2026-11-25-failover-often/",
+        "score": 318,
+        "comments": 83,
+        "hn_id": 50689816,
+        "published": "2026-11-29 17:02",
         "source": "Hacker News",
         "icon": "HN",
         "priority": 0,
-        "hotness": 68.2,
+        "hotness": 73.2,
         "hotness_reasons": [
-          "HN:924pts(超注目)",
-          "クロスソース:2社"
+          "HN:318pts(注目)",
+          "はてブ関連(12ブクマ)",
+          "クロスソース:5社"
         ],
-        "easy": "「Does Task Framing Change How Claude Code Works? A Preliminary Study」についてのニュースです。",
+        "easy": "「If you want failover to work well, use it often」についてのニュースです。",
         "why": "テック業界の動向を把握するために注目されています。",
         "glossary": [],
         "tags": [
@@ -27,38 +28,79 @@
         "impact": 50,
         "reactions": [
           {
-            "user": "seizethecheese",
-            "text": "Beyond sabotage, their ToS says plainly that building competing products is forbidden. I agree with such clauses \nfor reverse engineering, but this is egregiously anticompetitive for a productivity to",
+            "user": "trollbridge",
+            "text": "A thousand times, yes. I now do rolling reboots in my clusters, partly because I needed to get a lot better about keeping them patched.Once you trust your HA, you just take the server or service offli",
             "platform": "HN"
           },
           {
-            "user": "postalcoder",
-            "text": "In retrospect, it should be no surprise to us that Claude is sandbagging. Why? Because Anthropic wrote the paper on how to do it without getting detected:https:&#x2F;&#x2F;alignment.anthropic.com&#x2F",
+            "user": "BWStearns",
+            "text": "I think there&#x27;s a broader point here, which is if you want _anything_ to work well, use it often. Bugs spawn easier in rarely exercised code. One of the things I&#x27;ll often push at work is tha",
             "platform": "HN"
           },
           {
-            "user": "mapontosevenths",
-            "text": "I&#x27;ve been using Fable in an advisory role for some LLM experiments in conjunction with Astra. I just asked Fable about it, and it claimed not to be aware of any sabotage or intentionally weak adv",
+            "user": "romanhn",
+            "text": "I like the idea of injecting failover into the release process. Another similar approach is chaos engineering, where you intentionally introduce failures to validate your systems&#x27; reliability.Whe",
             "platform": "HN"
           }
         ]
       },
       {
-        "title": "Silently degrading the model's capabilities is sabotage",
-        "url": "https://twitter.com/TimSweeneyEpic/status/2126682647862862063",
-        "score": 678,
-        "comments": 279,
-        "hn_id": 50678901,
-        "published": "2026-11-28 15:55",
+        "title": "So you want to build a mainstream formally verifiable language",
+        "url": "https://danilafe.com/blog/verifiable_language/",
+        "score": 100,
+        "comments": 70,
+        "hn_id": 50687017,
+        "published": "2026-11-29 11:37",
+        "source": "Hacker News",
+        "icon": "HN",
+        "priority": 0,
+        "hotness": 63.2,
+        "hotness_reasons": [
+          "HN:100pts",
+          "はてブ関連(12ブクマ)",
+          "クロスソース:3社"
+        ],
+        "easy": "「So you want to build a mainstream formally verifiable language」についてのニュースです。",
+        "why": "テック業界の動向を把握するために注目されています。",
+        "glossary": [],
+        "tags": [
+          "ニュース"
+        ],
+        "impact": 50,
+        "reactions": [
+          {
+            "user": "nylonstrung",
+            "text": "We don&#x27;t need a new verifiable language, everyone trying to build new ones is suffering from NIH in my opinion.Lean is already an extremely powerful and performant FP whose capability is essentia",
+            "platform": "HN"
+          },
+          {
+            "user": "smj-edison",
+            "text": "I think there&#x27;s a pretty big conceptual difference between programming and math, which is that in programming we think about building up something over time by applying successive steps. In math ",
+            "platform": "HN"
+          },
+          {
+            "user": "tiffanyh",
+            "text": "I’m surprised SPARK programing language was never mentioned.https:&#x2F;&#x2F;en.wikipedia.org&#x2F;wiki&#x2F;SPARK_(programming_language)https:&#x2F;&#x2F;www.adacore.com&#x2F;languages&#x2F;spark",
+            "platform": "HN"
+          }
+        ]
+      },
+      {
+        "title": "Google Antigravity ACP using \"custom-agent\" consumes 4x quota per token",
+        "url": "https://github.com/google-antigravity/antigravity-cli/issues/1890",
+        "score": 615,
+        "comments": 299,
+        "hn_id": 50686688,
+        "published": "2026-11-29 10:46",
         "source": "Hacker News",
         "icon": "HN",
         "priority": 0,
         "hotness": 61.2,
         "hotness_reasons": [
-          "HN:678pts(超注目)",
+          "HN:615pts(超注目)",
           "クロスソース:2社"
         ],
-        "easy": "「Silently degrading the model's capabilities is sabotage」についてのニュースです。",
+        "easy": "「Google Antigravity ACP using \"custom-agent\" consumes 4x quota per token」についてのニュースです。",
         "why": "テック業界の動向を把握するために注目されています。",
         "glossary": [],
         "tags": [
@@ -67,39 +109,39 @@
         "impact": 50,
         "reactions": [
           {
-            "user": "Routine8502",
-            "text": "I agree with the responses to him, in that it&#x27;s also fraud. I paid for a certain product. Silently giving me a worse product is, literally, fraud. You would not accept this in any other industry.",
+            "user": "haellsigh",
+            "text": "Antigravity also returns HTTP 429 (Too Many Requests) everytime when you&#x27;re using a system prompt that they don&#x27;t like.I have verified this using requests that are identical except for a few",
             "platform": "HN"
           },
           {
-            "user": "827a",
-            "text": "In theory I agree, but in practice there&#x27;s very fine, gray lines between &quot;the model is bad at X&quot;, &quot;the model was made to be bad at X&quot;, and &quot;the model misrepresents its ca",
+            "user": "skywal_l",
+            "text": "This is intentional according to google: https:&#x2F;&#x2F;github.com&#x2F;google-antigravity&#x2F;antigravity-cli&#x2F;issues...",
             "platform": "HN"
           },
           {
-            "user": "matheusmoreira",
-            "text": "It&#x27;s crazy to me that people are actually saying otherwise. I mean, we all discussed this extensively here on HN when Fable first came out. I thought it was public knowledge.https:&#x2F;&#x2F;new",
+            "user": "polotics",
+            "text": "For me doing anything in any way adventurous with Gemini is a complete no-go: I cannot afford to lose my gmail and all the rest if Google decides they don&#x27;t like something I am doing.Google&#x27;",
             "platform": "HN"
           }
         ]
       },
       {
-        "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
-        "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
-        "summary": "Anthropic has been trying to address accusations that the company’s chatbot Claude is sabotaging certain types of work.",
-        "published": "2026-11-28 20:45",
-        "source": "TechCrunch AI",
-        "icon": "TC",
-        "priority": 1,
-        "freshness": 6.258484312777778,
+        "title": "Our 2027 Innovators Under 35 competition is now open",
+        "url": "https://www.technologyreview.com/2026/11/27/1149857/2027-innovators-under-35-competition-nominate/",
+        "summary": "Every year, the editors at MIT Technology Review select 35 of the world’s top young scientists, entrepreneurs, and inventors to honor as our newest class of Innovators Under 35. And starting today, our 2027 competition is officially open for nominations.&#160; We’re on the hunt for researchers and founders who are engineering solutions to some of&#8230;",
+        "published": "2026-11-27 10:48",
+        "source": "MIT Tech Review",
+        "icon": "MT",
+        "priority": 2,
+        "freshness": 64.55621334472222,
         "lang": "en",
-        "hotness": 60.5,
+        "hotness": 59.5,
         "hotness_reasons": [
-          "HN関連(172pts)",
-          "はてブ関連(30ブクマ)",
-          "クロスソース:8社"
+          "HN関連(357pts)",
+          "はてブ関連(12ブクマ)",
+          "クロスソース:3社"
         ],
-        "easy": "「Anthropic denies that Claude is ‘trained to sabotage work’」についてのニュースです。",
+        "easy": "「Our 2027 Innovators Under 35 competition is now open」についてのニュースです。",
         "why": "テック業界の動向を把握するために注目されています。",
         "glossary": [],
         "tags": [
@@ -109,21 +151,46 @@
         "reactions": []
       },
       {
-        "title": "Google's DeepCrossAttention achieves comparable model quality up to 3x faster",
-        "url": "https://research.google/blog/supercharging-transformer-residual-connections/",
-        "score": 601,
-        "comments": 206,
-        "hn_id": 50672565,
-        "published": "2026-11-27 23:06",
+        "title": "Whatever you do with AI, don’t use it to secretly record your dates",
+        "url": "https://techcrunch.com/2026/11/29/whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates/",
+        "summary": "A hedge fund manager was so obsessed with optimizing his pursuit of romance that he secretly recorded his dates.",
+        "published": "2026-11-29 21:29",
+        "source": "TechCrunch AI",
+        "icon": "TC",
+        "priority": 1,
+        "freshness": 5.877068450833334,
+        "lang": "en",
+        "hotness": 56.8,
+        "hotness_reasons": [
+          "HN関連(37pts)",
+          "はてブ関連(12ブクマ)",
+          "クロスソース:7社"
+        ],
+        "easy": "「Whatever you do with AI, don’t use it to secretly record your dates」についてのニュースです。",
+        "why": "テック業界の動向を把握するために注目されています。",
+        "glossary": [],
+        "tags": [
+          "ニュース"
+        ],
+        "impact": 50,
+        "reactions": []
+      },
+      {
+        "title": "Why I can't sell you a €1 email inbox",
+        "url": "https://www.jannis.io/why-i-cant-sell-you-a-eur1-email-inbox/",
+        "score": 697,
+        "comments": 327,
+        "hn_id": 50690685,
+        "published": "2026-11-29 18:35",
         "source": "Hacker News",
         "icon": "HN",
         "priority": 0,
         "hotness": 53.2,
         "hotness_reasons": [
-          "HN:601pts(超注目)",
+          "HN:697pts(超注目)",
           "クロスソース:1社"
         ],
-        "easy": "「Google's DeepCrossAttention achieves comparable model quality up to 3x faster」についてのニュースです。",
+        "easy": "「Why I can't sell you a €1 email inbox」についてのニュースです。",
         "why": "テック業界の動向を把握するために注目されています。",
         "glossary": [],
         "tags": [
@@ -132,38 +199,38 @@
         "impact": 50,
         "reactions": [
           {
-            "user": "spankalee",
-            "text": "This week I&#x27;ve been wondering if I should cancel my Claude subscription because Gemini Neon is not obviously better or worse that Opus, and while I regularly use up my Claude subscription, I can&",
+            "user": "potato-peeler",
+            "text": "&gt; One of them is &quot;providers of publicly available electronic communications services&quot;You need a lawyer. Your interpretation may not be accurate, since email is not your primary service, b",
             "platform": "HN"
           },
           {
-            "user": "pollorollo",
-            "text": "Pet peeve of mine, but those shouldn&#x27;t be line graphs. They should be a bar graphs. There is no temporal relation or any other reason to connect those methods in that way.",
+            "user": "_paulc",
+            "text": "Try selling electronic hardware, similar requirement to register in all states for electronic waste handling even if you’re just selling a handful of hobby boards. Basically not worth the effort.[1] h",
             "platform": "HN"
           },
           {
-            "user": "amluto",
-            "text": "&gt; Depth-wise cross-attention (split Q&#x2F;K&#x2F;V): While standard transformer attention operates across tokens in a sequence, DCA applies attention across layers in depth. Each token queries a d",
+            "user": "rmoriz",
+            "text": "In Germany you also have to purchase a black box (SINA Box) to provide covered access to the government including police and security service (TKÜV, “Verordnung über die technische und organisatorisch",
             "platform": "HN"
           }
         ]
       },
       {
-        "title": "The Download: AI swamping open records, and firefighting for permafrost",
-        "url": "https://www.technologyreview.com/2026/11/25/1149808/the-download-ai-open-records-permafrost-fires/",
-        "summary": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. AI is straining America’s open records systems AI has intensified investors&#8217; interest in public records. Over the last few years, venture-backed startups have raised upwards of $100 million to collect data&#8230;",
-        "published": "2026-11-25 13:10",
-        "source": "MIT Tech Review",
-        "icon": "MT",
+        "title": "Meta Refused to Share Muse for Testing, UK Financial Watchdog Complains",
+        "url": "https://www.wired.com/story/meta-refused-to-share-muse-for-testing-uk-financial-watchdog-complains/",
+        "summary": "The FCA warned against “another force of attack” from agents after the company declined a request to work on joint testing ahead of rolling out its personal agent in the UK on Tuesday.",
+        "published": "2026-11-26 10:51",
+        "source": "WIRED AI",
+        "icon": "WD",
         "priority": 2,
-        "freshness": 85.84210279722222,
+        "freshness": 88.51172021666666,
         "lang": "en",
-        "hotness": 51.6,
+        "hotness": 49.5,
         "hotness_reasons": [
-          "HN関連(1155pts)",
-          "クロスソース:3社"
+          "HN関連(357pts)",
+          "クロスソース:6社"
         ],
-        "easy": "「The Download: AI swamping open records, and firefighting for permafrost」についてのニュースです。",
+        "easy": "「Meta Refused to Share Muse for Testing, UK Financial Watchdog Complains」についてのニュースです。",
         "why": "テック業界の動向を把握するために注目されています。",
         "glossary": [],
         "tags": [
@@ -173,85 +240,20 @@
         "reactions": []
       },
       {
-        "title": "Where scientists draw the line on AI agents",
-        "url": "https://huggingface.co/blog/allenai/where-scientists-draw-the-line-on-ai-agents",
-        "summary": "",
-        "published": "2026-11-25 18:52",
-        "source": "Hugging Face",
-        "icon": "HF",
-        "priority": 3,
-        "freshness": 80.12710314861111,
-        "lang": "en",
-        "hotness": 48.3,
-        "hotness_reasons": [
-          "HN関連(678pts)",
-          "クロスソース:9社"
-        ],
-        "easy": "「Where scientists draw the line on AI agents」についてのニュースです。",
-        "why": "テック業界の動向を把握するために注目されています。",
-        "glossary": [],
-        "tags": [
-          "ニュース"
-        ],
-        "impact": 50,
-        "reactions": []
-      },
-      {
-        "title": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims",
-        "url": "https://malspark.com/blog/malicious-gguf-models-hugging-face/",
-        "score": 271,
-        "comments": 88,
-        "hn_id": 50676752,
-        "published": "2026-11-28 11:57",
-        "source": "Hacker News",
-        "icon": "HN",
-        "priority": 0,
-        "hotness": 48.2,
-        "hotness_reasons": [
-          "HN:271pts",
-          "はてブ関連(30ブクマ)",
-          "クロスソース:1社"
-        ],
-        "easy": "「GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims」についてのニュースです。",
-        "why": "テック業界の動向を把握するために注目されています。",
-        "glossary": [],
-        "tags": [
-          "ニュース"
-        ],
-        "impact": 50,
-        "reactions": [
-          {
-            "user": "kodoman",
-            "text": "Glad I have a stupidly paranoid setup for llama-cpp where I run it in a vm only able to be connected to. not that this is the only possible issues and stuff like malicious models quantized models (IE ",
-            "platform": "HN"
-          },
-          {
-            "user": "msdz",
-            "text": "Downloading and executing gigabyte-sized blobs would’ve been unthinkable in the past. Combine that with the size&#x2F;popularity of a centralized, “trusted” (even thought it’s really not, it’s just us",
-            "platform": "HN"
-          },
-          {
-            "user": "mrob",
-            "text": "IMO, any system that was exploited by this was already insecure. It&#x27;s not exploiting bugs in the inference engine or attempting any kind of sandbox escape. Here the exploit was in the chat templa",
-            "platform": "HN"
-          }
-        ]
-      },
-      {
-        "title": "SaaS終焉論についに結論？　ITRアナリストが指摘する「SaaSとAIの関係」",
-        "url": "https://www.itmedia.co.jp/enterprise/articles/2611/29/news005.html",
-        "summary": "AIエージェントの台頭でSaaSは終わる――。こうした「SaaS終焉論」は、市場規模の予測に表れているのか。ITRがSaaSを含む国内のソフトウェア／クラウドサービス147市場を調べて示した、2029年度までの見通しとは。",
-        "published": "2026-11-28 23:00",
+        "title": "さくらインターネット、AIを月額固定料金で提供する「シンプルAI」発表　システムへの組み込み用途を想定",
+        "url": "https://www.itmedia.co.jp/news/article/2611/30/2000003548/",
+        "summary": "さくらインターネットは11月25日と26日の2日間、大規模イベント「SAKURA DEKIRU Conference 2026」を都内で開催。2日目の基調講演で、新サービスとして月額固定料金でAIを提供する「シンプルAI」を発表しました。",
+        "published": "2026-11-30 02:00",
         "source": "ITmedia AI+",
         "icon": "JP",
         "priority": 1,
-        "freshness": 4.00951335,
+        "freshness": 1.3563104688888887,
         "lang": "ja",
-        "hotness": 29.9,
+        "hotness": 44.9,
         "hotness_reasons": [
-          "クロスソース:1社"
+          "クロスソース:2社"
         ],
-        "easy": "「SaaS終焉論についに結論？　ITRアナリストが指摘する「SaaSとAIの関係」」についてのニュースです。",
+        "easy": "「さくらインターネット、AIを月額固定料金で提供する「シンプルAI」発表　システムへの組み込み用途を想定」についてのニュースです。",
         "why": "テック業界の動向を把握するために注目されています。",
         "glossary": [],
         "tags": [
@@ -261,41 +263,43 @@
         "reactions": []
       },
       {
-        "title": "『機動戦士ガンダムSEED FREEDOM ZERO』本予告映像公開、主題歌は西川貴教 with t.komuro＆EDはSee-Saw",
-        "url": "https://gigazine.net/news/20261128-gundam-seed-freedom-zero-trailer/",
-        "summary": "2027年1月15日(金)から劇場公開となる『機動戦士ガンダムSEED FREEDOM ZERO』の本予告映像がYouTubeで公開されました。2024年に公開された映画『機動戦士ガンダムSEED FREEDOM』につながる前日譚で、主題歌とエンディングテーマはそれぞれ前作に引き続き西川貴教 with t.komuroとSee-Sawが担当します。続きを読む...",
-        "published": "2026-11-28 11:46",
+        "title": "プログラミングの楽しみは失われた？　Claude Codeで変わるエンジニアの役割と生き残り方",
+        "url": "https://kn.itmedia.co.jp/kn/article/2611/30/2000003515/",
+        "summary": "2025年末を境にコーディングエージェントの実用性は大きく高まり、コードのほとんどをAIで生成する企業が増えた。若手エンジニアの採用を減らす企業もあり、エンジニアの仕事がなくなるのではと不安を覚える人もいるだろう。だが、アメリカのソフトウェア開発の求人数はClaude Codeの公開時点と比べて15％増加しているという。今、エンジニアの役割にどのような変化が生まれているのか。",
+        "published": "2026-11-29 22:00",
+        "source": "ITmedia AI+",
+        "icon": "JP",
+        "priority": 1,
+        "freshness": 5.36992158,
+        "lang": "ja",
+        "hotness": 44.9,
+        "hotness_reasons": [
+          "クロスソース:2社"
+        ],
+        "easy": "「プログラミングの楽しみは失われた？　Claude Codeで変わるエンジニアの役割と生き残り方」についてのニュースです。",
+        "why": "テック業界の動向を把握するために注目されています。",
+        "glossary": [],
+        "tags": [
+          "ニュース"
+        ],
+        "impact": 50,
+        "reactions": []
+      },
+      {
+        "title": "Claudeが特定のタスクを拒否・妨害しているとの指摘、Anthropicは「過剰な慎重さ」が原因で妨害しているわけではないと説明",
+        "url": "https://gigazine.net/news/20261130-claude-users-claim-ai-sabotaging-work/",
+        "summary": "AnthropicのAIチャットボットであるClaudeが、特定のタスクの実行を拒否したり、要求を間違えて実行したりするという苦情が一部のユーザーから上がっています。続きを読む...",
+        "published": "2026-11-30 03:19",
         "source": "GIGAZINE",
         "icon": "JP",
         "priority": 2,
-        "freshness": 15.242873321388888,
+        "freshness": 0.0535247875,
         "lang": "ja",
-        "hotness": 21.6,
+        "hotness": 41.6,
         "hotness_reasons": [
-          "クロスソース:1社"
+          "クロスソース:3社"
         ],
-        "easy": "「『機動戦士ガンダムSEED FREEDOM ZERO』本予告映像公開、主題歌は西川貴教 with t.komuro＆EDはSee-Saw」についてのニュースです。",
-        "why": "テック業界の動向を把握するために注目されています。",
-        "glossary": [],
-        "tags": [
-          "ニュース"
-        ],
-        "impact": 50,
-        "reactions": []
-      },
-      {
-        "title": "「Excel依存」から抜け出せない企業、抜け出した企業――AI時代に問われる業務の在り方",
-        "url": "https://atmarkit.itmedia.co.jp/ait/articles/2611/29/news002.html",
-        "summary": "多くの企業で日常業務に使われているExcel。一方、Excelに依存した業務の進め方やデータ管理が、DXやAI活用の障壁にもなることもあります。なぜ企業はExcelへの依存から抜け出せないのか。業務改革を進めた企業は、現場の反発や既存の業務慣行をどう乗り越えたのか。調査結果や企業事例から、その課題と解決の方向性を探ります。",
-        "published": "2026-11-28 23:00",
-        "source": "ITmedia AI+",
-        "icon": "JP",
-        "priority": 1,
-        "freshness": 4.00951335,
-        "lang": "ja",
-        "hotness": 19.9,
-        "hotness_reasons": [],
-        "easy": "「「Excel依存」から抜け出せない企業、抜け出した企業――AI時代に問われる業務の在り方」についてのニュースです。",
+        "easy": "「Claudeが特定のタスクを拒否・妨害しているとの指摘、Anthropicは「過剰な慎重さ」が原因で妨害しているわけではないと説明」についてのニュースです。",
         "why": "テック業界の動向を把握するために注目されています。",
         "glossary": [],
         "tags": [
@@ -307,21 +311,21 @@
     ],
     "devtools": [
       {
-        "title": "Vercel’s CEO thinks the next big AI speedup won’t come from smarter models",
-        "url": "https://thenewstack.io/vercel-workflow-sdk-harness/",
-        "summary": "Some of the biggest gains in AI performance over the past year have come from improvements to the harness, not\nThe post Vercel’s CEO thinks the next big AI speedup won’t come from smarter models appeared first on The New Stack.",
-        "published": "2026-11-27 16:50",
-        "source": "The New Stack",
-        "icon": "NS",
+        "title": "Anthropic Introduces Claude Ship to Review, Fix, and Approve Pull Requests by Policy",
+        "url": "https://www.infoq.com/news/2026/11/anthropic-claude-ship/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+        "summary": "Anthropic has introduced Claude Ship, a set of agents that can review GitHub pull requests, push fixes, and approve the changes a team's policy allows, on Claude Team and Enterprise plans. By Daniel Dominguez",
+        "published": "2026-11-28 10:08",
+        "source": "InfoQ",
+        "icon": "IQ",
         "priority": 1,
-        "freshness": 34.17505964472222,
+        "freshness": 41.23718741333334,
         "lang": "en",
-        "hotness": 46.9,
+        "hotness": 50.8,
         "hotness_reasons": [
-          "はてブ関連(26ブクマ)",
-          "クロスソース:7社"
+          "HN関連(278pts)",
+          "クロスソース:3社"
         ],
-        "easy": "「Vercel’s CEO thinks the next big AI speedup won’t come from smarter models」についてのニュースです。",
+        "easy": "「Anthropic Introduces Claude Ship to Review, Fix, and Approve Pull Requests by Policy」についてのニュースです。",
         "why": "テック業界の動向を把握するために注目されています。",
         "glossary": [],
         "tags": [
@@ -338,131 +342,15 @@
         "source": "GitHub Blog",
         "icon": "GH",
         "priority": 1,
-        "freshness": 107.01037935222223,
+        "freshness": 131.37105018583333,
         "lang": "en",
-        "hotness": 42.8,
+        "hotness": 47.7,
         "hotness_reasons": [
-          "HN関連(157pts)",
-          "クロスソース:3社"
+          "HN関連(56pts)",
+          "はてブ関連(46ブクマ)",
+          "クロスソース:4社"
         ],
         "easy": "「These are the gifts developers will actually want」についてのニュースです。",
-        "why": "テック業界の動向を把握するために注目されています。",
-        "glossary": [],
-        "tags": [
-          "ニュース"
-        ],
-        "impact": 50,
-        "reactions": []
-      },
-      {
-        "title": "1時間で作るPerlOS: Yet Another Perl Computer",
-        "url": "https://zenn.dev/takesako/articles/8623cbed6c1bb6",
-        "summary": "普段書いているC言語のプログラムで疑問に思ったことはないでしょうか？ #include で使われる標準ライブラリの実体は、どこにある？ main関数が呼ばれるまで、誰がどんなことをしている？ printf関数は、どうやって文字を画面に出している？ この記事では、組み込み用のPerl言語処理系「microperl」を自作OSに組み込み、起動するとPerlのシェルが使える「PerlOS」を作る手順を解説します。 最初はC言語で自作OSの数十行のコードを書いて、仮想環境QEMUを用いてシリアルコンソール経由で文字を表示できるところから始めます。printfが存在しないベアメタ...",
-        "published": "2026-11-27 23:32",
-        "source": "Zenn トレンド",
-        "icon": "ZN",
-        "priority": 1,
-        "freshness": 27.461872750277777,
-        "lang": "ja",
-        "hotness": 41.9,
-        "hotness_reasons": [
-          "HN関連(580pts)",
-          "はてブ関連(26ブクマ)"
-        ],
-        "easy": "「1時間で作るPerlOS: Yet Another Perl Computer」についてのニュースです。",
-        "why": "テック業界の動向を把握するために注目されています。",
-        "glossary": [],
-        "tags": [
-          "ニュース"
-        ],
-        "impact": 50,
-        "reactions": []
-      },
-      {
-        "title": "AWS Introduces Centralized Workforce Access to IAM Roles Across Accounts",
-        "url": "https://www.infoq.com/news/2026/11/aws-centralized-workforce-access/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-        "summary": "AWS recently introduced Account Access Manager to centrally assign workforce users and groups to existing IAM roles across an organization, preserving custom trust policies and ABAC configurations while improving individual identity attribution and auditability. By Renato Losio",
-        "published": "2026-11-28 07:57",
-        "source": "InfoQ",
-        "icon": "IQ",
-        "priority": 1,
-        "freshness": 19.05999225027778,
-        "lang": "en",
-        "hotness": 39.9,
-        "hotness_reasons": [
-          "クロスソース:6社"
-        ],
-        "easy": "「AWS Introduces Centralized Workforce Access to IAM Roles Across Accounts」についてのニュースです。",
-        "why": "テック業界の動向を把握するために注目されています。",
-        "glossary": [],
-        "tags": [
-          "ニュース"
-        ],
-        "impact": 50,
-        "reactions": []
-      },
-      {
-        "title": "Google Enhances its Open-Source MaxText Training Framework for Long-Context Training",
-        "url": "https://www.infoq.com/news/2026/11/google-long-context-training/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-        "summary": "To address the computational, memory, and communication bottlenecks of long-context training, Google has integrated four context-parallelism strategies into MaxText, its open-source JAX training framework, enabling LLM training with context lengths up to 14 million tokens on Cloud TPUs. By Sergio De Simone",
-        "published": "2026-11-28 16:00",
-        "source": "InfoQ",
-        "icon": "IQ",
-        "priority": 1,
-        "freshness": 11.009992250277778,
-        "lang": "en",
-        "hotness": 39.0,
-        "hotness_reasons": [
-          "HN関連(82pts)",
-          "クロスソース:2社"
-        ],
-        "easy": "「Google Enhances its Open-Source MaxText Training Framework for Long-Context Training」についてのニュースです。",
-        "why": "テック業界の動向を把握するために注目されています。",
-        "glossary": [],
-        "tags": [
-          "ニュース"
-        ],
-        "impact": 50,
-        "reactions": []
-      },
-      {
-        "title": "AWS Nitro Sandboxes give AI agents a place to run",
-        "url": "https://thenewstack.io/aws-nitro-sandboxes-agents/",
-        "summary": "A coding agent has written a script and wants to run it. The script may do exactly what the developer\nThe post AWS Nitro Sandboxes give AI agents a place to run appeared first on The New Stack.",
-        "published": "2026-11-27 19:16",
-        "source": "The New Stack",
-        "icon": "NS",
-        "priority": 1,
-        "freshness": 31.732004089166665,
-        "lang": "en",
-        "hotness": 36.9,
-        "hotness_reasons": [
-          "クロスソース:6社"
-        ],
-        "easy": "「AWS Nitro Sandboxes give AI agents a place to run」についてのニュースです。",
-        "why": "テック業界の動向を把握するために注目されています。",
-        "glossary": [],
-        "tags": [
-          "ニュース"
-        ],
-        "impact": 50,
-        "reactions": []
-      },
-      {
-        "title": "A year from now, VMware wants AI troubleshooting your private cloud",
-        "url": "https://thenewstack.io/vmware-private-cloud-kubernetes/",
-        "summary": "A developer who needs two containers to test a change or modification has a different problem from a platform engineer\nThe post A year from now, VMware wants AI troubleshooting your private cloud appeared first on The New Stack.",
-        "published": "2026-11-27 16:07",
-        "source": "The New Stack",
-        "icon": "NS",
-        "priority": 1,
-        "freshness": 34.8903374225,
-        "lang": "en",
-        "hotness": 36.9,
-        "hotness_reasons": [
-          "クロスソース:5社"
-        ],
-        "easy": "「A year from now, VMware wants AI troubleshooting your private cloud」についてのニュースです。",
         "why": "テック業界の動向を把握するために注目されています。",
         "glossary": [],
         "tags": [
@@ -479,12 +367,13 @@
         "source": "GitHub Blog",
         "icon": "GH",
         "priority": 1,
-        "freshness": 83.01037935222223,
+        "freshness": 107.37105018583334,
         "lang": "en",
-        "hotness": 35.2,
+        "hotness": 47.2,
         "hotness_reasons": [
-          "HN関連(6pts)",
-          "クロスソース:5社"
+          "HN関連(47pts)",
+          "はてブ関連(30ブクマ)",
+          "クロスソース:4社"
         ],
         "easy": "「Art of play in the age of AI」についてのニュースです。",
         "why": "テック業界の動向を把握するために注目されています。",
@@ -496,20 +385,21 @@
         "reactions": []
       },
       {
-        "title": "パスキーは最強で美しいよ、正しく実装すればね",
-        "url": "https://zenn.dev/kantacky/articles/b5a03eab70c7b1",
-        "summary": "近年、パスワード漏洩やフィッシングによる不正アクセス、さらには証券口座の乗っ取りといった認証にまつわるセキュリティ事件が後を絶ちません。こうしたニュースが出るたびに、「パスワードを使い回さないようにしよう」「SMS や認証アプリによる 2 段階認証を設定しよう」といった対策記事や呼びかけを目にします。 しかし、現在の攻撃手法はそれよりも一歩先を行っており、偽サイトを中継してリアルタイムに認証情報を奪う リアルタイムフィッシング（AiTM: Adversary-in-the-Middle 攻撃） の前では、従来の SMS や認証アプリを使った 2 段階認証すら突破されてしまいます。実際、金...",
-        "published": "2026-11-27 23:00",
-        "source": "Zenn トレンド",
-        "icon": "ZN",
+        "title": "Why giving AI agents more data can actually make them less reliable",
+        "url": "https://thenewstack.io/ai-agent-data-reliability/",
+        "summary": "There’s a common assumption in agent design: If the model can read everything, give it everything. Load the wiki, the\nThe post Why giving AI agents more data can actually make them less reliable appeared first on The New Stack.",
+        "published": "2026-11-29 15:00",
+        "source": "The New Stack",
+        "icon": "NS",
         "priority": 1,
-        "freshness": 27.9965949725,
-        "lang": "ja",
-        "hotness": 29.6,
+        "freshness": 12.370646935,
+        "lang": "en",
+        "hotness": 40.2,
         "hotness_reasons": [
-          "はてブ関連(177ブクマ)"
+          "HN関連(6pts)",
+          "クロスソース:11社"
         ],
-        "easy": "「パスキーは最強で美しいよ、正しく実装すればね」についてのニュースです。",
+        "easy": "「Why giving AI agents more data can actually make them less reliable」についてのニュースです。",
         "why": "テック業界の動向を把握するために注目されています。",
         "glossary": [],
         "tags": [
@@ -519,20 +409,153 @@
         "reactions": []
       },
       {
-        "title": "MCPに新機能「Skills over MCP」登場。ツールとの接続だけでなく使い方のスキルもMCP経由で提供",
-        "url": "https://www.publickey1.jp/blog/26/mcpskills_over_mcpmcp.html",
-        "summary": "AIエージェントと外部ツールを接続する業界標準となっているMCP（Model Context Protocol）に、新機能として「Skills over MCP」がβ版として追加されました。 Skills over MCPを利用することで、...",
-        "published": "2026-11-25 15:29",
-        "source": "Publickey",
-        "icon": "JP",
+        "title": "Pinecone Introduces Open Source Vector Search Extension for PostgreSQL",
+        "url": "https://www.infoq.com/news/2026/11/pinecone-postgresql-vector/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+        "summary": "Pinecone has announced pg_pinecone, an open source PostgreSQL extension that adds vector search to existing pgvector columns without requiring a Pinecone account. Its native engine uses an IVF index with RaBitQ quantization and applies filters during search rather than after candidate retrieval, addressing a limitation of pgvector's HNSW approach for selective queries. By Renato Losio",
+        "published": "2026-11-29 08:08",
+        "source": "InfoQ",
+        "icon": "IQ",
         "priority": 1,
-        "freshness": 83.52590615472222,
+        "freshness": 19.23718741333333,
+        "lang": "en",
+        "hotness": 39.9,
+        "hotness_reasons": [
+          "クロスソース:5社"
+        ],
+        "easy": "「Pinecone Introduces Open Source Vector Search Extension for PostgreSQL」についてのニュースです。",
+        "why": "テック業界の動向を把握するために注目されています。",
+        "glossary": [],
+        "tags": [
+          "ニュース"
+        ],
+        "impact": 50,
+        "reactions": []
+      },
+      {
+        "title": "Marmot, an Alternative Go Compiler",
+        "url": "https://marmot.gaurav.zip/",
+        "score": 100,
+        "comments": 26,
+        "hn_id": 50666051,
+        "published": "2026-11-27 12:18",
+        "source": "Hacker News",
+        "icon": "HN",
+        "priority": 0,
+        "hotness": 38.2,
+        "hotness_reasons": [
+          "HN:100pts",
+          "クロスソース:1社"
+        ],
+        "easy": "「Marmot, an Alternative Go Compiler」についてのニュースです。",
+        "why": "テック業界の動向を把握するために注目されています。",
+        "glossary": [],
+        "tags": [
+          "ニュース"
+        ],
+        "impact": 50,
+        "reactions": [
+          {
+            "user": "RamblingCTO",
+            "text": "Love the idea but it looks like pure claude output. Not sure I want to trust that tbh",
+            "platform": "HN"
+          },
+          {
+            "user": "rendaw",
+            "text": "&gt; Go, lowered to machine codeDoesn&#x27;t the go compiler produce machine code?",
+            "platform": "HN"
+          },
+          {
+            "user": "sva_",
+            "text": "For a moment I thought the produer of my rainjacket ventured into software... even the logo looks kind of similar.",
+            "platform": "HN"
+          }
+        ]
+      },
+      {
+        "title": "AWS Nitro Sandboxes give AI agents a place to run",
+        "url": "https://thenewstack.io/aws-nitro-sandboxes-agents/",
+        "summary": "A coding agent has written a script and wants to run it. The script may do exactly what the developer\nThe post AWS Nitro Sandboxes give AI agents a place to run appeared first on The New Stack.",
+        "published": "2026-11-27 19:16",
+        "source": "The New Stack",
+        "icon": "NS",
+        "priority": 1,
+        "freshness": 56.09259137944444,
+        "lang": "en",
+        "hotness": 37.7,
+        "hotness_reasons": [
+          "HN関連(56pts)",
+          "クロスソース:6社"
+        ],
+        "easy": "「AWS Nitro Sandboxes give AI agents a place to run」についてのニュースです。",
+        "why": "テック業界の動向を把握するために注目されています。",
+        "glossary": [],
+        "tags": [
+          "ニュース"
+        ],
+        "impact": 50,
+        "reactions": []
+      },
+      {
+        "title": "Claude Code の判断を育てる仕組み：確認に推奨を付けさせ、後で答え合わせする",
+        "url": "https://zenn.dev/activecore/articles/ai-ask-recommend-answer-check",
+        "summary": "AI に仕事を任せると、確認が増える。「この文を送っていいですか」「この変更を取り込んでいいですか」。1 つずつは正しい確認でも、数が増えると全部を読むのがつらくなる。私の手元では、ある 3 作業日 (私が仕事をした日で 3 日) に AI からの確認が 180 回あり、答えられたのは 97 回だった。 この記事で答える問いは 1 つ。AI が「聞くか、自分で進めるか」「何を勧めるか」を、もっと適切に決められるようにするには、何をすればよいか。確認の多さは、その判断がずれている事の表れだと考えた。 芯は 2 つだ。AI の確認には必ず「私ならこうする」という推奨を付けさせる。そして答えが...",
+        "published": "2026-11-28 12:38",
+        "source": "Zenn トレンド",
+        "icon": "ZN",
+        "priority": 1,
+        "freshness": 38.73460489916667,
         "lang": "ja",
-        "hotness": 27.9,
+        "hotness": 36.9,
         "hotness_reasons": [
           "クロスソース:2社"
         ],
-        "easy": "「MCPに新機能「Skills over MCP」登場。ツールとの接続だけでなく使い方のスキルもMCP経由で提供」についてのニュースです。",
+        "easy": "「Claude Code の判断を育てる仕組み：確認に推奨を付けさせ、後で答え合わせする」についてのニュースです。",
+        "why": "テック業界の動向を把握するために注目されています。",
+        "glossary": [],
+        "tags": [
+          "ニュース"
+        ],
+        "impact": 50,
+        "reactions": []
+      },
+      {
+        "title": "「火の海」を冷静にみよう！ Web から情報漏えいは 32.5 倍。急増したのは 2 つの手口で、対策は 5 つだけ",
+        "url": "https://qiita.com/songchong/items/f83aa0cb8edbfbeb2090?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+        "summary": "2026 年の 10〜11 月、情報漏えいのニュースが毎日のように続きました。Google トレンドで「情報漏洩」の検索インタレストは、10 月に 2024 年の月平均の 24.1 倍になりました。ニュースだけを見ると、日本中が「火の海」のように見えます。\nIT連携マップ編...",
+        "published": "2026-11-29 19:05",
+        "source": "Qiita 人気",
+        "icon": "QT",
+        "priority": 1,
+        "freshness": 8.275272050833333,
+        "lang": "ja",
+        "hotness": 26.9,
+        "hotness_reasons": [
+          "はてブ関連(85ブクマ)"
+        ],
+        "easy": "「「火の海」を冷静にみよう！ Web から情報漏えいは 32.5 倍。急増したのは 2 つの手口で、対策は 5 つだけ」についてのニュースです。",
+        "why": "テック業界の動向を把握するために注目されています。",
+        "glossary": [],
+        "tags": [
+          "ニュース"
+        ],
+        "impact": 50,
+        "reactions": []
+      },
+      {
+        "title": "NHK文化センター、受講者約121万人分の個人情報漏えい　不正アクセスでサイト停止",
+        "url": "https://www.itmedia.co.jp/news/article/2611/30/2000003549/",
+        "summary": "NHK文化センターは11月29日、同社のWebサイトが不正アクセスを受け、受講者など約121万人分の氏名や住所などが漏えいしたと発表した。現在、Webサイトは公開停止している。",
+        "published": "2026-11-30 02:17",
+        "source": "ITmedia News",
+        "icon": "JP",
+        "priority": 2,
+        "freshness": 1.0799419744444445,
+        "lang": "ja",
+        "hotness": 26.6,
+        "hotness_reasons": [
+          "はてブ関連(31ブクマ)"
+        ],
+        "easy": "「NHK文化センター、受講者約121万人分の個人情報漏えい　不正アクセスでサイト停止」についてのニュースです。",
         "why": "テック業界の動向を把握するために注目されています。",
         "glossary": [],
         "tags": [
@@ -544,20 +567,110 @@
     ],
     "data_dx": [
       {
-        "title": "Shadow AI is not just a tech problem; it’s a people problem, too",
-        "url": "https://thenewstack.io/shadow-ai-employee-retention/",
-        "summary": "Unsanctioned AI use is now a major cybersecurity and governance challenge for organizations. Last year, Gartner estimated that 69% of\nThe post Shadow AI is not just a tech problem; it’s a people problem, too appeared first on The New Stack.",
-        "published": "2026-11-28 16:00",
+        "title": "Nearly 2B credentials exposed in a publicly accessible database",
+        "url": "https://www.expressvpn.com/research/2billion-credentials-exposed",
+        "score": 204,
+        "comments": 100,
+        "hn_id": 50690043,
+        "published": "2026-11-29 17:26",
+        "source": "Hacker News",
+        "icon": "HN",
+        "priority": 0,
+        "hotness": 56.2,
+        "hotness_reasons": [
+          "HN:204pts",
+          "はてブ関連(14ブクマ)",
+          "クロスソース:1社"
+        ],
+        "easy": "「Nearly 2B credentials exposed in a publicly accessible database」についてのニュースです。",
+        "why": "テック業界の動向を把握するために注目されています。",
+        "glossary": [],
+        "tags": [
+          "ニュース"
+        ],
+        "impact": 50,
+        "reactions": [
+          {
+            "user": "_HMCB_",
+            "text": "Will this make mainstream news? Seems like a big deal if it’s not known for sure if it’s a compilation of previous breeches.",
+            "platform": "HN"
+          },
+          {
+            "user": "wizerno",
+            "text": "Has this dataset been (or can it be) indexed in Have I Been Pwned (HIBP)?",
+            "platform": "HN"
+          },
+          {
+            "user": "Weryj",
+            "text": "Syncthing + Keepass =",
+            "platform": "HN"
+          }
+        ]
+      },
+      {
+        "title": "Andrej Karpathy let Claude Code run for 7 hours. It wrote 45,000 lines of code and skipped a few states.",
+        "url": "https://thenewstack.io/karpathy-claude-code-map/",
+        "summary": "Andrej Karpathy asked Claude Code to populate a Civilization-style game map with real U.S. data. Seven hours and approximately 45,000\nThe post Andrej Karpathy let Claude Code run for 7 hours. It wrote 45,000 lines of code and skipped a few states. appeared first on The New Stack.",
+        "published": "2026-11-28 15:30",
         "source": "The New Stack",
         "icon": "NS",
         "priority": 1,
-        "freshness": 11.011182875555555,
+        "freshness": 35.87201933861111,
+        "lang": "en",
+        "hotness": 35.4,
+        "hotness_reasons": [
+          "HN関連(110pts)",
+          "クロスソース:2社"
+        ],
+        "easy": "「Andrej Karpathy let Claude Code run for 7 hours. It wrote 45,000 lines of code and skipped a few states.」についてのニュースです。",
+        "why": "テック業界の動向を把握するために注目されています。",
+        "glossary": [],
+        "tags": [
+          "ニュース"
+        ],
+        "impact": 50,
+        "reactions": []
+      },
+      {
+        "title": "Three AI agents share one IAM role. Which one ran up the bill?",
+        "url": "https://thenewstack.io/attribute-aws-ai-spend/",
+        "summary": "Since April, AWS has been able to charge Bedrock inference to an IAM user or role, so Cost Explorer can\nThe post Three AI agents share one IAM role. Which one ran up the bill? appeared first on The New Stack.",
+        "published": "2026-11-29 16:00",
+        "source": "The New Stack",
+        "icon": "NS",
+        "priority": 1,
+        "freshness": 11.37201933861111,
         "lang": "en",
         "hotness": 34.9,
         "hotness_reasons": [
           "クロスソース:2社"
         ],
-        "easy": "「Shadow AI is not just a tech problem; it’s a people problem, too」についてのニュースです。",
+        "easy": "「Three AI agents share one IAM role. Which one ran up the bill?」についてのニュースです。",
+        "why": "テック業界の動向を把握するために注目されています。",
+        "glossary": [],
+        "tags": [
+          "ニュース"
+        ],
+        "impact": 50,
+        "reactions": []
+      },
+      {
+        "title": "What 5,400 Malicious npm Packages Reveal about Software Supply Chain Risk in 2026",
+        "url": "https://www.databricks.com/blog/what-5400-malicious-npm-packages-reveal-about-software-supply-chain-risk-2026",
+        "summary": "Executive summaryThis report is the first of a series of blogs analyzing the supply chain threat landscape...",
+        "published": "2026-11-23 20:47",
+        "source": "Databricks",
+        "icon": "DB",
+        "priority": 2,
+        "freshness": 150.58262931583332,
+        "lang": "en",
+        "hotness": 34.9,
+        "hotness_reasons": [
+          "HN関連(6pts)",
+          "はてブ関連(46ブクマ)",
+          "クロスソース:2社"
+        ],
+        "easy": "「What 5,400 Malicious npm Packages Reveal about Software Supply Chain Risk in 2026」についてのニュースです。",
         "why": "テック業界の動向を把握するために注目されています。",
         "glossary": [],
         "tags": [
@@ -574,14 +687,38 @@
         "source": "Databricks",
         "icon": "DB",
         "priority": 2,
-        "freshness": 61.259133060555556,
+        "freshness": 85.62012931583332,
         "lang": "en",
         "hotness": 34.0,
         "hotness_reasons": [
-          "HN関連(48pts)",
+          "HN関連(47pts)",
           "クロスソース:4社"
         ],
         "easy": "「Rethinking read replicas for the lakebase architecture」についてのニュースです。",
+        "why": "テック業界の動向を把握するために注目されています。",
+        "glossary": [],
+        "tags": [
+          "ニュース"
+        ],
+        "impact": 50,
+        "reactions": []
+      },
+      {
+        "title": "Shadow AI is not just a tech problem; it’s a people problem, too",
+        "url": "https://thenewstack.io/shadow-ai-employee-retention/",
+        "summary": "Unsanctioned AI use is now a major cybersecurity and governance challenge for organizations. Last year, Gartner estimated that 69% of\nThe post Shadow AI is not just a tech problem; it’s a people problem, too appeared first on The New Stack.",
+        "published": "2026-11-28 16:00",
+        "source": "The New Stack",
+        "icon": "NS",
+        "priority": 1,
+        "freshness": 35.37201933861111,
+        "lang": "en",
+        "hotness": 33.2,
+        "hotness_reasons": [
+          "HN関連(66pts)",
+          "クロスソース:2社"
+        ],
+        "easy": "「Shadow AI is not just a tech problem; it’s a people problem, too」についてのニュースです。",
         "why": "テック業界の動向を把握するために注目されています。",
         "glossary": [],
         "tags": [
@@ -598,12 +735,11 @@
         "source": "Databricks",
         "icon": "DB",
         "priority": 2,
-        "freshness": 103.39691083833333,
+        "freshness": 127.75790709361111,
         "lang": "en",
-        "hotness": 34.0,
+        "hotness": 31.6,
         "hotness_reasons": [
-          "HN関連(49pts)",
-          "クロスソース:3社"
+          "クロスソース:4社"
         ],
         "easy": "「Data Modeling Best Practices for an Agentic CDP, Part 1: The Data Foundation」についてのニュースです。",
         "why": "テック業界の動向を把握するために注目されています。",
@@ -615,20 +751,20 @@
         "reactions": []
       },
       {
-        "title": "Sharing catalog metadata across data platforms, engines, and agents",
-        "url": "https://www.databricks.com/blog/sharing-catalog-metadata-across-data-platforms-engines-and-agents",
-        "summary": "We’re excited to announce support for catalog labels – a new capability in the Apache...",
-        "published": "2026-11-24 01:30",
-        "source": "Databricks",
-        "icon": "DB",
-        "priority": 2,
-        "freshness": 121.51135528277777,
-        "lang": "en",
-        "hotness": 31.6,
+        "title": "MCP仕様、今後のアップデートは3月と9月の半年ごとに定期的に行うと発表",
+        "url": "https://www.publickey1.jp/blog/26/mcp39.html",
+        "summary": "Linux Foundation傘下でMCP（Model Context Protocol）の仕様策定を行っている「Agentic AI Foundation（AAIF）」は、今後のMCP仕様のアップデートを3月と9月の半年ごとに行うことを...",
+        "published": "2026-11-29 15:08",
+        "source": "Publickey",
+        "icon": "JP",
+        "priority": 1,
+        "freshness": 12.237390356944443,
+        "lang": "ja",
+        "hotness": 24.9,
         "hotness_reasons": [
-          "クロスソース:2社"
+          "はてブ関連(16ブクマ)"
         ],
-        "easy": "「Sharing catalog metadata across data platforms, engines, and agents」についてのニュースです。",
+        "easy": "「MCP仕様、今後のアップデートは3月と9月の半年ごとに定期的に行うと発表」についてのニュースです。",
         "why": "テック業界の動向を把握するために注目されています。",
         "glossary": [],
         "tags": [
@@ -638,94 +774,20 @@
         "reactions": []
       },
       {
-        "title": "Show HN: Peat, a fork of Neon's serverless Postgres, on Postgres 18 and 19",
-        "url": "https://github.com/Zabaca/peat",
-        "score": 45,
-        "comments": 8,
-        "hn_id": 50682897,
-        "published": "2026-11-28 22:39",
-        "source": "Hacker News",
-        "icon": "HN",
-        "priority": 0,
-        "hotness": 31.2,
-        "hotness_reasons": [
-          "クロスソース:2社"
-        ],
-        "easy": "「Show HN: Peat, a fork of Neon's serverless Postgres, on Postgres 18 and 19」についてのニュースです。",
-        "why": "テック業界の動向を把握するために注目されています。",
-        "glossary": [],
-        "tags": [
-          "ニュース"
-        ],
-        "impact": 50,
-        "reactions": [
-          {
-            "user": "peter_d_sherman",
-            "text": "&gt;&quot;What it isServerless Postgres, with storage separated from compute&quot;(Which is a very good idea, btw!)Observation: All future databases should be written like this, that is, with a clear ",
-            "platform": "HN"
-          },
-          {
-            "user": "uptownhr",
-            "text": "I wanted branches, restore to any moment and scale to zero for my own Postgres on Kubernetes. I first built it on standard Postgres: CloudNativePG, ZFS snapshots for branches and a gateway I wrote for",
-            "platform": "HN"
-          },
-          {
-            "user": "fwip",
-            "text": "If this project is worth anything to you, it would probably be worth it to write the readme in your own words.",
-            "platform": "HN"
-          }
-        ]
-      },
-      {
-        "title": "What Changes When You Upgrade from PostgreSQL 18 to 19",
-        "url": "https://rishigoomar.com/postgresql-19-what-changes-when-you-upgrade-from-18",
-        "score": 64,
-        "comments": 6,
-        "hn_id": 50658063,
-        "published": "2026-11-26 18:25",
-        "source": "Hacker News",
-        "icon": "HN",
-        "priority": 0,
-        "hotness": 31.2,
-        "hotness_reasons": [
-          "HN:64pts",
-          "クロスソース:1社"
-        ],
-        "easy": "「What Changes When You Upgrade from PostgreSQL 18 to 19」についてのニュースです。",
-        "why": "テック業界の動向を把握するために注目されています。",
-        "glossary": [],
-        "tags": [
-          "ニュース"
-        ],
-        "impact": 50,
-        "reactions": [
-          {
-            "user": "gwking",
-            "text": "I am surprised that &quot;an already-open transaction that reads events for the first time after the swap can see an empty table&quot; is considered acceptable.I am not a Postgres user, and I apprecia",
-            "platform": "HN"
-          },
-          {
-            "user": "yuuch",
-            "text": "From an app dev perspective, 19 feels pretty quiet—especially since SQL&#x2F;PGQ and GROUP BY ALL got pushed out to 20.For ops, though, it&#x27;s a huge quality-of-life release. Built-in REPACK (CONCU",
-            "platform": "HN"
-          }
-        ]
-      },
-      {
-        "title": "CloudBolt wants to show which Kubernetes pods run up the GPU bill",
-        "url": "https://thenewstack.io/cloudbolt-gpu-cost-kubernetes/",
-        "summary": "A cloud bill can tell you what you spent on GPUs. It&#8217;s less helpful when finance asks which workload drove\nThe post CloudBolt wants to show which Kubernetes pods run up the GPU bill appeared first on The New Stack.",
-        "published": "2026-11-28 20:51",
-        "source": "The New Stack",
-        "icon": "NS",
+        "title": "ゼロから新たにレンダリングエンジンやJavaScriptエンジンを開発するWebブラウザ「Ladybird」がアルファ版に到達。MacやLinuxで利用可能に",
+        "url": "https://www.publickey1.jp/blog/26/javascriptwebladybirdmaclinux.html",
+        "summary": "ゼロから新たにレンダリングエンジンやJavaScriptエンジンを開発しWebブラウザとして実装する「Ladybird」の開発を進めている非営利の独立団体「Ladybird Browser Initiative」は、Ladybirdがアルフ...",
+        "published": "2026-11-29 15:06",
+        "source": "Publickey",
+        "icon": "JP",
         "priority": 1,
-        "freshness": 6.155905097777778,
-        "lang": "en",
-        "hotness": 26.9,
+        "freshness": 12.2629459125,
+        "lang": "ja",
+        "hotness": 24.9,
         "hotness_reasons": [
-          "クロスソース:1社"
+          "はてブ関連(24ブクマ)"
         ],
-        "easy": "「CloudBolt wants to show which Kubernetes pods run up the GPU bill」についてのニュースです。",
+        "easy": "「ゼロから新たにレンダリングエンジンやJavaScriptエンジンを開発するWebブラウザ「Ladybird」がアルファ版に到達。MacやLinuxで利用可能に」についてのニュースです。",
         "why": "テック業界の動向を把握するために注目されています。",
         "glossary": [],
         "tags": [
@@ -742,53 +804,11 @@
         "source": "Publickey",
         "icon": "JP",
         "priority": 1,
-        "freshness": 59.174066956666664,
+        "freshness": 83.53516813472223,
         "lang": "ja",
         "hotness": 9.9,
         "hotness_reasons": [],
         "easy": "「さくらインターネットが大規模イベント開催。田中社長「日本から世界へ挑戦するためのデジタル基盤を支える」」についてのニュースです。",
-        "why": "テック業界の動向を把握するために注目されています。",
-        "glossary": [],
-        "tags": [
-          "ニュース"
-        ],
-        "impact": 50,
-        "reactions": []
-      },
-      {
-        "title": "さくらのクラウド、新ネットワーク基盤、新データベースサービスなど投入。東京リージョン第三ゾーン新設も発表",
-        "url": "https://www.publickey1.jp/blog/26/post_310.html",
-        "summary": "さくらインターネットは11月25日と26日の2日間、大規模イベント「SAKURA DEKIRU Conference 2026」を都内で開催し、さくらのクラウドに関して東京リージョンの第三ゾーン、新ネットワーク基盤や新データベースサービスの...",
-        "published": "2026-11-26 15:47",
-        "source": "Publickey",
-        "icon": "JP",
-        "priority": 1,
-        "freshness": 59.222400289999996,
-        "lang": "ja",
-        "hotness": 9.9,
-        "hotness_reasons": [],
-        "easy": "「さくらのクラウド、新ネットワーク基盤、新データベースサービスなど投入。東京リージョン第三ゾーン新設も発表」についてのニュースです。",
-        "why": "テック業界の動向を把握するために注目されています。",
-        "glossary": [],
-        "tags": [
-          "ニュース"
-        ],
-        "impact": 50,
-        "reactions": []
-      },
-      {
-        "title": "さくらインターネット、AIを月額固定料金で提供する「シンプルAI」発表、システムへの組み込み用途を想定",
-        "url": "https://www.publickey1.jp/blog/26/aiai_1.html",
-        "summary": "さくらインターネットは11月25日と26日の2日間、大規模イベント「SAKURA DEKIRU Conference 2026」を都内で開催。2日目の基調講演で、新サービスとして月額固定料金でAIを提供する「シンプルAI」を発表しました。 ...",
-        "published": "2026-11-26 15:45",
-        "source": "Publickey",
-        "icon": "JP",
-        "priority": 1,
-        "freshness": 59.25323362333333,
-        "lang": "ja",
-        "hotness": 9.9,
-        "hotness_reasons": [],
-        "easy": "「さくらインターネット、AIを月額固定料金で提供する「シンプルAI」発表、システムへの組み込み用途を想定」についてのニュースです。",
         "why": "テック業界の動向を把握するために注目されています。",
         "glossary": [],
         "tags": [
@@ -807,37 +827,14 @@
         "source": "Cloudflare Blog",
         "icon": "CF",
         "priority": 2,
-        "freshness": 85.01515931833333,
+        "freshness": 109.37577186083334,
         "lang": "en",
-        "hotness": 33.1,
+        "hotness": 33.4,
         "hotness_reasons": [
-          "HN関連(30pts)",
+          "HN関連(35pts)",
           "クロスソース:6社"
         ],
         "easy": "「Introducing Search for Agents」についてのニュースです。",
-        "why": "テック業界の動向を把握するために注目されています。",
-        "glossary": [],
-        "tags": [
-          "ニュース"
-        ],
-        "impact": 50,
-        "reactions": []
-      },
-      {
-        "title": "CISA adds a flaw to its exploited vulnerabilities list. How fast can you tell if you’re exposed?",
-        "url": "https://thenewstack.io/cisa-kev-vulnerability-exposure/",
-        "summary": "One of the most important sources of vulnerability intelligence for security teams is CISA&#8217;s Known Exploited Vulnerabilities (KEV) Catalog. It&#8217;s\nThe post CISA adds a flaw to its exploited vulnerabilities list. How fast can you tell if you’re exposed? appeared first on The New Stack.",
-        "published": "2026-11-28 17:00",
-        "source": "The New Stack",
-        "icon": "NS",
-        "priority": 1,
-        "freshness": 10.012196666666668,
-        "lang": "en",
-        "hotness": 26.9,
-        "hotness_reasons": [
-          "クロスソース:1社"
-        ],
-        "easy": "「CISA adds a flaw to its exploited vulnerabilities list. How fast can you tell if you’re exposed?」についてのニュースです。",
         "why": "テック業界の動向を把握するために注目されています。",
         "glossary": [],
         "tags": [
@@ -854,11 +851,11 @@
         "source": "Cloudflare Blog",
         "icon": "CF",
         "priority": 2,
-        "freshness": 133.01515931833333,
+        "freshness": 157.37577186083334,
         "lang": "en",
-        "hotness": 26.1,
+        "hotness": 25.6,
         "hotness_reasons": [
-          "HN関連(30pts)",
+          "HN関連(20pts)",
           "クロスソース:2社"
         ],
         "easy": "「Probing DNS at Cloudflare」についてのニュースです。",
@@ -878,10 +875,11 @@
         "source": "The New Stack",
         "icon": "NS",
         "priority": 1,
-        "freshness": 34.01219666666667,
+        "freshness": 58.37326026861111,
         "lang": "en",
-        "hotness": 21.9,
+        "hotness": 22.9,
         "hotness_reasons": [
+          "HN関連(60pts)",
           "クロスソース:1社"
         ],
         "easy": "「Houston, we have a networking problem: Why NTT thinks space computing is the final frontier」についてのニュースです。",
@@ -894,81 +892,20 @@
         "reactions": []
       },
       {
-        "title": "Andrej Karpathy let Claude Code run for 7 hours. It wrote 45,000 lines of code and skipped a few states.",
-        "url": "https://thenewstack.io/karpathy-claude-code-map/",
-        "summary": "Andrej Karpathy asked Claude Code to populate a Civilization-style game map with real U.S. data. Seven hours and approximately 45,000\nThe post Andrej Karpathy let Claude Code run for 7 hours. It wrote 45,000 lines of code and skipped a few states. appeared first on The New Stack.",
-        "published": "2026-11-28 15:30",
+        "title": "CISA adds a flaw to its exploited vulnerabilities list. How fast can you tell if you’re exposed?",
+        "url": "https://thenewstack.io/cisa-kev-vulnerability-exposure/",
+        "summary": "One of the most important sources of vulnerability intelligence for security teams is CISA&#8217;s Known Exploited Vulnerabilities (KEV) Catalog. It&#8217;s\nThe post CISA adds a flaw to its exploited vulnerabilities list. How fast can you tell if you’re exposed? appeared first on The New Stack.",
+        "published": "2026-11-28 17:00",
         "source": "The New Stack",
         "icon": "NS",
         "priority": 1,
-        "freshness": 11.512196666666668,
+        "freshness": 34.37326026861111,
         "lang": "en",
-        "hotness": 16.9,
-        "hotness_reasons": [],
-        "easy": "「Andrej Karpathy let Claude Code run for 7 hours. It wrote 45,000 lines of code and skipped a few states.」についてのニュースです。",
-        "why": "テック業界の動向を把握するために注目されています。",
-        "glossary": [],
-        "tags": [
-          "ニュース"
+        "hotness": 21.9,
+        "hotness_reasons": [
+          "クロスソース:1社"
         ],
-        "impact": 50,
-        "reactions": []
-      },
-      {
-        "title": "さくらインターネット、AWSやAzureなど他クラウドをバックアップ可能な新ストレージ「Object Storage Suite」（OS2）発表",
-        "url": "https://www.publickey1.jp/blog/26/awsazureobject_storage_suiteos2.html",
-        "summary": "さくらインターネットは11月25日と26日の2日間、大規模イベント「SAKURA DEKIRU Conference 2026」を都内で開催。2日めの基調講演で、新たなストレージサービス「Object Storage Suite」（OS2）...",
-        "published": "2026-11-26 15:42",
-        "source": "Publickey",
-        "icon": "JP",
-        "priority": 1,
-        "freshness": 59.30517468611111,
-        "lang": "ja",
-        "hotness": 9.9,
-        "hotness_reasons": [],
-        "easy": "「さくらインターネット、AWSやAzureなど他クラウドをバックアップ可能な新ストレージ「Object Storage Suite」（OS2）発表」についてのニュースです。",
-        "why": "テック業界の動向を把握するために注目されています。",
-        "glossary": [],
-        "tags": [
-          "ニュース"
-        ],
-        "impact": 50,
-        "reactions": []
-      },
-      {
-        "title": "「Google Workspace MCPサーバ」と「Google Workspace CLI」が正式版としてリリース",
-        "url": "https://www.publickey1.jp/blog/26/google_workspace_mcpgoogle_workspace_cli.html",
-        "summary": "Googleは、Google WorkspaceをAIエージェントが操作するためのインターフェイスとして「Google Workspace MCP Server」と「Google Workspace CLI」が正式版になったことを発表しまし...",
-        "published": "2026-11-25 15:27",
-        "source": "Publickey",
-        "icon": "JP",
-        "priority": 1,
-        "freshness": 83.56100801944444,
-        "lang": "ja",
-        "hotness": 9.9,
-        "hotness_reasons": [],
-        "easy": "「「Google Workspace MCPサーバ」と「Google Workspace CLI」が正式版としてリリース」についてのニュースです。",
-        "why": "テック業界の動向を把握するために注目されています。",
-        "glossary": [],
-        "tags": [
-          "ニュース"
-        ],
-        "impact": 50,
-        "reactions": []
-      },
-      {
-        "title": "AWS、DynamoDB互換データベースをローカルマシンで構築可能にするオープンソース「ExtendDB」がバージョン1.0に到達",
-        "url": "https://www.publickey1.jp/blog/26/awsdynamodbextenddb10.html",
-        "summary": "Amazon Web Services（AWS）は、同社がクラウドサービスとして提供しているNoSQLデータベース「Amazon DynamoDB」の互換データベースを、Windows、Linux、macOSなどのOSに対応したユーザーのロ...",
-        "published": "2026-11-24 15:19",
-        "source": "Publickey",
-        "icon": "JP",
-        "priority": 1,
-        "freshness": 107.69017468611112,
-        "lang": "ja",
-        "hotness": 9.9,
-        "hotness_reasons": [],
-        "easy": "「AWS、DynamoDB互換データベースをローカルマシンで構築可能にするオープンソース「ExtendDB」がバージョン1.0に到達」についてのニュースです。",
+        "easy": "「CISA adds a flaw to its exploited vulnerabilities list. How fast can you tell if you’re exposed?」についてのニュースです。",
         "why": "テック業界の動向を把握するために注目されています。",
         "glossary": [],
         "tags": [
@@ -985,11 +922,97 @@
         "source": "AWS Blog",
         "icon": "AW",
         "priority": 1,
-        "freshness": 107.34584744166666,
+        "freshness": 131.70694454444444,
         "lang": "en",
+        "hotness": 19.9,
+        "hotness_reasons": [
+          "クロスソース:1社"
+        ],
+        "easy": "「AWS Weekly Roundup: Local Zone in Bogotá, 30-minute Lambda timeout, and more (November 24, 2026)」についてのニュースです。",
+        "why": "テック業界の動向を把握するために注目されています。",
+        "glossary": [],
+        "tags": [
+          "ニュース"
+        ],
+        "impact": 50,
+        "reactions": []
+      },
+      {
+        "title": "CloudBolt wants to show which Kubernetes pods run up the GPU bill",
+        "url": "https://thenewstack.io/cloudbolt-gpu-cost-kubernetes/",
+        "summary": "A cloud bill can tell you what you spent on GPUs. It&#8217;s less helpful when finance asks which workload drove\nThe post CloudBolt wants to show which Kubernetes pods run up the GPU bill appeared first on The New Stack.",
+        "published": "2026-11-28 20:51",
+        "source": "The New Stack",
+        "icon": "NS",
+        "priority": 1,
+        "freshness": 30.517982490833333,
+        "lang": "en",
+        "hotness": 11.9,
+        "hotness_reasons": [],
+        "easy": "「CloudBolt wants to show which Kubernetes pods run up the GPU bill」についてのニュースです。",
+        "why": "テック業界の動向を把握するために注目されています。",
+        "glossary": [],
+        "tags": [
+          "ニュース"
+        ],
+        "impact": 50,
+        "reactions": []
+      },
+      {
+        "title": "さくらのクラウド、新ネットワーク基盤、新データベースサービスなど投入。東京リージョン第三ゾーン新設も発表",
+        "url": "https://www.publickey1.jp/blog/26/post_310.html",
+        "summary": "さくらインターネットは11月25日と26日の2日間、大規模イベント「SAKURA DEKIRU Conference 2026」を都内で開催し、さくらのクラウドに関して東京リージョンの第三ゾーン、新ネットワーク基盤や新データベースサービスの...",
+        "published": "2026-11-26 15:47",
+        "source": "Publickey",
+        "icon": "JP",
+        "priority": 1,
+        "freshness": 83.58635495861111,
+        "lang": "ja",
         "hotness": 9.9,
         "hotness_reasons": [],
-        "easy": "「AWS Weekly Roundup: Local Zone in Bogotá, 30-minute Lambda timeout, and more (November 24, 2026)」についてのニュースです。",
+        "easy": "「さくらのクラウド、新ネットワーク基盤、新データベースサービスなど投入。東京リージョン第三ゾーン新設も発表」についてのニュースです。",
+        "why": "テック業界の動向を把握するために注目されています。",
+        "glossary": [],
+        "tags": [
+          "ニュース"
+        ],
+        "impact": 50,
+        "reactions": []
+      },
+      {
+        "title": "さくらインターネット、AWSやAzureなど他クラウドをバックアップ可能な新ストレージ「Object Storage Suite」（OS2）発表",
+        "url": "https://www.publickey1.jp/blog/26/awsazureobject_storage_suiteos2.html",
+        "summary": "さくらインターネットは11月25日と26日の2日間、大規模イベント「SAKURA DEKIRU Conference 2026」を都内で開催。2日めの基調講演で、新たなストレージサービス「Object Storage Suite」（OS2）...",
+        "published": "2026-11-26 15:42",
+        "source": "Publickey",
+        "icon": "JP",
+        "priority": 1,
+        "freshness": 83.66579940305556,
+        "lang": "ja",
+        "hotness": 9.9,
+        "hotness_reasons": [],
+        "easy": "「さくらインターネット、AWSやAzureなど他クラウドをバックアップ可能な新ストレージ「Object Storage Suite」（OS2）発表」についてのニュースです。",
+        "why": "テック業界の動向を把握するために注目されています。",
+        "glossary": [],
+        "tags": [
+          "ニュース"
+        ],
+        "impact": 50,
+        "reactions": []
+      },
+      {
+        "title": "MCPに新機能「Skills over MCP」登場。ツールとの接続だけでなく使い方のスキルもMCP経由で提供",
+        "url": "https://www.publickey1.jp/blog/26/mcpskills_over_mcpmcp.html",
+        "summary": "AIエージェントと外部ツールを接続する業界標準となっているMCP（Model Context Protocol）に、新機能として「Skills over MCP」がβ版として追加されました。 Skills over MCPを利用することで、...",
+        "published": "2026-11-25 15:29",
+        "source": "Publickey",
+        "icon": "JP",
+        "priority": 1,
+        "freshness": 107.89107718083334,
+        "lang": "ja",
+        "hotness": 9.9,
+        "hotness_reasons": [],
+        "easy": "「MCPに新機能「Skills over MCP」登場。ツールとの接続だけでなく使い方のスキルもMCP経由で提供」についてのニュースです。",
         "why": "テック業界の動向を把握するために注目されています。",
         "glossary": [],
         "tags": [
@@ -1001,22 +1024,152 @@
     ],
     "security": [
       {
-        "title": "Your Firewall Isn't Enough: The Hidden Risk of Unmanaged VMs",
-        "url": "https://www.bleepingcomputer.com/news/security/your-firewall-isnt-enough-the-hidden-risk-of-unmanaged-vms/",
-        "summary": "Forgotten virtual machines, unpatched servers, and excessive access permissions can create security blind spots across IT infrastructure. ISPsystem explains how centralized infrastructure management, access controls, and resource lifecycle automation can help reduce these risks. [...]",
-        "published": "2026-11-27 15:00",
-        "source": "BleepingComputer",
-        "icon": "BC",
-        "priority": 1,
-        "freshness": 36.012636960277774,
-        "lang": "en",
-        "hotness": 66.9,
+        "title": "Nvidia Seeded Pirated Books and Shared Them with Adobe, Authors Allege",
+        "url": "https://torrentfreak.com/nvidia-seeded-pirated-books-and-shared-them-with-adobe-authors-allege/",
+        "score": 316,
+        "comments": 85,
+        "hn_id": 50689389,
+        "published": "2026-11-29 16:24",
+        "source": "Hacker News",
+        "icon": "HN",
+        "priority": 0,
+        "hotness": 63.2,
         "hotness_reasons": [
-          "HN関連(678pts)",
-          "はてブ関連(30ブクマ)",
+          "HN:316pts(注目)",
           "クロスソース:3社"
         ],
-        "easy": "「Your Firewall Isn't Enough: The Hidden Risk of Unmanaged VMs」についてのニュースです。",
+        "easy": "「Nvidia Seeded Pirated Books and Shared Them with Adobe, Authors Allege」についてのニュースです。",
+        "why": "テック業界の動向を把握するために注目されています。",
+        "glossary": [],
+        "tags": [
+          "ニュース"
+        ],
+        "impact": 50,
+        "reactions": [
+          {
+            "user": "herodoturtle",
+            "text": "&gt; According to the amended complaint, NVIDIA downloaded pirated books from Anna’s Archive, LibGen, and other shadow libraries using aria2c and put.io.&gt; “When NVIDIA ran the BitTorrent client, NV",
+            "platform": "HN"
+          },
+          {
+            "user": "bonsai_spool",
+            "text": "While not explicitly treated here, I wondered where Adobe&#x27;s &#x27;legal LLM&#x27; obtained its data. Perhaps there are other data &#x27;whitewashing&#x27; stories that will come about. I&#x27;m n",
+            "platform": "HN"
+          },
+          {
+            "user": "Legend2440",
+            "text": "Basically now after the Anthropic settlement, every AI company that used libgen as a dataset (which was probably all of them) is getting sued.",
+            "platform": "HN"
+          }
+        ]
+      },
+      {
+        "title": "It's a Bot World. We're Just Living in It",
+        "url": "https://www.darkreading.com/cyber-risk/bot-world-just-living",
+        "summary": "Bot detection has become a losing game. Security teams need to limit privileged access for humans and their machine counterparts equally.",
+        "published": "2026-11-25 15:20",
+        "source": "Dark Reading",
+        "icon": "DR",
+        "priority": 1,
+        "freshness": 108.0355447013889,
+        "lang": "en",
+        "hotness": 60.8,
+        "hotness_reasons": [
+          "HN関連(318pts)",
+          "はてブ関連(12ブクマ)",
+          "クロスソース:4社"
+        ],
+        "easy": "「It's a Bot World. We're Just Living in It」についてのニュースです。",
+        "why": "テック業界の動向を把握するために注目されています。",
+        "glossary": [],
+        "tags": [
+          "ニュース"
+        ],
+        "impact": 50,
+        "reactions": []
+      },
+      {
+        "title": "Your family should have a shared two-factor authentication code",
+        "url": "https://shkspr.mobi/blog/2026/11/your-family-should-have-a-shared-two-factor-authentication-code/",
+        "score": 357,
+        "comments": 123,
+        "hn_id": 50687538,
+        "published": "2026-11-29 13:02",
+        "source": "Hacker News",
+        "icon": "HN",
+        "priority": 0,
+        "hotness": 58.2,
+        "hotness_reasons": [
+          "HN:357pts(注目)",
+          "はてブ関連(12ブクマ)",
+          "クロスソース:1社"
+        ],
+        "easy": "「Your family should have a shared two-factor authentication code」についてのニュースです。",
+        "why": "テック業界の動向を把握するために注目されています。",
+        "glossary": [],
+        "tags": [
+          "ニュース"
+        ],
+        "impact": 50,
+        "reactions": [
+          {
+            "user": "Telaneo",
+            "text": "This seems overly complicated and doesn&#x27;t solve for any situation where my phone is out of commission (dead battery, dropped in a lake).It seems much simpler to have a shared secret that anyone e",
+            "platform": "HN"
+          },
+          {
+            "user": "blue_sauce_bean",
+            "text": "This doesn’t seem very practical.1. If I lose my phone, I will not have access to the 2FA app on the old phone. (And if I have access to the data from the old phone, I’d personally send an email from ",
+            "platform": "HN"
+          },
+          {
+            "user": "dghlsakjg",
+            "text": "You can save all the faff by just having a shared passphrase, or making sure that people know you might&#x2F;should ask them an odd question that only they would know the answer to for any consequenti",
+            "platform": "HN"
+          }
+        ]
+      },
+      {
+        "title": "Attackers Target .NET Developers With Poisoned Job Assessments",
+        "url": "https://www.darkreading.com/threat-intelligence/attackers-net-developers-poisoned-job-assessments",
+        "summary": "Researchers discovered 13 malicious NuGet packages as part of a fake recruitment campaign that spreads malware and gives attackers access to developers' machines.",
+        "published": "2026-11-25 15:48",
+        "source": "Dark Reading",
+        "icon": "DR",
+        "priority": 1,
+        "freshness": 107.57526692361111,
+        "lang": "en",
+        "hotness": 48.3,
+        "hotness_reasons": [
+          "HN関連(68pts)",
+          "はてブ関連(46ブクマ)",
+          "クロスソース:3社"
+        ],
+        "easy": "「Attackers Target .NET Developers With Poisoned Job Assessments」についてのニュースです。",
+        "why": "テック業界の動向を把握するために注目されています。",
+        "glossary": [],
+        "tags": [
+          "ニュース"
+        ],
+        "impact": 50,
+        "reactions": []
+      },
+      {
+        "title": "AI Is Exposing Problems Security Has Lived With for Years",
+        "url": "https://www.darkreading.com/cyber-risk/ai-is-exposing-problems-security-has-lived-with-for-years",
+        "summary": "At Cyber Week 2026, conversations centered on how AI is cutting the time security teams have to respond to threats and exposing gaps in how organizations detect and fix risks.",
+        "published": "2026-11-25 14:06",
+        "source": "Dark Reading",
+        "icon": "DR",
+        "priority": 1,
+        "freshness": 109.27471136805556,
+        "lang": "en",
+        "hotness": 46.7,
+        "hotness_reasons": [
+          "HN関連(236pts)",
+          "クロスソース:7社"
+        ],
+        "easy": "「AI Is Exposing Problems Security Has Lived With for Years」についてのニュースです。",
         "why": "テック業界の動向を把握するために注目されています。",
         "glossary": [],
         "tags": [
@@ -1033,12 +1186,11 @@
         "source": "SecurityWeek",
         "icon": "SW",
         "priority": 1,
-        "freshness": 43.26870664277778,
+        "freshness": 67.62947494944444,
         "lang": "en",
-        "hotness": 55.5,
+        "hotness": 44.2,
         "hotness_reasons": [
-          "HN関連(172pts)",
-          "はてブ関連(26ブクマ)",
+          "HN関連(187pts)",
           "クロスソース:2社"
         ],
         "easy": "「Hex Package Manager Warns of Potential Data Breach」についてのニュースです。",
@@ -1051,43 +1203,20 @@
         "reactions": []
       },
       {
-        "title": "College Board confirms data breach after unauthorized password changes",
-        "url": "https://www.bleepingcomputer.com/news/security/college-board-confirms-data-breach-after-unauthorized-password-changes/",
-        "summary": "College Board has confirmed it suffered a data breach after students reported unexpected password changes on Thanksgiving, and the organization said threat actors gained access to its account registration and financial aid application systems. [...]",
-        "published": "2026-11-28 17:45",
-        "source": "BleepingComputer",
-        "icon": "BC",
+        "title": "Hackers Got Into the Air Force Cloud Computing System but Critical Parts Not Impacted",
+        "url": "https://www.securityweek.com/hackers-got-into-the-air-force-cloud-computing-system-but-critical-parts-not-impacted/",
+        "summary": "The incident is under investigation with the White House’s National Security Council and Homeland Security Council.\nThe post Hackers Got Into the Air Force Cloud Computing System but Critical Parts Not Impacted appeared first on SecurityWeek.",
+        "published": "2026-11-29 08:30",
+        "source": "SecurityWeek",
+        "icon": "SW",
         "priority": 1,
-        "freshness": 9.249025849166667,
-        "lang": "en",
-        "hotness": 41.9,
-        "hotness_reasons": [
-          "クロスソース:2社"
-        ],
-        "easy": "「College Board confirms data breach after unauthorized password changes」についてのニュースです。",
-        "why": "テック業界の動向を把握するために注目されています。",
-        "glossary": [],
-        "tags": [
-          "ニュース"
-        ],
-        "impact": 50,
-        "reactions": []
-      },
-      {
-        "title": "pCloud Password Manager Hit by Cyber Attack Involving Email Address Exposure and Login Attempts",
-        "url": "https://thehackernews.com/2026/11/pcloud-password-manager-hit-by-cyber.html",
-        "summary": "Cross-platform password manager pCloud Pass has confirmed it was targeted by a cyber attack after users reported seeing unknown devices being connected to their accounts.\n\n\"A cyber attack targeting pCloud Pass occurred, which was promptly contained by the pCloud team,\" the Swiss company said in response to a number of posts on Reddit. \"Unfortunately, a small number of pCloud Pass user email",
-        "published": "2026-11-28 08:08",
-        "source": "The Hacker News",
-        "icon": "HN",
-        "priority": 1,
-        "freshness": 18.87912377888889,
+        "freshness": 18.860308282777776,
         "lang": "en",
         "hotness": 39.9,
         "hotness_reasons": [
           "クロスソース:2社"
         ],
-        "easy": "「pCloud Password Manager Hit by Cyber Attack Involving Email Address Exposure and Login Attempts」についてのニュースです。",
+        "easy": "「Hackers Got Into the Air Force Cloud Computing System but Critical Parts Not Impacted」についてのニュースです。",
         "why": "テック業界の動向を把握するために注目されています。",
         "glossary": [],
         "tags": [
@@ -1097,112 +1226,20 @@
         "reactions": []
       },
       {
-        "title": "New Boston Scientific data breach exposes personal, medical info",
-        "url": "https://www.bleepingcomputer.com/news/security/new-boston-scientific-data-breach-exposes-personal-medical-info/",
-        "summary": "Medical technology company Boston Scientific is sending data breach notices to individuals affected by a cyberattack on the firm. [...]",
-        "published": "2026-11-27 18:57",
-        "source": "BleepingComputer",
-        "icon": "BC",
-        "priority": 1,
-        "freshness": 32.05374807138889,
-        "lang": "en",
-        "hotness": 36.9,
-        "hotness_reasons": [
-          "クロスソース:2社"
-        ],
-        "easy": "「New Boston Scientific data breach exposes personal, medical info」についてのニュースです。",
-        "why": "テック業界の動向を把握するために注目されています。",
-        "glossary": [],
-        "tags": [
-          "ニュース"
-        ],
-        "impact": 50,
-        "reactions": []
-      },
-      {
-        "title": "Unpatched Cacti zero-day with public PoC gives remote code execution",
-        "url": "https://www.bleepingcomputer.com/news/security/unpatched-cacti-zero-day-with-public-poc-gives-remote-code-execution/",
-        "summary": "A zero-day vulnerability in the Cacti network monitoring platform has been publicly disclosed, along with a proof-of-concept exploit that lets unauthenticated attackers execute commands on vulnerable servers. [...]",
-        "published": "2026-11-27 17:06",
-        "source": "BleepingComputer",
-        "icon": "BC",
-        "priority": 1,
-        "freshness": 33.91180362694445,
-        "lang": "en",
-        "hotness": 36.9,
-        "hotness_reasons": [
-          "クロスソース:3社"
-        ],
-        "easy": "「Unpatched Cacti zero-day with public PoC gives remote code execution」についてのニュースです。",
-        "why": "テック業界の動向を把握するために注目されています。",
-        "glossary": [],
-        "tags": [
-          "ニュース"
-        ],
-        "impact": 50,
-        "reactions": []
-      },
-      {
-        "title": "Malwarebytes Antivirus: Get 50% off during Black Friday 2026",
-        "url": "https://www.bleepingcomputer.com/news/security/malwarebytes-antivirus-get-50-percent-off-during-black-friday-2026/",
-        "summary": "Malwarebytes' 2026 Black Friday and Cyber Monday sale is now live, offering 50% off security subscriptions for individuals, families, and small businesses, including its antivirus software, VPN, identity theft protection, and personal data removal services. [...]",
-        "published": "2026-11-27 14:22",
-        "source": "BleepingComputer",
-        "icon": "BC",
-        "priority": 1,
-        "freshness": 36.64708140472223,
-        "lang": "en",
-        "hotness": 36.9,
-        "hotness_reasons": [
-          "クロスソース:2社"
-        ],
-        "easy": "「Malwarebytes Antivirus: Get 50% off during Black Friday 2026」についてのニュースです。",
-        "why": "テック業界の動向を把握するために注目されています。",
-        "glossary": [],
-        "tags": [
-          "ニュース"
-        ],
-        "impact": 50,
-        "reactions": []
-      },
-      {
-        "title": "ClaudeのMCP連携に新機能　スキルもMCP経由で提供、削除前の確認も",
-        "url": "https://www.itmedia.co.jp/enterprise/articles/2611/27/news029.html",
-        "summary": "Anthropicは、ClaudeがMCP（Claudeを外部のサービスにつなぐ仕組み）の4つの新機能に対応すると発表した。何ができるようになるのか。",
-        "published": "2026-11-27 05:00",
-        "source": "ITmedia エンタープライズ",
-        "icon": "JP",
-        "priority": 2,
-        "freshness": 46.01613248305555,
-        "lang": "ja",
-        "hotness": 33.6,
-        "hotness_reasons": [
-          "クロスソース:2社"
-        ],
-        "easy": "「ClaudeのMCP連携に新機能　スキルもMCP経由で提供、削除前の確認も」についてのニュースです。",
-        "why": "テック業界の動向を把握するために注目されています。",
-        "glossary": [],
-        "tags": [
-          "ニュース"
-        ],
-        "impact": 50,
-        "reactions": []
-      },
-      {
-        "title": "iFLYTEKのAI電子ノートやボイスレコーダーが安い！ Amazonブラックフライデー　手書き入力や音声文字起こしもできる10.65インチ電子ノートが7万8800円から",
-        "url": "https://internet.watch.impress.co.jp/docs/shopping/2159817.html",
-        "summary": "Amazon.co.jpでは11月30日から期間限定のビッグセール「ブラックフライデー」を開催。それに先駆けて27日より先行セールを開始している。",
-        "published": "2026-11-27 02:00",
+        "title": "UGREENのNASキット「NASync」シリーズがAmazonブラックフライデーでセールに　内蔵128GB SSDを備える4ベイNASキット「DXP4800 GT」は8万7100円！",
+        "url": "https://internet.watch.impress.co.jp/docs/shopping/2160276.html",
+        "summary": "Amazon.co.jpでは12月7日までビッグセール「ブラックフライデー」を開催中だ。その一環として、UGREENストアページでは、同社製NASキット「NASync」シリーズがセール価格で販売中だ。",
+        "published": "2026-11-30 01:30",
         "source": "INTERNET Watch",
         "icon": "JP",
         "priority": 1,
-        "freshness": 49.015947518888886,
+        "freshness": 1.8766960394444443,
         "lang": "ja",
-        "hotness": 19.9,
+        "hotness": 29.9,
         "hotness_reasons": [
           "クロスソース:1社"
         ],
-        "easy": "「iFLYTEKのAI電子ノートやボイスレコーダーが安い！ Amazonブラックフライデー　手書き入力や音声文字起こしもできる10.65インチ電子ノートが7万8800円から」についてのニュースです。",
+        "easy": "「UGREENのNASキット「NASync」シリーズがAmazonブラックフライデーでセールに　内蔵128GB SSDを備える4ベイNASキット「DXP4800 GT」は8万7100円！」についてのニュースです。",
         "why": "テック業界の動向を把握するために注目されています。",
         "glossary": [],
         "tags": [
@@ -1212,20 +1249,43 @@
         "reactions": []
       },
       {
-        "title": "AIリスク監査の実施、わずか5.7％　内部監査が追い付かない「もう一つのリスク」とは？",
-        "url": "https://www.itmedia.co.jp/enterprise/articles/2611/26/news037.html",
-        "summary": "ある調査によると、今後重要性が高まるリスクとして「AI・生成AI」を挙げた回答は半数を超えた。一方、AIのリスクに関する内部監査を「すでに実施」を選んだ回答者は5.7％にとどまる。同調査からは、内部監査が追い切れていない、AI以外の領域も浮かび上がった。",
-        "published": "2026-11-27 01:50",
+        "title": "LINEヤフーは「処理時間2倍」の壁をどう突破した　戸田建設の事例と読むAIレディなデータ基盤",
+        "url": "https://www.itmedia.co.jp/enterprise/articles/2611/30/news018.html",
+        "summary": "生成AIを業務で使うほど、土台となるデータ基盤の出来が問われる。3PB超のDWHのクラウド移行と、約1600テーブルに増えた基盤の全社開放に向けた準備。2つの取り組みから、データ基盤づくりの勘所を探る。",
+        "published": "2026-11-30 00:30",
         "source": "ITmedia エンタープライズ",
         "icon": "JP",
         "priority": 2,
-        "freshness": 49.18279914972222,
+        "freshness": 2.876845436388889,
         "lang": "ja",
-        "hotness": 16.6,
+        "hotness": 26.6,
         "hotness_reasons": [
           "クロスソース:1社"
         ],
-        "easy": "「AIリスク監査の実施、わずか5.7％　内部監査が追い付かない「もう一つのリスク」とは？」についてのニュースです。",
+        "easy": "「LINEヤフーは「処理時間2倍」の壁をどう突破した　戸田建設の事例と読むAIレディなデータ基盤」についてのニュースです。",
+        "why": "テック業界の動向を把握するために注目されています。",
+        "glossary": [],
+        "tags": [
+          "ニュース"
+        ],
+        "impact": 50,
+        "reactions": []
+      },
+      {
+        "title": "「Fit to Standardの限界」とは何か？　AI時代におけるERPの役割を矢野経済研究所に聞く",
+        "url": "https://www.itmedia.co.jp/enterprise/articles/2611/25/news008.html",
+        "summary": "システムの標準機能に業務を合わせる「Fit to Standard」は日本企業にどの程度根付いているのか。AI時代におけるERPの役割とともに、矢野経済研究所のアナリストに聞いた。",
+        "published": "2026-11-30 00:00",
+        "source": "ITmedia エンタープライズ",
+        "icon": "JP",
+        "priority": 2,
+        "freshness": 3.376845436388889,
+        "lang": "ja",
+        "hotness": 26.6,
+        "hotness_reasons": [
+          "クロスソース:1社"
+        ],
+        "easy": "「「Fit to Standardの限界」とは何か？　AI時代におけるERPの役割を矢野経済研究所に聞く」についてのニュースです。",
         "why": "テック業界の動向を把握するために注目されています。",
         "glossary": [],
         "tags": [
@@ -1237,45 +1297,63 @@
     ],
     "hardware": [
       {
-        "title": "Caveman repurposes old mining rig for local AI, pools 72GB VRAM across mismatched GPUs",
-        "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/caveman-repurposes-old-mining-rig-for-local-ai-pools-72gb-vram-across-mismatched-gpus-pcie-x1-slot-hits-just-10-percent-load-while-running-a-120b-model",
-        "summary": "Caveman employs mining rig for local AI, finds a PCIe x1 slot is more than enough — link only 10% busy even when using multiple cards",
-        "published": "2026-11-28 14:00",
-        "source": "Tom's Hardware",
-        "icon": "TH",
-        "priority": 1,
-        "freshness": 13.01638138638889,
-        "lang": "en",
-        "hotness": 59.9,
+        "title": "Are atmospheric CO2 levels lowering our intelligence and making us anxious?",
+        "url": "https://www.researchgate.net/publication/328781907_Are_increasing_atmospheric_carbon_dioxide_levels_lowering_our_intelligence_and_making_us_anxious",
+        "score": 110,
+        "comments": 74,
+        "hn_id": 50693326,
+        "published": "2026-11-29 23:03",
+        "source": "Hacker News",
+        "icon": "HN",
+        "priority": 0,
+        "hotness": 63.2,
         "hotness_reasons": [
-          "HN関連(1155pts)",
-          "クロスソース:1社"
+          "HN:110pts",
+          "はてブ関連(46ブクマ)",
+          "クロスソース:2社"
         ],
-        "easy": "「Caveman repurposes old mining rig for local AI, pools 72GB VRAM across mismatched GPUs」についてのニュースです。",
+        "easy": "「Are atmospheric CO2 levels lowering our intelligence and making us anxious?」についてのニュースです。",
         "why": "テック業界の動向を把握するために注目されています。",
         "glossary": [],
         "tags": [
           "ニュース"
         ],
         "impact": 50,
-        "reactions": []
+        "reactions": [
+          {
+            "user": "tito",
+            "text": "CO2 obsessed guy here. It&#x27;s true that our human lungs have never breathed air sustained at 430 ppm.30 million years since the last time Earth was at these levels of CO2.A brief timeline:Homo sapi",
+            "platform": "HN"
+          },
+          {
+            "user": "persedes",
+            "text": "Depressing reality that this is already measurable in our blood.https:&#x2F;&#x2F;link.springer.com&#x2F;article&#x2F;10.1007&#x2F;s11869-026-01918-5...",
+            "platform": "HN"
+          },
+          {
+            "user": "tennysont",
+            "text": "My understanding is that CO2 is correlated with cognitive performance, but not causal. It simply acts as a proxy for ventilation. i.e., experiments with fresh air but high CO2 levels saw normal cognit",
+            "platform": "HN"
+          }
+        ]
       },
       {
-        "title": "Samsung is testing a feature that changes the angle of photos you’ve already taken",
-        "url": "https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera",
-        "summary": "Android Authority found code in the beta for One UI 9.5 referring to a feature called Recompose that might let you change the angle of a photo after you've taken it. The code is part of Samsung's Photo Editor app and builds on the existing Move tool. Users would be able to toggle between Move [&#8230;]",
-        "published": "2026-11-28 18:54",
+        "title": "How GoPro built a better action camera at the exact right time",
+        "url": "https://www.theverge.com/podcast/1045768/gopro-action-camera-version-history",
+        "summary": "The early days of GoPro are a prototypical Silicon Valley tale. One guy - Nick Woodman - gets obsessed with a new technology, and with a combination of smart ideas and sheer force of will builds a generational company. GoPro came along right as the internet became a mainstream phenomenon, and as social media caused [&#8230;]",
+        "published": "2026-11-29 17:14",
         "source": "The Verge Tech",
         "icon": "TV",
         "priority": 1,
-        "freshness": 8.100497830833334,
+        "freshness": 10.128271696666665,
         "lang": "en",
-        "hotness": 43.4,
+        "hotness": 62.1,
         "hotness_reasons": [
-          "HN関連(30pts)",
-          "クロスソース:2社"
+          "HN関連(204pts)",
+          "はてブ関連(12ブクマ)",
+          "クロスソース:6社"
         ],
-        "easy": "「Samsung is testing a feature that changes the angle of photos you’ve already taken」についてのニュースです。",
+        "easy": "「How GoPro built a better action camera at the exact right time」についてのニュースです。",
         "why": "テック業界の動向を把握するために注目されています。",
         "glossary": [],
         "tags": [
@@ -1285,20 +1363,22 @@
         "reactions": []
       },
       {
-        "title": "Banned Nvidia Blackwell AI racks surface in China — data center tied to $14M loan and alleged spy Alice Huang",
-        "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/banned-nvidia-blackwell-ai-racks-surface-in-china-data-center-tied-to-usd14m-loan-and-alleged-spy-alice-huang",
-        "summary": "Nvidia's Blackwell AI chips were installed in a Chinese data center linked to Alice Huang, a suspected spy. This is despite the high-performance AI server chips being under export controls.",
-        "published": "2026-11-28 15:22",
+        "title": "Best Cyber Monday gaming chair deals 2026",
+        "url": "https://www.tomshardware.com/peripherals/gaming-chairs/best-gaming-chair-deals-2026-discounts",
+        "summary": "The best Cyber Monday deals on gaming chairs for every budget, style, and comfort level. Upgrade your gaming chair with something high-quality.",
+        "published": "2026-11-29 22:28",
         "source": "Tom's Hardware",
         "icon": "TH",
         "priority": 1,
-        "freshness": 11.640825830833334,
+        "freshness": 4.909105646388889,
         "lang": "en",
-        "hotness": 41.9,
+        "hotness": 58.6,
         "hotness_reasons": [
-          "クロスソース:6社"
+          "HN関連(75pts)",
+          "はてブ関連(12ブクマ)",
+          "クロスソース:1社"
         ],
-        "easy": "「Banned Nvidia Blackwell AI racks surface in China — data center tied to $14M loan and alleged spy Alice Huang」についてのニュースです。",
+        "easy": "「Best Cyber Monday gaming chair deals 2026」についてのニュースです。",
         "why": "テック業界の動向を把握するために注目されています。",
         "glossary": [],
         "tags": [
@@ -1308,21 +1388,110 @@
         "reactions": []
       },
       {
-        "title": "A month with the iPhone Duo has changed how I use my phone",
-        "url": "https://techcrunch.com/2026/11/26/a-month-with-the-iphone-duo-has-changed-how-i-use-my-phone/",
-        "summary": "From reading more books to breaking mindless scrolling habits, Apple's foldable has changed my daily routines in ways I didn't anticipate.",
-        "published": "2026-11-26 17:00",
+        "title": "Best Cyber Monday gaming GPU deals 2026",
+        "url": "https://www.tomshardware.com/pc-components/gpus/best-gaming-graphics-card-gpu-deals-nvidia-rtx-amd-intel",
+        "summary": "Save money on GeForce, Radeon, and Arc graphics cards. We're constantly updating this list with the best Cyber Monday GPU deals across all sales at all retailers.",
+        "published": "2026-11-29 22:51",
+        "source": "Tom's Hardware",
+        "icon": "TH",
+        "priority": 1,
+        "freshness": 4.523827868611111,
+        "lang": "en",
+        "hotness": 54.9,
+        "hotness_reasons": [
+          "HN関連(200pts)",
+          "クロスソース:1社"
+        ],
+        "easy": "「Best Cyber Monday gaming GPU deals 2026」についてのニュースです。",
+        "why": "テック業界の動向を把握するために注目されています。",
+        "glossary": [],
+        "tags": [
+          "ニュース"
+        ],
+        "impact": 50,
+        "reactions": []
+      },
+      {
+        "title": "The AO3 outage that threw the fanfic world into chaos",
+        "url": "https://www.theverge.com/column/1042107/ao3-outage-fanfic",
+        "summary": "This is The Stepback, a weekly newsletter breaking down one essential story from the tech world. For more on internet culture, follow Stevie Bonifield. The Stepback arrives in our subscribers' inboxes at 8AM ET. Opt in for The Stepback here. How it started Everything seems to be breaking lately - Microsoft Outlook, iCloud, the nation's [&#8230;]",
+        "published": "2026-11-29 13:00",
+        "source": "The Verge Tech",
+        "icon": "TV",
+        "priority": 1,
+        "freshness": 14.377438363333333,
+        "lang": "en",
+        "hotness": 51.7,
+        "hotness_reasons": [
+          "HN関連(236pts)",
+          "クロスソース:4社"
+        ],
+        "easy": "「The AO3 outage that threw the fanfic world into chaos」についてのニュースです。",
+        "why": "テック業界の動向を把握するために注目されています。",
+        "glossary": [],
+        "tags": [
+          "ニュース"
+        ],
+        "impact": 50,
+        "reactions": []
+      },
+      {
+        "title": "Four federal cases trace $974M in Nvidia chips and servers to China",
+        "url": "https://ailately.com/articles/chip-smuggling-route-to-china",
+        "score": 248,
+        "comments": 103,
+        "hn_id": 50690625,
+        "published": "2026-11-29 18:28",
+        "source": "Hacker News",
+        "icon": "HN",
+        "priority": 0,
+        "hotness": 48.2,
+        "hotness_reasons": [
+          "HN:248pts",
+          "はてブ関連(46ブクマ)",
+          "クロスソース:1社"
+        ],
+        "easy": "「Four federal cases trace $974M in Nvidia chips and servers to China」についてのニュースです。",
+        "why": "テック業界の動向を把握するために注目されています。",
+        "glossary": [],
+        "tags": [
+          "ニュース"
+        ],
+        "impact": 50,
+        "reactions": [
+          {
+            "user": "tiffanyh",
+            "text": "To put this into perspective, just last quarter Nvidia did $115B in revenue ($450B annualized).Also, that $1B traced to China is over multiple years.",
+            "platform": "HN"
+          },
+          {
+            "user": "firefoxd",
+            "text": "I might be the last person at the party, but why is it bad for chinese companies to buy nvidia chips? I know the US made it illegal, but why?",
+            "platform": "HN"
+          },
+          {
+            "user": "treebeard901",
+            "text": "China can always enforce export controls on rare earth minerals and other parts of the supply chain nVidia relies on to retaliate. Even worse if Taiwan is blockaded or chooses reunification (based upo",
+            "platform": "HN"
+          }
+        ]
+      },
+      {
+        "title": "The best gadgets to gift the readers in your life this holiday season",
+        "url": "https://techcrunch.com/2026/11/29/the-6-best-gifts-for-book-lovers-this-holiday-season/",
+        "summary": "When it comes to gift shopping for the reader in your life, you can never go wrong with a book from their wish list. But if you want to think outside the pages, there are plenty of other gifts worth considering.",
+        "published": "2026-11-29 15:04",
         "source": "TechCrunch HW",
         "icon": "TC",
         "priority": 2,
-        "freshness": 58.016619758611114,
+        "freshness": 12.30662753888889,
         "lang": "en",
-        "hotness": 41.6,
+        "hotness": 46.6,
         "hotness_reasons": [
-          "はてブ関連(30ブクマ)",
-          "クロスソース:3社"
+          "はてブ関連(12ブクマ)",
+          "クロスソース:6社"
         ],
-        "easy": "「A month with the iPhone Duo has changed how I use my phone」についてのニュースです。",
+        "easy": "「The best gadgets to gift the readers in your life this holiday season」についてのニュースです。",
         "why": "テック業界の動向を把握するために注目されています。",
         "glossary": [],
         "tags": [
@@ -1332,90 +1501,18 @@
         "reactions": []
       },
       {
-        "title": "The Alexa Photo Frame is the Echo Show without the bits you hate",
-        "url": "https://www.theverge.com/tech/1043764/amazon-alexa-photo-frame-review",
-        "summary": "I have to face facts: I'm a digital hoarder. My son graduated high school this year, and to mark the occasion, I made him a scrapbook of his 12 years of school. He loved it, but one reaction surprised me: He said he'd never seen most of these photos. Unlike my childhood - documented in [&#8230;]",
-        "published": "2026-11-28 14:00",
-        "source": "The Verge Tech",
-        "icon": "TV",
-        "priority": 1,
-        "freshness": 13.016608941944444,
-        "lang": "en",
-        "hotness": 41.4,
-        "hotness_reasons": [
-          "HN関連(30pts)",
-          "クロスソース:2社"
-        ],
-        "easy": "「The Alexa Photo Frame is the Echo Show without the bits you hate」についてのニュースです。",
-        "why": "テック業界の動向を把握するために注目されています。",
-        "glossary": [],
-        "tags": [
-          "ニュース"
-        ],
-        "impact": 50,
-        "reactions": []
-      },
-      {
-        "title": "We built the best all-around DIY PC we could from Cyber Monday deals, and it's pretty sweet",
-        "url": "https://www.tomshardware.com/pc-components/we-built-the-best-all-around-diy-pc-we-could-from-cyber-monday-deals-and-its-pretty-sweet-get-core-ultra-7-270k-plus-cpu-power-and-rx-9070-xt-gaming-prowess-for-less-than-usd2500-this-black-friday-weekend",
-        "summary": "PC parts are more expensive than ever, but we dug through the best Cyber Monday deals around to build the best bang-for-the-buck PC we could in 2026 — and it's pretty sweet.",
-        "published": "2026-11-28 14:09",
-        "source": "Tom's Hardware",
-        "icon": "TH",
-        "priority": 1,
-        "freshness": 12.8599924975,
-        "lang": "en",
-        "hotness": 39.9,
-        "hotness_reasons": [
-          "クロスソース:1社"
-        ],
-        "easy": "「We built the best all-around DIY PC we could from Cyber Monday deals, and it's pretty sweet」についてのニュースです。",
-        "why": "テック業界の動向を把握するために注目されています。",
-        "glossary": [],
-        "tags": [
-          "ニュース"
-        ],
-        "impact": 50,
-        "reactions": []
-      },
-      {
-        "title": "Here’s how to make that new Black Friday TV look its best",
-        "url": "https://www.theverge.com/tech/1042700/change-these-tv-settings",
-        "summary": "It's the season of great deals on TVs. But once you get a new one home and set it up in your living room, it might not meet expectations when you turn it on. Maybe it's overly bright, or things just look… off. Luckily, there are some easy tweaks you can make so that new, [&#8230;]",
-        "published": "2026-11-28 13:00",
-        "source": "The Verge Tech",
-        "icon": "TV",
-        "priority": 1,
-        "freshness": 14.016608941944444,
-        "lang": "en",
-        "hotness": 39.9,
-        "hotness_reasons": [
-          "クロスソース:5社"
-        ],
-        "easy": "「Here’s how to make that new Black Friday TV look its best」についてのニュースです。",
-        "why": "テック業界の動向を把握するために注目されています。",
-        "glossary": [],
-        "tags": [
-          "ニュース"
-        ],
-        "impact": 50,
-        "reactions": []
-      },
-      {
-        "title": "【本日みつけたお買い得品】M6の最新Mac miniが1万6千円オフ。M5 Pro版も3万円引きに！",
-        "url": "https://pc.watch.impress.co.jp/docs/news/todays_sales/2160187.html",
-        "summary": "Amazonは11月27日から29日にかけて、ブラックフライデー先行セールを実施している。M6チップ搭載のApple「Mac mini(M6)」は、直近価格からの値引きで、16GBメモリ/256GB SSD版が1万6,000円引きの13万3,800円。16GBメモリ/512GB SSD版が1万5,000円引きの17万800円にて購入可能だ。",
-        "published": "2026-11-28 00:31",
+        "title": "【本日みつけたお買い得品】ベンキューのQD-OLEDゲーミングモニターが約2万5千円引き！ブラックフライデーセール",
+        "url": "https://pc.watch.impress.co.jp/docs/news/todays_sales/2160384.html",
+        "summary": "Amazonは、11月30日から12月7日までブラックフライデーセールを開催中だ。セールでは、ベンキュージャパンのゲーミングモニター「MOBIUZ EX271QMZ」が直近価格より2万4,497円安い6万9,800円で販売されている。",
+        "published": "2026-11-30 03:13",
         "source": "PC Watch",
         "icon": "JP",
         "priority": 1,
-        "freshness": 26.49944013138889,
+        "freshness": 0.1533213186111111,
         "lang": "ja",
-        "hotness": 21.9,
-        "hotness_reasons": [
-          "クロスソース:1社"
-        ],
-        "easy": "「【本日みつけたお買い得品】M6の最新Mac miniが1万6千円オフ。M5 Pro版も3万円引きに！」についてのニュースです。",
+        "hotness": 19.9,
+        "hotness_reasons": [],
+        "easy": "「【本日みつけたお買い得品】ベンキューのQD-OLEDゲーミングモニターが約2万5千円引き！ブラックフライデーセール」についてのニュースです。",
         "why": "テック業界の動向を把握するために注目されています。",
         "glossary": [],
         "tags": [
@@ -1425,18 +1522,18 @@
         "reactions": []
       },
       {
-        "title": "日本人の身長は約1500年間にわたって低下し続けていたことが判明",
-        "url": "https://gigazine.net/news/20261129-japanese-height-history/",
-        "summary": "人間の身長は遺伝的な要因だけでなく、成長期の栄養状態や健康状態にも左右されるため、過去の人々の生活水準を知る手がかりとなります。ドイツのテュービンゲン大学やマックス・プランク地球人類学研究所などの研究チームが、ヨーロッパとアジアの45カ国から出土した1万8457人分の骨格データを分析し、約7000年間にわたる人間の身長の変化と経済発展の関係を明らかにしました。続きを読む...",
-        "published": "2026-11-29 00:00",
-        "source": "GIGAZINE",
+        "title": "【本日みつけたお買い得品】プログラマー向け28型3:2モニターが約2万1千円引き。モニターアーム付属",
+        "url": "https://pc.watch.impress.co.jp/docs/news/todays_sales/2160359.html",
+        "summary": "Amazonは11月30日から12月7日にかけて、ブラックフライデーを実施中だ。28.2型モニターのベンキュー「RD280UA」は、直近価格から2万1,110円引きで、7万9,800円にて購入できる。",
+        "published": "2026-11-30 02:48",
+        "source": "PC Watch",
         "icon": "JP",
-        "priority": 2,
-        "freshness": 3.016953378611111,
+        "priority": 1,
+        "freshness": 0.5719324297222222,
         "lang": "ja",
-        "hotness": 16.6,
+        "hotness": 19.9,
         "hotness_reasons": [],
-        "easy": "「日本人の身長は約1500年間にわたって低下し続けていたことが判明」についてのニュースです。",
+        "easy": "「【本日みつけたお買い得品】プログラマー向け28型3:2モニターが約2万1千円引き。モニターアーム付属」についてのニュースです。",
         "why": "テック業界の動向を把握するために注目されています。",
         "glossary": [],
         "tags": [
@@ -1446,18 +1543,18 @@
         "reactions": []
       },
       {
-        "title": "化学者が消えるタトゥーを考案",
-        "url": "https://gigazine.net/news/20261129-invisivle-tatoo-inks/",
-        "summary": "UVライトを当てると浮かび上がり、UVライトを消してもしばらく見え続けるという「一定時間で消えるタトゥー」用のインクが開発されました。タトゥーのほか医療用途への応用も考えられています。続きを読む...",
-        "published": "2026-11-28 23:00",
-        "source": "GIGAZINE",
+        "title": "インクもテープカセットも不要、消耗品はラベルだけのプリンタが2,980円",
+        "url": "https://pc.watch.impress.co.jp/docs/news/2160358.html",
+        "summary": "ソースネクストは11月30日、インクやテープカセットが不要な小型ラベルプリンタ「DIGI+ポータブルミニサーマルプリンタ(DGP-PMP02)」を直販サイトで発売した。価格は3,980円。12月13日までは発売記念として2,980円で購入できる。",
+        "published": "2026-11-30 02:47",
+        "source": "PC Watch",
         "icon": "JP",
-        "priority": 2,
-        "freshness": 4.016953378611111,
+        "priority": 1,
+        "freshness": 0.5888768741666667,
         "lang": "ja",
-        "hotness": 16.6,
+        "hotness": 19.9,
         "hotness_reasons": [],
-        "easy": "「化学者が消えるタトゥーを考案」についてのニュースです。",
+        "easy": "「インクもテープカセットも不要、消耗品はラベルだけのプリンタが2,980円」についてのニュースです。",
         "why": "テック業界の動向を把握するために注目されています。",
         "glossary": [],
         "tags": [
@@ -1469,21 +1566,22 @@
     ],
     "funding": [
       {
-        "title": "Maple raises $5.3M to build AI products that protect your data, even from itself",
-        "url": "https://techcrunch.com/2026/11/24/maple-raises-5-3m-to-build-ai-products-that-protect-your-data-even-from-itself/",
-        "summary": "The startup's encrypted AI architecture is designed to prevent even the company itself from accessing users' private data.",
-        "published": "2026-11-24 21:19",
-        "source": "TechCrunch Startups",
+        "title": "Anthropic shares fall below IPO price, a worrying sign for AI startups",
+        "url": "https://techcrunch.com/2026/11/24/anthropic-shares-fall-below-ipo-price-a-worrying-sign-for-ai-startups/",
+        "summary": "Anthropic’s post-IPO slump could put pressure on AI startup valuations.",
+        "published": "2026-11-24 18:30",
+        "source": "TechCrunch VC",
         "icon": "TC",
-        "priority": 2,
-        "freshness": 101.68592635166667,
+        "priority": 1,
+        "freshness": 128.8661528875,
         "lang": "en",
-        "hotness": 40.4,
+        "hotness": 58.8,
         "hotness_reasons": [
-          "HN関連(176pts)",
-          "クロスソース:8社"
+          "HN関連(278pts)",
+          "はてブ関連(46ブクマ)",
+          "クロスソース:4社"
         ],
-        "easy": "「Maple raises $5.3M to build AI products that protect your data, even from itself」についてのニュースです。",
+        "easy": "「Anthropic shares fall below IPO price, a worrying sign for AI startups」についてのニュースです。",
         "why": "テック業界の動向を把握するために注目されています。",
         "glossary": [],
         "tags": [
@@ -1493,20 +1591,21 @@
         "reactions": []
       },
       {
-        "title": "Sakana AI’s CEO says its homegrown models are about more than Japan’s national security",
-        "url": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/",
-        "summary": "Sakana AI aims to strengthen Japan’s industrial competitiveness with homegrown AI models.",
-        "published": "2026-11-28 14:00",
+        "title": "Is the newsletter business slowing down?",
+        "url": "https://techcrunch.com/2026/11/29/is-the-newsletter-business-slowing-down/",
+        "summary": "Platforms like Substack and Beehiiv are navigating crowded inboxes, a maturing business, and AI.",
+        "published": "2026-11-29 20:20",
         "source": "TechCrunch Startups",
         "icon": "TC",
         "priority": 2,
-        "freshness": 13.017037462777777,
+        "freshness": 7.041278040833333,
         "lang": "en",
-        "hotness": 36.6,
+        "hotness": 54.0,
         "hotness_reasons": [
-          "クロスソース:10社"
+          "HN関連(307pts)",
+          "クロスソース:4社"
         ],
-        "easy": "「Sakana AI’s CEO says its homegrown models are about more than Japan’s national security」についてのニュースです。",
+        "easy": "「Is the newsletter business slowing down?」についてのニュースです。",
         "why": "テック業界の動向を把握するために注目されています。",
         "glossary": [],
         "tags": [
@@ -1523,37 +1622,14 @@
         "source": "Crunchbase News",
         "icon": "CB",
         "priority": 1,
-        "freshness": 111.00366860861111,
+        "freshness": 135.3645475502778,
         "lang": "en",
-        "hotness": 36.0,
+        "hotness": 50.7,
         "hotness_reasons": [
-          "HN関連(23pts)",
-          "クロスソース:6社"
+          "HN関連(316pts)",
+          "クロスソース:7社"
         ],
         "easy": "「AI Bias In HR: Why Polished Work Gets Overrated And What to Do About It」についてのニュースです。",
-        "why": "テック業界の動向を把握するために注目されています。",
-        "glossary": [],
-        "tags": [
-          "ニュース"
-        ],
-        "impact": 50,
-        "reactions": []
-      },
-      {
-        "title": "Anthropic shares fall below IPO price, a worrying sign for AI startups",
-        "url": "https://techcrunch.com/2026/11/24/anthropic-shares-fall-below-ipo-price-a-worrying-sign-for-ai-startups/",
-        "summary": "Anthropic’s post-IPO slump could put pressure on AI startup valuations.",
-        "published": "2026-11-24 18:30",
-        "source": "TechCrunch VC",
-        "icon": "TC",
-        "priority": 1,
-        "freshness": 104.50529849499999,
-        "lang": "en",
-        "hotness": 34.9,
-        "hotness_reasons": [
-          "クロスソース:3社"
-        ],
-        "easy": "「Anthropic shares fall below IPO price, a worrying sign for AI startups」についてのニュースです。",
         "why": "テック業界の動向を把握するために注目されています。",
         "glossary": [],
         "tags": [
@@ -1570,13 +1646,60 @@
         "source": "Crunchbase News",
         "icon": "CB",
         "priority": 1,
-        "freshness": 87.00339083083333,
+        "freshness": 111.36426977250001,
         "lang": "en",
-        "hotness": 34.9,
+        "hotness": 46.7,
         "hotness_reasons": [
-          "クロスソース:3社"
+          "HN関連(236pts)",
+          "クロスソース:5社"
         ],
         "easy": "「The Art of The Terrible Startup Name」についてのニュースです。",
+        "why": "テック業界の動向を把握するために注目されています。",
+        "glossary": [],
+        "tags": [
+          "ニュース"
+        ],
+        "impact": 50,
+        "reactions": []
+      },
+      {
+        "title": "India’s Astrobase raises $75M to build SpaceX-style reusable rockets",
+        "url": "https://techcrunch.com/2026/11/29/indias-astrobase-raises-75m-to-build-spacex-style-reusable-rockets/",
+        "summary": "The Bengaluru-based startup is targeting its first orbital launch in 2029 with a rocket powered by an engine using the same combustion cycle as SpaceX's Raptor.",
+        "published": "2026-11-30 00:00",
+        "source": "TechCrunch Startups",
+        "icon": "TC",
+        "priority": 2,
+        "freshness": 3.3779447075,
+        "lang": "en",
+        "hotness": 41.6,
+        "hotness_reasons": [
+          "クロスソース:2社"
+        ],
+        "easy": "「India’s Astrobase raises $75M to build SpaceX-style reusable rockets」についてのニュースです。",
+        "why": "テック業界の動向を把握するために注目されています。",
+        "glossary": [],
+        "tags": [
+          "ニュース"
+        ],
+        "impact": 50,
+        "reactions": []
+      },
+      {
+        "title": "Rocket, an Indian rival to Lovable and Replit, is shutting down",
+        "url": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/",
+        "summary": "Backed by Accel and Salesforce Ventures, Rocket says it was left with just months of runway after investors canceled a planned funding round.",
+        "published": "2026-11-29 15:36",
+        "source": "TechCrunch Startups",
+        "icon": "TC",
+        "priority": 2,
+        "freshness": 11.7779447075,
+        "lang": "en",
+        "hotness": 38.6,
+        "hotness_reasons": [
+          "クロスソース:6社"
+        ],
+        "easy": "「Rocket, an Indian rival to Lovable and Replit, is shutting down」についてのニュースです。",
         "why": "テック業界の動向を把握するために注目されています。",
         "glossary": [],
         "tags": [
@@ -1593,11 +1716,11 @@
         "source": "Crunchbase News",
         "icon": "CB",
         "priority": 1,
-        "freshness": 87.01450194194445,
+        "freshness": 111.37538088361111,
         "lang": "en",
         "hotness": 34.9,
         "hotness_reasons": [
-          "クロスソース:10社"
+          "クロスソース:8社"
         ],
         "easy": "「Your AI Startup’s Exit Is Being Shaped By The Deals You Sign Today」についてのニュースです。",
         "why": "テック業界の動向を把握するために注目されています。",
@@ -1616,11 +1739,11 @@
         "source": "Crunchbase News",
         "icon": "CB",
         "priority": 1,
-        "freshness": 111.0111686086111,
+        "freshness": 135.37204755027778,
         "lang": "en",
         "hotness": 34.9,
         "hotness_reasons": [
-          "クロスソース:5社"
+          "クロスソース:6社"
         ],
         "easy": "「Startups Are Picking Names That Can Work Even If The Original Business Model Doesn’t」についてのニュースです。",
         "why": "テック業界の動向を把握するために注目されています。",
@@ -1639,7 +1762,7 @@
         "source": "Crunchbase News",
         "icon": "CB",
         "priority": 1,
-        "freshness": 135.01172416416665,
+        "freshness": 159.37260310583335,
         "lang": "en",
         "hotness": 34.9,
         "hotness_reasons": [
@@ -1655,44 +1778,20 @@
         "reactions": []
       },
       {
-        "title": "AI data centers are becoming harder to build, and neoclouds are feeling it",
-        "url": "https://techcrunch.com/podcast/ai-data-centers-are-becoming-harder-to-build-and-neoclouds-are-feeling-it/",
-        "summary": "⁠Nvidia has made clear⁠ it won&#8217;t backstop an AI data center until it&#8217;s nearly ready to run, and that&#8217;s landing just as neoclouds report construction delays and more expensive debt. The message to developers is that land, power, and a finished building matter more than a pitch deck.  ⁠Anita Verma-Lallian⁠ has been selling exactly that. [&#8230;]",
-        "published": "2026-11-25 15:41",
+        "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
+        "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
+        "summary": "Anthropic has been trying to address accusations that the company’s chatbot Claude is sabotaging certain types of work.",
+        "published": "2026-11-28 20:45",
         "source": "TechCrunch Startups",
         "icon": "TC",
         "priority": 2,
-        "freshness": 83.321759685,
+        "freshness": 30.6279447075,
         "lang": "en",
-        "hotness": 32.8,
+        "hotness": 33.6,
         "hotness_reasons": [
-          "HN関連(23pts)",
           "クロスソース:9社"
         ],
-        "easy": "「AI data centers are becoming harder to build, and neoclouds are feeling it」についてのニュースです。",
-        "why": "テック業界の動向を把握するために注目されています。",
-        "glossary": [],
-        "tags": [
-          "ニュース"
-        ],
-        "impact": 50,
-        "reactions": []
-      },
-      {
-        "title": "This new sports app is designed specifically for women’s sports",
-        "url": "https://techcrunch.com/2026/11/28/this-new-sports-app-is-designed-specifically-for-womens-sports/",
-        "summary": "A new sports app is looking to change the way fans engage with women’s sports — without real-money gambling.",
-        "published": "2026-11-28 16:43",
-        "source": "TechCrunch Startups",
-        "icon": "TC",
-        "priority": 2,
-        "freshness": 10.289537462777776,
-        "lang": "en",
-        "hotness": 31.6,
-        "hotness_reasons": [
-          "クロスソース:2社"
-        ],
-        "easy": "「This new sports app is designed specifically for women’s sports」についてのニュースです。",
+        "easy": "「Anthropic denies that Claude is ‘trained to sabotage work’」についてのニュースです。",
         "why": "テック業界の動向を把握するために注目されています。",
         "glossary": [],
         "tags": [
@@ -1705,221 +1804,179 @@
   },
   "hn_top": [
     {
-      "title": "PocketBase has moved off GitHub",
-      "url": "https://github.com/pocketbase/pocketbase/issues/7872",
-      "score": 206,
-      "comments": 89,
-      "hn_id": 50682659,
-      "published": "2026-11-28 22:12",
+      "title": "Claude and I found a dwarf planet candidate",
+      "url": "https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate",
+      "score": 187,
+      "comments": 87,
+      "hn_id": 50693649,
+      "published": "2026-11-29 23:39",
+      "source": "Hacker News",
+      "icon": "HN",
+      "priority": 0,
+      "hotness": 46.2,
+      "hotness_reasons": [
+        "HN:187pts",
+        "クロスソース:2社"
+      ]
+    },
+    {
+      "title": "Post-Quantum Encryption Adoption",
+      "url": "https://radar.cloudflare.com/post-quantum",
+      "score": 124,
+      "comments": 46,
+      "hn_id": 50693569,
+      "published": "2026-11-29 23:31",
       "source": "Hacker News",
       "icon": "HN",
       "priority": 0,
       "hotness": 28.2,
       "hotness_reasons": [
-        "HN:206pts"
+        "HN:124pts"
       ]
     },
     {
-      "title": "Audible removes download option for purchased audiobooks",
-      "url": "https://consumerrights.wiki/w/Audible_removes_download_option_for_purchased_audiobooks",
-      "score": 1155,
-      "comments": 444,
-      "hn_id": 50676723,
-      "published": "2026-11-28 11:51",
+      "title": "Anthropic has made a major breakthrough in theoretical cryptanalysis",
+      "url": "https://twitter.com/AndrewCurran_/status/2127127873802911864",
+      "score": 278,
+      "comments": 212,
+      "hn_id": 50691466,
+      "published": "2026-11-29 19:54",
+      "source": "Hacker News",
+      "icon": "HN",
+      "priority": 0,
+      "hotness": 46.2,
+      "hotness_reasons": [
+        "HN:278pts",
+        "クロスソース:2社"
+      ]
+    },
+    {
+      "title": "Cyanobacterium can adapt to simulated Martian conditions",
+      "url": "https://bioengineer.org/simulated-martian-conditions-reshape-cyanobacterial-growth-and-lipid-metabolism-for-space-missions/",
+      "score": 57,
+      "comments": 16,
+      "hn_id": 50693623,
+      "published": "2026-11-29 23:36",
       "source": "Hacker News",
       "icon": "HN",
       "priority": 0
     },
     {
-      "title": "Show HN: I made a tiny live replica of SFO",
-      "url": "https://tinysfo.com/",
-      "score": 326,
-      "comments": 108,
-      "hn_id": 50681616,
-      "published": "2026-11-28 20:19",
+      "title": "If you want failover to work well, use it often",
+      "url": "https://bencane.com/posts/2026-11-25-failover-often/",
+      "score": 318,
+      "comments": 83,
+      "hn_id": 50689816,
+      "published": "2026-11-29 17:02",
       "source": "Hacker News",
       "icon": "HN",
-      "priority": 0
+      "priority": 0,
+      "hotness": 73.2,
+      "hotness_reasons": [
+        "HN:318pts(注目)",
+        "はてブ関連(12ブクマ)",
+        "クロスソース:5社"
+      ],
+      "easy": "「If you want failover to work well, use it often」についてのニュースです。",
+      "why": "テック業界の動向を把握するために注目されています。",
+      "glossary": [],
+      "tags": [
+        "ニュース"
+      ],
+      "impact": 50,
+      "reactions": [
+        {
+          "user": "trollbridge",
+          "text": "A thousand times, yes. I now do rolling reboots in my clusters, partly because I needed to get a lot better about keeping them patched.Once you trust your HA, you just take the server or service offli",
+          "platform": "HN"
+        },
+        {
+          "user": "BWStearns",
+          "text": "I think there&#x27;s a broader point here, which is if you want _anything_ to work well, use it often. Bugs spawn easier in rarely exercised code. One of the things I&#x27;ll often push at work is tha",
+          "platform": "HN"
+        },
+        {
+          "user": "romanhn",
+          "text": "I like the idea of injecting failover into the release process. Another similar approach is chaos engineering, where you intentionally introduce failures to validate your systems&#x27; reliability.Whe",
+          "platform": "HN"
+        }
+      ]
     },
     {
-      "title": "The importance of understanding what the fuck is going on",
-      "url": "https://blog.jsbarretto.com/post/understanding",
-      "score": 127,
-      "comments": 73,
-      "hn_id": 50682381,
-      "published": "2026-11-28 21:41",
-      "source": "Hacker News",
-      "icon": "HN",
-      "priority": 0
-    },
-    {
-      "title": "Lua as a Query Language",
-      "url": "https://remy.wang/blog/lua-ql.html",
-      "score": 35,
-      "comments": 8,
-      "hn_id": 50683565,
-      "published": "2026-11-29 00:09",
-      "source": "Hacker News",
-      "icon": "HN",
-      "priority": 0
-    },
-    {
-      "title": "Gmail \"Send as\" ends January 2027",
-      "url": "https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing",
-      "score": 301,
-      "comments": 190,
-      "hn_id": 50681509,
-      "published": "2026-11-28 20:07",
+      "title": "Researchers make AI text generation up to 7.5x faster without changing output",
+      "url": "https://arxiv.org/abs/2611.33896",
+      "score": 21,
+      "comments": 1,
+      "hn_id": 50694426,
+      "published": "2026-11-30 01:08",
       "source": "Hacker News",
       "icon": "HN",
       "priority": 0,
       "hotness": 38.2,
       "hotness_reasons": [
-        "HN:301pts(注目)"
-      ]
-    },
-    {
-      "title": "Does Task Framing Change How Claude Code Works? A Preliminary Study",
-      "url": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
-      "score": 924,
-      "comments": 359,
-      "hn_id": 50676390,
-      "published": "2026-11-28 10:37",
-      "source": "Hacker News",
-      "icon": "HN",
-      "priority": 0,
-      "hotness": 68.2,
-      "hotness_reasons": [
-        "HN:924pts(超注目)",
         "クロスソース:2社"
-      ],
-      "easy": "「Does Task Framing Change How Claude Code Works? A Preliminary Study」についてのニュースです。",
-      "why": "テック業界の動向を把握するために注目されています。",
-      "glossary": [],
-      "tags": [
-        "ニュース"
-      ],
-      "impact": 50,
-      "reactions": [
-        {
-          "user": "seizethecheese",
-          "text": "Beyond sabotage, their ToS says plainly that building competing products is forbidden. I agree with such clauses \nfor reverse engineering, but this is egregiously anticompetitive for a productivity to",
-          "platform": "HN"
-        },
-        {
-          "user": "postalcoder",
-          "text": "In retrospect, it should be no surprise to us that Claude is sandbagging. Why? Because Anthropic wrote the paper on how to do it without getting detected:https:&#x2F;&#x2F;alignment.anthropic.com&#x2F",
-          "platform": "HN"
-        },
-        {
-          "user": "mapontosevenths",
-          "text": "I&#x27;ve been using Fable in an advisory role for some LLM experiments in conjunction with Astra. I just asked Fable about it, and it claimed not to be aware of any sabotage or intentionally weak adv",
-          "platform": "HN"
-        }
       ]
     },
     {
-      "title": "Computer Disease (2020)",
-      "url": "https://blog.adafruit.com/2020/01/13/richard-feynman-on-computer-disease/",
-      "score": 207,
-      "comments": 78,
-      "hn_id": 50679708,
-      "published": "2026-11-28 17:12",
+      "title": "Banned from Google?",
+      "url": "https://bannedfromgoogle.com/",
+      "score": 326,
+      "comments": 146,
+      "hn_id": 50693315,
+      "published": "2026-11-29 23:02",
       "source": "Hacker News",
       "icon": "HN",
       "priority": 0
     },
     {
-      "title": "Show HN: Peat, a fork of Neon's serverless Postgres, on Postgres 18 and 19",
-      "url": "https://github.com/Zabaca/peat",
-      "score": 45,
-      "comments": 8,
-      "hn_id": 50682897,
-      "published": "2026-11-28 22:39",
+      "title": "Lessons from Charlie Munger's Harvard School Commencement Speech",
+      "url": "https://www.umr.io/blog/charlie-munger-harvard-speech",
+      "score": 16,
+      "comments": 3,
+      "hn_id": 50694650,
+      "published": "2026-11-30 01:40",
       "source": "Hacker News",
       "icon": "HN",
-      "priority": 0,
-      "hotness": 31.2,
-      "hotness_reasons": [
-        "クロスソース:2社"
-      ],
-      "easy": "「Show HN: Peat, a fork of Neon's serverless Postgres, on Postgres 18 and 19」についてのニュースです。",
-      "why": "テック業界の動向を把握するために注目されています。",
-      "glossary": [],
-      "tags": [
-        "ニュース"
-      ],
-      "impact": 50,
-      "reactions": [
-        {
-          "user": "peter_d_sherman",
-          "text": "&gt;&quot;What it isServerless Postgres, with storage separated from compute&quot;(Which is a very good idea, btw!)Observation: All future databases should be written like this, that is, with a clear ",
-          "platform": "HN"
-        },
-        {
-          "user": "uptownhr",
-          "text": "I wanted branches, restore to any moment and scale to zero for my own Postgres on Kubernetes. I first built it on standard Postgres: CloudNativePG, ZFS snapshots for branches and a gateway I wrote for",
-          "platform": "HN"
-        },
-        {
-          "user": "fwip",
-          "text": "If this project is worth anything to you, it would probably be worth it to write the readme in your own words.",
-          "platform": "HN"
-        }
-      ]
+      "priority": 0
     },
     {
-      "title": "Silently degrading the model's capabilities is sabotage",
-      "url": "https://twitter.com/TimSweeneyEpic/status/2126682647862862063",
-      "score": 678,
-      "comments": 279,
-      "hn_id": 50678901,
-      "published": "2026-11-28 15:55",
+      "title": "Self-hosted software development factory",
+      "url": "https://kudmitry.com/articles/self-hosted-software-development-factory/",
+      "score": 56,
+      "comments": 33,
+      "hn_id": 50693617,
+      "published": "2026-11-29 23:36",
+      "source": "Hacker News",
+      "icon": "HN",
+      "priority": 0
+    },
+    {
+      "title": "TrojanMaxxing: One-shotting VLM backdoors with weight-space programming",
+      "url": "https://arxiv.org/abs/2611.27425",
+      "score": 201,
+      "comments": 69,
+      "hn_id": 50689903,
+      "published": "2026-11-29 17:12",
       "source": "Hacker News",
       "icon": "HN",
       "priority": 0,
-      "hotness": 61.2,
+      "hotness": 28.2,
       "hotness_reasons": [
-        "HN:678pts(超注目)",
-        "クロスソース:2社"
-      ],
-      "easy": "「Silently degrading the model's capabilities is sabotage」についてのニュースです。",
-      "why": "テック業界の動向を把握するために注目されています。",
-      "glossary": [],
-      "tags": [
-        "ニュース"
-      ],
-      "impact": 50,
-      "reactions": [
-        {
-          "user": "Routine8502",
-          "text": "I agree with the responses to him, in that it&#x27;s also fraud. I paid for a certain product. Silently giving me a worse product is, literally, fraud. You would not accept this in any other industry.",
-          "platform": "HN"
-        },
-        {
-          "user": "827a",
-          "text": "In theory I agree, but in practice there&#x27;s very fine, gray lines between &quot;the model is bad at X&quot;, &quot;the model was made to be bad at X&quot;, and &quot;the model misrepresents its ca",
-          "platform": "HN"
-        },
-        {
-          "user": "matheusmoreira",
-          "text": "It&#x27;s crazy to me that people are actually saying otherwise. I mean, we all discussed this extensively here on HN when Fable first came out. I thought it was public knowledge.https:&#x2F;&#x2F;new",
-          "platform": "HN"
-        }
+        "HN:201pts"
       ]
     }
   ],
   "breaking": [
     {
-      "text": "「Does Task Framing Change How Claude Code Works? A Preliminary Study」についてのニュースです。",
+      "text": "「If you want failover to work well, use it often」についてのニュースです。",
       "level": "orange"
     },
     {
-      "text": "「Silently degrading the model's capabilities is sabotage」についてのニュースです。",
+      "text": "「So you want to build a mainstream formally verifiable language」についてのニュースです。",
       "level": "orange"
     },
     {
-      "text": "「Anthropic denies that Claude is ‘trained to sabotage work’」についてのニュースです。",
+      "text": "「Google Antigravity ACP using \"custom-agent\" consumes 4x quota per token」についてのニュースです。",
       "level": "orange"
     }
   ]
