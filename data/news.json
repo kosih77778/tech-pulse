@@ -1,23 +1,142 @@
 {
-  "updated_at": "2026-12-06 12:14 JST",
-  "updated_utc": "2026-12-06T03:14:47Z",
+  "updated_at": "2026-12-07 12:27 JST",
+  "updated_utc": "2026-12-07T03:27:08Z",
   "tabs": {
     "ai": [
       {
+        "title": "Making open-source models reliable research assistants for mathematicians",
+        "url": "https://hy.tencent.ai/research/hymath?langVersion=en",
+        "score": 814,
+        "comments": 296,
+        "hn_id": 50784883,
+        "published": "2026-12-06 16:04",
+        "source": "Hacker News",
+        "icon": "HN",
+        "priority": 0,
+        "hotness": 68.2,
+        "hotness_reasons": [
+          "HN:814pts(超注目)",
+          "クロスソース:7社"
+        ],
+        "easy": "「Making open-source models reliable research assistants for mathematicians」についてのニュースです。",
+        "why": "テック業界の動向を把握するために注目されています。",
+        "glossary": [],
+        "tags": [
+          "ニュース"
+        ],
+        "impact": 50,
+        "reactions": [
+          {
+            "user": "lsb",
+            "text": "What&#x27;s most impressive is that they&#x27;re only a 35 on the Artificial Analysis Intelligence index, and some of the models that they compare themselves to are triple the size (hy4 is 800b parame",
+            "platform": "HN"
+          },
+          {
+            "user": "albert_e",
+            "text": "Since there is some confusion about whether 65 is the total number of problems solved or just the age (in years) of one problem solved ...&gt; A total of 65 open mathematical problems were solved by T",
+            "platform": "HN"
+          },
+          {
+            "user": "buildbot",
+            "text": "Interestingly, it looks like Hy4-Flash is extremely good at lean as well - I have been running AutoFormBench[1,2], a Lean formalization benchmark on some locally hosted and cloud models. On the same s",
+            "platform": "HN"
+          }
+        ]
+      },
+      {
+        "title": "LLM UI smells and how to avoid them",
+        "url": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
+        "score": 797,
+        "comments": 286,
+        "hn_id": 50783703,
+        "published": "2026-12-06 13:36",
+        "source": "Hacker News",
+        "icon": "HN",
+        "priority": 0,
+        "hotness": 68.2,
+        "hotness_reasons": [
+          "HN:797pts(超注目)",
+          "クロスソース:3社"
+        ],
+        "easy": "「LLM UI smells and how to avoid them」についてのニュースです。",
+        "why": "テック業界の動向を把握するために注目されています。",
+        "glossary": [],
+        "tags": [
+          "ニュース"
+        ],
+        "impact": 50,
+        "reactions": [
+          {
+            "user": "taylorfinley",
+            "text": "&quot;Author&quot; here. I didn&#x27;t submit this to HN and never intended it to be shared on the front page. Certainly not how I would write anything I was trying to share broadly. This is intended ",
+            "platform": "HN"
+          },
+          {
+            "user": "sunrunner",
+            "text": "&gt; The exact same sickness has infected AI-generated software.I&#x27;m not sure that AI is the only cause of this, even if it is exacerbating the trend. Apple have been doing this presumably from hu",
+            "platform": "HN"
+          },
+          {
+            "user": "bonplan23",
+            "text": "I always imagined it like this: If you prompt an agent to &quot;build me good and professional looking thing x&quot; you basically get the most average thing that matches that description. Essentially",
+            "platform": "HN"
+          }
+        ]
+      },
+      {
+        "title": "The bitter lesson for agent memory",
+        "url": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
+        "score": 581,
+        "comments": 178,
+        "hn_id": 50779419,
+        "published": "2026-12-06 00:06",
+        "source": "Hacker News",
+        "icon": "HN",
+        "priority": 0,
+        "hotness": 68.2,
+        "hotness_reasons": [
+          "HN:581pts(超注目)",
+          "クロスソース:10社"
+        ],
+        "easy": "「The bitter lesson for agent memory」についてのニュースです。",
+        "why": "テック業界の動向を把握するために注目されています。",
+        "glossary": [],
+        "tags": [
+          "ニュース"
+        ],
+        "impact": 50,
+        "reactions": [
+          {
+            "user": "gradienthiker",
+            "text": "Author of the essay here! Didn&#x27;t expect it to cause such a stir, seems like it articulated what people were already latently feeling.A lot of complexity in memory design breaks down when you fram",
+            "platform": "HN"
+          },
+          {
+            "user": "vintermann",
+            "text": "I think there&#x27;s a more general principle (or, more specific than the &quot;bitter lesson&quot;): Don&#x27;t throw away information until you absolutely have to. This is a principle I&#x27;ve live",
+            "platform": "HN"
+          },
+          {
+            "user": "peterbell_nyc",
+            "text": "Naive memory systems suck. We almost never specify temporality or scope when we make statements and the agents end up generalizing incorrectly and start lawyering when we try to do things in the futur",
+            "platform": "HN"
+          }
+        ]
+      },
+      {
         "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
         "url": "https://www.anthropic.com/news/joint-statement-cryptography",
-        "score": 944,
-        "comments": 678,
+        "score": 1222,
+        "comments": 817,
         "hn_id": 50775641,
         "published": "2026-12-05 17:22",
         "source": "Hacker News",
         "icon": "HN",
         "priority": 0,
-        "hotness": 78.2,
+        "hotness": 68.2,
         "hotness_reasons": [
-          "HN:944pts(超注目)",
-          "はてブ関連(13ブクマ)",
-          "クロスソース:11社"
+          "HN:1222pts(超注目)",
+          "クロスソース:9社"
         ],
         "easy": "「Joint statement from Anthropic and OpenAI on recent advances in cryptography」についてのニュースです。",
         "why": "テック業界の動向を把握するために注目されています。",
@@ -45,22 +164,21 @@
         ]
       },
       {
-        "title": "Anthropic is not living up to its ideals",
-        "url": "https://www.lesswrong.com/posts/Drj97tmuiWF3e9Xya/anthropic-is-not-living-up-to-its-ideals",
-        "score": 309,
-        "comments": 207,
-        "hn_id": 50777628,
-        "published": "2026-12-05 20:43",
+        "title": "Local models are good enough now",
+        "url": "https://www.potluria.com/blog/local-models-are-good-enough-now",
+        "score": 535,
+        "comments": 428,
+        "hn_id": 50783316,
+        "published": "2026-12-06 12:32",
         "source": "Hacker News",
         "icon": "HN",
         "priority": 0,
-        "hotness": 73.2,
+        "hotness": 61.2,
         "hotness_reasons": [
-          "HN:309pts(注目)",
-          "はてブ関連(13ブクマ)",
-          "クロスソース:9社"
+          "HN:535pts(超注目)",
+          "クロスソース:2社"
         ],
-        "easy": "「Anthropic is not living up to its ideals」についてのニュースです。",
+        "easy": "「Local models are good enough now」についてのニュースです。",
         "why": "テック業界の動向を把握するために注目されています。",
         "glossary": [],
         "tags": [
@@ -69,63 +187,38 @@
         "impact": 50,
         "reactions": [
           {
-            "user": "prtmnth",
-            "text": "I don&#x27;t think Anthropic is better or worse than any other frontier AI model company. If left unchecked could they go the way of evil? Absolutely! I feel the strongest way for a company to live up",
+            "user": "Aurornis",
+            "text": "&gt; I shirked my Claude subscription usage a few months ago when Qwen3.8-27B released. I felt confident to say this because Qwen3.8-27B is the first open weight model that, ancedotely, solves nearly ",
             "platform": "HN"
           },
           {
-            "user": "grej",
-            "text": "I cancelled my personal Anthropic subscription today. They&#x27;ve completely lost my trust.",
+            "user": "andai",
+            "text": "Had a bit of deja vu! Six months ago:Running local models is good nowhttps:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=48555993Whose author mentioned Gemma 4 26B A4B as the turning point.TFA mention",
             "platform": "HN"
           },
           {
-            "user": "rancar2",
-            "text": "To bring things back to reality, I wouldn’t hold any one individual to saying two true things that are opposite but true to full account (as they seem contradictory in a narrowed context) as reality i",
+            "user": "alexhans",
+            "text": "I&#x27;ve been using local models for a while and for me the point has always been about measuring what &quot;good enough&quot; means in your context and determining what type of control do you need f",
             "platform": "HN"
           }
         ]
       },
       {
-        "title": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
-        "url": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
-        "summary": "OpenAI and Anthropic released a joint statement saying they had separately identified weaknesses in the cryptography that underlies internet security. These flaws are baked into the mathematics of our current cryptographic systems. The companies say they immediately disclosed these weaknesses to the US government and acknowledged that they were the \"frontier SI companies\" referred to [&#8230;]",
-        "published": "2026-12-05 19:49",
-        "source": "The Verge AI",
-        "icon": "TV",
-        "priority": 1,
-        "freshness": 7.363570981944444,
-        "lang": "en",
-        "hotness": 71.9,
-        "hotness_reasons": [
-          "HN関連(944pts)",
-          "はてブ関連(13ブクマ)",
-          "クロスソース:9社"
-        ],
-        "easy": "「OpenAI and Anthropic found ‘weaknesses’ in internet cryptography」についてのニュースです。",
-        "why": "テック業界の動向を把握するために注目されています。",
-        "glossary": [],
-        "tags": [
-          "ニュース"
-        ],
-        "impact": 50,
-        "reactions": []
-      },
-      {
-        "title": "Intellectual Debt After Generative AI",
-        "url": "https://www.noemamag.com/intellectual-debt-after-generative-ai/",
-        "score": 691,
-        "comments": 468,
-        "hn_id": 50757517,
-        "published": "2026-12-04 07:24",
+        "title": "I randomly started caring about coconut water",
+        "url": "https://natewooding.com/blog/how-i-randomly-started-caring-about-coconut-water.html",
+        "score": 359,
+        "comments": 232,
+        "hn_id": 50716851,
+        "published": "2026-12-01 16:14",
         "source": "Hacker News",
         "icon": "HN",
         "priority": 0,
-        "hotness": 68.2,
+        "hotness": 56.2,
         "hotness_reasons": [
-          "HN:691pts(超注目)",
-          "クロスソース:1社"
+          "HN:359pts(注目)",
+          "クロスソース:2社"
         ],
-        "easy": "「Intellectual Debt After Generative AI」についてのニュースです。",
+        "easy": "「I randomly started caring about coconut water」についてのニュースです。",
         "why": "テック業界の動向を把握するために注目されています。",
         "glossary": [],
         "tags": [
@@ -134,88 +227,38 @@
         "impact": 50,
         "reactions": [
           {
-            "user": "bentt",
-            "text": "This makes me think of the physical debt that was incurred in the past 50-100 years.Used to be that strength was such an asset in the world and was part of a person&#x27;s employability, self-worth, e",
+            "user": "saturn8601",
+            "text": "I miss &quot;CocoZona&quot; It was Arizona Beverage Company&#x27;s attempt to enter this market. It evokes memories of summer 2011: some of the most carefree times in my life. I finally stopped screwi",
             "platform": "HN"
           },
           {
-            "user": "janpeuker",
-            "text": "&gt; Or as Joan Didion put it in “Why I Write,” first published in “The New York Times Book Review” in 1976: “I write entirely to find out what I’m thinking.” Whether or not you’re a “writer,” writing",
+            "user": "bordercontrol",
+            "text": "I am happy for OP, but it&#x27;s so weird for me to see this, as I care a lot about coconuts too, but fresh ones. I&#x27;ve been living in the Asia-Pacific region for years now, and I always buy fresh",
             "platform": "HN"
           },
           {
-            "user": "randcraw",
-            "text": "Fabulous article.  The most insightful and best documented philosophy piece on AI I&#x27;ve read in years.One big contrary point occurs to me:  does the technical debt incurred by the use of AI need t",
+            "user": "manmal",
+            "text": "Fun fact, coconut water is one of the very few relevant sources of queuine (unpasteurized is best):&gt; Because queuine is necessary for healthy cellular function in animals, but is produced exclusive",
             "platform": "HN"
           }
         ]
       },
       {
-        "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
-        "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
-        "summary": "OpenAI and Anthropic released a joint statement discussing recent research that apparently set off alarms at federal security agencies.",
-        "published": "2026-12-05 20:22",
-        "source": "TechCrunch AI",
-        "icon": "TC",
-        "priority": 1,
-        "freshness": 6.8112672072222225,
-        "lang": "en",
-        "hotness": 67.3,
-        "hotness_reasons": [
-          "HN関連(309pts)",
-          "はてブ関連(13ブクマ)",
-          "クロスソース:8社"
-        ],
-        "easy": "「OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’」についてのニュースです。",
-        "why": "テック業界の動向を把握するために注目されています。",
-        "glossary": [],
-        "tags": [
-          "ニュース"
-        ],
-        "impact": 50,
-        "reactions": []
-      },
-      {
-        "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
-        "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
-        "summary": "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected.",
-        "published": "2026-12-05 09:00",
-        "source": "OpenAI Blog",
-        "icon": "O",
-        "priority": 2,
-        "freshness": 18.1893694875,
-        "lang": "en",
-        "hotness": 66.6,
-        "hotness_reasons": [
-          "HN関連(944pts)",
-          "はてブ関連(13ブクマ)",
-          "クロスソース:9社"
-        ],
-        "easy": "「Joint statement from OpenAI and Anthropic on recent advances in cryptography」についてのニュースです。",
-        "why": "テック業界の動向を把握するために注目されています。",
-        "glossary": [],
-        "tags": [
-          "ニュース"
-        ],
-        "impact": 50,
-        "reactions": []
-      },
-      {
-        "title": "Mistral Vibe: The coding agent for chonky codebases",
-        "url": "https://mistral.ai/products/vibe/",
-        "score": 342,
-        "comments": 119,
-        "hn_id": 50774578,
-        "published": "2026-12-05 15:38",
+        "title": "NSA weighing restrictions on AI-powered cryptography work",
+        "url": "https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/",
+        "score": 188,
+        "comments": 163,
+        "hn_id": 50787397,
+        "published": "2026-12-06 20:29",
         "source": "Hacker News",
         "icon": "HN",
         "priority": 0,
-        "hotness": 63.2,
+        "hotness": 53.2,
         "hotness_reasons": [
-          "HN:342pts(注目)",
-          "クロスソース:7社"
+          "HN:188pts",
+          "クロスソース:10社"
         ],
-        "easy": "「Mistral Vibe: The coding agent for chonky codebases」についてのニュースです。",
+        "easy": "「NSA weighing restrictions on AI-powered cryptography work」についてのニュースです。",
         "why": "テック業界の動向を把握するために注目されています。",
         "glossary": [],
         "tags": [
@@ -224,38 +267,37 @@
         "impact": 50,
         "reactions": [
           {
-            "user": "Joeri",
-            "text": "I’ve been trying it as an alternative to claude for the past week or so.For chat it was basically the same. Apparently I don’t do anything in chat that needs opus level intelligence. Deep research was",
+            "user": "ComplexSystems",
+            "text": "I don&#x27;t even know what to make of this.On the one hand, it reminds me of the ban on encryption we had in the 90s.On the other hand, I&#x27;m increasingly feeling like encryption may simply just b",
             "platform": "HN"
           },
           {
-            "user": "kaffekaka",
-            "text": "I use Mistral at home, for anti-US reasons basically. It is good enough, you rarely need the top notch model for bog-standard development.I have noticed some glitches with Mistral Large 4 but that was",
+            "user": "dantillberg",
+            "text": "This move suggests to me that NSA believes that there exist major classical cryptanalytical weakness in popular cryptographic schemes, either beyond or more broadly applicable than eg the n^1&#x2F;3 a",
             "platform": "HN"
           },
           {
-            "user": "baoooooooooooo",
-            "text": "Is this a harness rebrand? I have to be honest, I’m properly awake and sober and yet cannot for the life of me figure out what this page is about. I got kinda excited seeing the headline but then… why",
+            "user": "davesque",
+            "text": "This was a concern I had when I heard that frontier labs were working with the NSA. My thinking was that this might lead the government to fear frontier labs and to imagine that they might be justifie",
             "platform": "HN"
           }
         ]
       },
       {
-        "title": "AnthropicとOpenAIが共同声明　AIによる暗号の弱点発見は「差し迫った脅威ではない」としつつ自社のPQC移行を前倒し",
-        "url": "https://www.itmedia.co.jp/news/article/2612/06/2000003749/",
-        "summary": "AnthropicとOpenAIは、未公開AIモデルのテスト中に暗号技術の一部に弱点を発見し、米政府に報告していたとする共同声明を発表した。NISTの耐量子暗号（PQC）標準には影響しないとしつつ、NSAの手順に沿った早期移行を呼び掛け、自社システムの移行も2027年上半期に前倒しするとしている。",
-        "published": "2026-12-05 22:42",
+        "title": "AIエージェントの成果を分けるのは「モデル性能」ではない　IDCがAWSの発表を分析",
+        "url": "https://www.itmedia.co.jp/enterprise/articles/2612/04/news083.html",
+        "summary": "AWSが「AWS re:Invent」で行った63件の発表を分析したIDCのアナリストは、AIエージェントに欠けているのは能力ではないと指摘する。新しい半導体やAIモデルの発表が並ぶ中で、アナリストが繰り返し注目したものとは何か。",
+        "published": "2026-12-06 22:00",
         "source": "ITmedia AI+",
         "icon": "JP",
         "priority": 1,
-        "freshness": 4.4831092075,
+        "freshness": 5.394084915555556,
         "lang": "ja",
-        "hotness": 54.9,
+        "hotness": 44.9,
         "hotness_reasons": [
-          "はてブ関連(41ブクマ)",
-          "クロスソース:11社"
+          "クロスソース:3社"
         ],
-        "easy": "「AnthropicとOpenAIが共同声明　AIによる暗号の弱点発見は「差し迫った脅威ではない」としつつ自社のPQC移行を前倒し」についてのニュースです。",
+        "easy": "「AIエージェントの成果を分けるのは「モデル性能」ではない　IDCがAWSの発表を分析」についてのニュースです。",
         "why": "テック業界の動向を把握するために注目されています。",
         "glossary": [],
         "tags": [
@@ -265,21 +307,20 @@
         "reactions": []
       },
       {
-        "title": "AnthropicとOpenAIが未公開のAIモデルで「既存の暗号技術の弱点」を発見したと共同声明、耐量子暗号への移行を2027年前半に前倒し",
-        "url": "https://gigazine.net/news/20261206-anthropic-openai-statement-on-cryptography/",
-        "summary": "AnthropicとOpenAIが2026年12月5日に共同声明を発表し、未公開のAIモデルのテストを通じて、インターネットの安全性を支える暗号技術の一部に弱点を発見したことを明らかにしました。両社は自社システムの耐量子暗号(ポスト量子暗号、PQC)への移行完了時期を2027年前半に前倒しするとともに、AIモデルによる暗号技術への攻撃を防ぐための安全対策を強化しています。続きを読む...",
-        "published": "2026-12-05 20:00",
+        "title": "Anthropicが未公開モデル3種を含む歴代AIモデルの開発進行度をOpenAIの要求に応じて公開＆「パープレキシティ」を指標として使うことの問題点も指摘",
+        "url": "https://gigazine.net/news/20261207-anthropic-perplexity-pretraining-loss/",
+        "summary": "OpenAIは業界全体のAI開発速度を制御するための指標として「パープレキシティ」を提案しており、他社にもパープレキシティの公開を求めています。新たにAnthropicがClaude 1から未公開モデルに至るまでのパープレキシティの推移を2026年12月4日に公開しました。同時に、パープレキシティを指標として用いることの問題点も指摘しています。続きを読む...",
+        "published": "2026-12-07 02:55",
         "source": "GIGAZINE",
         "icon": "JP",
         "priority": 2,
-        "freshness": 7.190084304166667,
+        "freshness": 0.4774469011111111,
         "lang": "ja",
-        "hotness": 48.6,
+        "hotness": 41.6,
         "hotness_reasons": [
-          "はてブ関連(41ブクマ)",
-          "クロスソース:10社"
+          "クロスソース:7社"
         ],
-        "easy": "「AnthropicとOpenAIが未公開のAIモデルで「既存の暗号技術の弱点」を発見したと共同声明、耐量子暗号への移行を2027年前半に前倒し」についてのニュースです。",
+        "easy": "「Anthropicが未公開モデル3種を含む歴代AIモデルの開発進行度をOpenAIの要求に応じて公開＆「パープレキシティ」を指標として使うことの問題点も指摘」についてのニュースです。",
         "why": "テック業界の動向を把握するために注目されています。",
         "glossary": [],
         "tags": [
@@ -289,20 +330,20 @@
         "reactions": []
       },
       {
-        "title": "AWSとOpenAIが協力してFDEを展開へ",
-        "url": "https://www.itmedia.co.jp/news/article/2612/04/2000003712/",
-        "summary": "米Amazon Web Services（AWS）は、米ラスベガスで11月30日から年次イベント「AWS re:Invent 2026」を開催中です。",
-        "published": "2026-12-04 05:08",
-        "source": "ITmedia AI+",
+        "title": "YouTubeが完全にAIで生成された楽曲をサブスクリプション収益の分配対象から除外",
+        "url": "https://gigazine.net/news/20261207-youtube-ai-music-artist-protections/",
+        "summary": "YouTubeが、完全にAIで生成された楽曲をサブスクリプション収益の分配対象から除外する方針を発表しました。併せて、AIでアーティストの歌声を模倣したコンテンツを自動で検出する機能の導入や、人間が制作した高品質な楽曲を優先的に推薦する取り組みについても明らかにしています。続きを読む...",
+        "published": "2026-12-07 02:15",
+        "source": "GIGAZINE",
         "icon": "JP",
-        "priority": 1,
-        "freshness": 46.04894254083334,
+        "priority": 2,
+        "freshness": 1.1441135677777778,
         "lang": "ja",
-        "hotness": 36.9,
+        "hotness": 34.6,
         "hotness_reasons": [
-          "クロスソース:1社"
+          "クロスソース:2社"
         ],
-        "easy": "「AWSとOpenAIが協力してFDEを展開へ」についてのニュースです。",
+        "easy": "「YouTubeが完全にAIで生成された楽曲をサブスクリプション収益の分配対象から除外」についてのニュースです。",
         "why": "テック業界の動向を把握するために注目されています。",
         "glossary": [],
         "tags": [
@@ -314,61 +355,21 @@
     ],
     "devtools": [
       {
-        "title": "California to require businesses to provide customers with human support",
-        "url": "https://calmatters.digitaldemocracy.org/bills/b-29278",
-        "score": 649,
-        "comments": 380,
-        "hn_id": 50771319,
-        "published": "2026-12-05 08:00",
-        "source": "Hacker News",
-        "icon": "HN",
-        "priority": 0,
-        "hotness": 68.2,
-        "hotness_reasons": [
-          "HN:649pts(超注目)",
-          "クロスソース:3社"
-        ],
-        "easy": "「California to require businesses to provide customers with human support」についてのニュースです。",
-        "why": "テック業界の動向を把握するために注目されています。",
-        "glossary": [],
-        "tags": [
-          "ニュース"
-        ],
-        "impact": 50,
-        "reactions": [
-          {
-            "user": "ngruhn",
-            "text": "Recently I tried to login to Substack. Like many websites nowadays, you enter an email address first. If it&#x27;s known you continue with login. Otherwise it becomes sign up. I mistyped my email addr",
-            "platform": "HN"
-          },
-          {
-            "user": "alexpotato",
-            "text": "Our local HVAC company got bought by Private Equity.I recently called to make an appointment for routine maintenance and the person on the other end sounded like they were in a call center. This inclu",
-            "platform": "HN"
-          },
-          {
-            "user": "jodacola",
-            "text": "I love the &quot;Five whys&quot; approach [0] to investigating things like this, because I&#x27;m curious: &quot;why this law?&quot;On the surface, it makes sense: how many posts do we see here about ",
-            "platform": "HN"
-          }
-        ]
-      },
-      {
-        "title": "Ghostty’s creator built a terminal that keeps AI coding agents running after you disconnect",
-        "url": "https://thenewstack.io/rex-terminal-coding-agents/",
-        "summary": "Superlogical, whose founders include HashiCorp co-founder and Ghostty creator Mitchell Hashimoto, opened Rex to the public on Thursday after two\nThe post Ghostty’s creator built a terminal that keeps AI coding agents running after you disconnect appeared first on The New Stack.",
-        "published": "2026-12-04 20:28",
-        "source": "The New Stack",
-        "icon": "NS",
+        "title": "AWS re:Invent 2026: AI Agents, Infrastructure and Databases among the Highlights",
+        "url": "https://www.infoq.com/news/2026/12/aws-reinvent-2026-highlights/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+        "summary": "The 2026 edition of AWS re:Invent took place in Las Vegas from November 30 to December 4. Artificial intelligence featured prominently in the announcements, with AWS introducing new foundation models, previewing services to build and manage AI agents, and launching new infrastructure for AI workloads. By Renato Losio",
+        "published": "2026-12-06 20:07",
+        "source": "InfoQ",
+        "icon": "IQ",
         "priority": 1,
-        "freshness": 30.708686587499997,
+        "freshness": 7.2779421175,
         "lang": "en",
-        "hotness": 54.0,
+        "hotness": 46.4,
         "hotness_reasons": [
-          "HN関連(342pts)",
-          "クロスソース:9社"
+          "HN関連(90pts)",
+          "クロスソース:13社"
         ],
-        "easy": "「Ghostty’s creator built a terminal that keeps AI coding agents running after you disconnect」についてのニュースです。",
+        "easy": "「AWS re:Invent 2026: AI Agents, Infrastructure and Databases among the Highlights」についてのニュースです。",
         "why": "テック業界の動向を把握するために注目されています。",
         "glossary": [],
         "tags": [
@@ -378,44 +379,28 @@
         "reactions": []
       },
       {
-        "title": "Why not rewrite ESLint in Rust?",
-        "url": "https://github.com/eslint/eslint/discussions/21626",
-        "score": 243,
-        "comments": 219,
-        "hn_id": 50773224,
-        "published": "2026-12-05 13:19",
-        "source": "Hacker News",
-        "icon": "HN",
-        "priority": 0,
-        "hotness": 53.2,
+        "title": "Datadog Open-Sources PG Proxy to Unify PostgreSQL Pooling and Routing",
+        "url": "https://www.infoq.com/news/2026/12/datadog-pg-proxy/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+        "summary": "Datadog has open-sourced PG Proxy, a PostgreSQL proxy and transaction-level connection pooler in Go. This tool enables platform teams to manage connection pooling, routing, and destinations in one unified solution, rather than relying on separate tools. PG Proxy operates in front of thousands of PostgreSQL hosts and hundreds of logical clusters. By Robert Krzaczyński",
+        "published": "2026-12-06 18:10",
+        "source": "InfoQ",
+        "icon": "IQ",
+        "priority": 1,
+        "freshness": 9.2279421175,
+        "lang": "en",
+        "hotness": 46.3,
         "hotness_reasons": [
-          "HN:243pts",
+          "HN関連(88pts)",
           "クロスソース:3社"
         ],
-        "easy": "「Why not rewrite ESLint in Rust?」についてのニュースです。",
+        "easy": "「Datadog Open-Sources PG Proxy to Unify PostgreSQL Pooling and Routing」についてのニュースです。",
         "why": "テック業界の動向を把握するために注目されています。",
         "glossary": [],
         "tags": [
           "ニュース"
         ],
         "impact": 50,
-        "reactions": [
-          {
-            "user": "JoshTriplett",
-            "text": "&gt; I’ve been asked this question multiple times over the last couple of yearsSpeaking as a member of the Rust project: please don&#x27;t pester the maintainers of projects you use about rewriting th",
-            "platform": "HN"
-          },
-          {
-            "user": "david_p",
-            "text": "In case some people here are unaware, this project seems relevant to the conversation: https:&#x2F;&#x2F;oxc.rs&#x2F;docs&#x2F;guide&#x2F;usage&#x2F;linter  Oxlint is a high-performance linter for Jav",
-            "platform": "HN"
-          },
-          {
-            "user": "manlymuppet",
-            "text": "This is fine, and the developer is free to do as they wish, but I really dislike it when the argument to a slow program is that “it’s fast enough”.Yes, at some point there are diminishing returns, and",
-            "platform": "HN"
-          }
-        ]
+        "reactions": []
       },
       {
         "title": "Why are we still fighting agents over code review?",
@@ -425,12 +410,12 @@
         "source": "The New Stack",
         "icon": "NS",
         "priority": 1,
-        "freshness": 10.690631031944445,
+        "freshness": 34.89468683222222,
         "lang": "en",
-        "hotness": 48.9,
+        "hotness": 46.3,
         "hotness_reasons": [
-          "HN関連(140pts)",
-          "クロスソース:7社"
+          "HN関連(188pts)",
+          "クロスソース:8社"
         ],
         "easy": "「Why are we still fighting agents over code review?」についてのニュースです。",
         "why": "テック業界の動向を把握するために注目されています。",
@@ -442,21 +427,21 @@
         "reactions": []
       },
       {
-        "title": "脆弱性判断AI Agentのおかげで安眠できる",
-        "url": "https://zenn.dev/wwwave/articles/9ceb0469e24c1e",
-        "summary": "連日、フレームワークやパッケージの様々な脆弱性が報告され、エンジニアは対応に追われていますね。PHPの脆弱性ではニュースになるほどで、自分もなんとなくドキドキしてあまり眠れませんでした。 そこで、脆弱性対応に関しての課題を解決するAI Agent作成し、運用を開始しましたので、紹介します。 毎日多くの脆弱性が公開されていますね。調べてみたら、脆弱性の報告数自体は6年で4.3倍増えているそうです。([RHEL運用の実態] CVEは6年で4.3倍。それでも「緊急対応」は増えていない | Red Hat Portal) 大量に公開される脆弱性に対して、全てに反応して、対応することは不可能です。...",
-        "published": "2026-12-04 14:58",
-        "source": "Zenn トレンド",
-        "icon": "ZN",
-        "priority": 1,
-        "freshness": 36.20910151472222,
+        "title": "GoogleとMozilla、WebブラウザのPQC対応を加速　　Chromeは2027年3月に一部従来暗号の認証局を信頼対象外に",
+        "url": "https://www.itmedia.co.jp/news/article/2612/07/2000003755/",
+        "summary": "GoogleとMozillaは、AIによる暗号解析研究の進展を受け、Webブラウザ「Chrome」と「Firefox」の耐量子暗号（PQC）への移行を加速する方針を発表した。Googleは2027年3月15日以降、暗号規格「P-256」を使う認証局（CA）の証明書をChromeで信頼しない方針で、両社とも新証明書「MTC」の導入を進める。",
+        "published": "2026-12-06 22:56",
+        "source": "ITmedia News",
+        "icon": "JP",
+        "priority": 2,
+        "freshness": 4.455989866388888,
         "lang": "ja",
-        "hotness": 46.9,
+        "hotness": 44.6,
         "hotness_reasons": [
-          "はてブ関連(25ブクマ)",
+          "はてブ関連(6ブクマ)",
           "クロスソース:2社"
         ],
-        "easy": "「脆弱性判断AI Agentのおかげで安眠できる」についてのニュースです。",
+        "easy": "「GoogleとMozilla、WebブラウザのPQC対応を加速　　Chromeは2027年3月に一部従来暗号の認証局を信頼対象外に」についてのニュースです。",
         "why": "テック業界の動向を把握するために注目されています。",
         "glossary": [],
         "tags": [
@@ -466,21 +451,68 @@
         "reactions": []
       },
       {
-        "title": "AI-driven development: How resilience and speed go hand-in-hand",
-        "url": "https://thenewstack.io/ai-development-speed-resilience/",
-        "summary": "Developers began by using AI coding tools to complete individual tasks. Now those tools can write entire modules and services\nThe post AI-driven development: How resilience and speed go hand-in-hand appeared first on The New Stack.",
-        "published": "2026-12-04 18:49",
-        "source": "The New Stack",
-        "icon": "NS",
+        "title": "How do you build securely when AI is writing more of the code?",
+        "url": "https://blog.github.com/security/application-security/how-do-you-build-securely-when-ai-is-writing-more-of-the-code/",
+        "summary": "AI writes more code, faster, but security still needs your judgment. See how GitHub combines static and AI-powered security analysis, right where you work.\nThe post How do you build securely when AI is writing more of the code? appeared first on The GitHub Blog.",
+        "published": "2026-12-02 18:30",
+        "source": "GitHub Blog",
+        "icon": "GH",
         "priority": 1,
-        "freshness": 32.359519920833336,
+        "freshness": 104.88558540722222,
         "lang": "en",
-        "hotness": 46.9,
+        "hotness": 44.6,
         "hotness_reasons": [
-          "はてブ関連(13ブクマ)",
+          "HN関連(194pts)",
+          "クロスソース:6社"
+        ],
+        "easy": "「How do you build securely when AI is writing more of the code?」についてのニュースです。",
+        "why": "テック業界の動向を把握するために注目されています。",
+        "glossary": [],
+        "tags": [
+          "ニュース"
+        ],
+        "impact": 50,
+        "reactions": []
+      },
+      {
+        "title": "【期限あり】年末年始までに確認したい GitHub の変更 12 件：pull_request_target・code review 課金・モデルルール廃止ほか",
+        "url": "https://qiita.com/shahin0809/items/5a80b542d256cc2f0bae?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+        "summary": "はじめに\nこんにちは！一人アドカレ６日目のロホマン シャヒンです！\nこの記事は、VS Code × GitHub Copilot × GitHub の DevOps Tips・最新アップデート検証 Advent Calendar 2026の６日目です。\n\nこの記事が少し...",
+        "published": "2026-12-06 11:08",
+        "source": "Qiita 人気",
+        "icon": "QT",
+        "priority": 1,
+        "freshness": 16.259116305,
+        "lang": "ja",
+        "hotness": 39.9,
+        "hotness_reasons": [
+          "クロスソース:2社"
+        ],
+        "easy": "「【期限あり】年末年始までに確認したい GitHub の変更 12 件：pull_request_target・code review 課金・モデルルール廃止ほか」についてのニュースです。",
+        "why": "テック業界の動向を把握するために注目されています。",
+        "glossary": [],
+        "tags": [
+          "ニュース"
+        ],
+        "impact": 50,
+        "reactions": []
+      },
+      {
+        "title": "More agents, fewer blind spots: Inside GitHub Copilot code review",
+        "url": "https://blog.github.com/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/",
+        "summary": "How Copilot code review combines independent AI reviewers to find more bugs with less noise.\nThe post More agents, fewer blind spots: Inside GitHub Copilot code review appeared first on The GitHub Blog.",
+        "published": "2026-11-30 17:30",
+        "source": "GitHub Blog",
+        "icon": "GH",
+        "priority": 1,
+        "freshness": 153.89502985166666,
+        "lang": "en",
+        "hotness": 38.5,
+        "hotness_reasons": [
+          "HN関連(71pts)",
           "クロスソース:4社"
         ],
-        "easy": "「AI-driven development: How resilience and speed go hand-in-hand」についてのニュースです。",
+        "easy": "「More agents, fewer blind spots: Inside GitHub Copilot code review」についてのニュースです。",
         "why": "テック業界の動向を把握するために注目されています。",
         "glossary": [],
         "tags": [
@@ -490,21 +522,21 @@
         "reactions": []
       },
       {
-        "title": "A growing number of heists target cargoes of kit for data centres",
-        "url": "https://www.economist.com/united-states/2026/12/03/the-other-tech-smuggling-scheme",
-        "score": 76,
-        "comments": 20,
-        "hn_id": 50773480,
-        "published": "2026-12-05 13:46",
+        "title": "Evidence for the Tomb of Alexander the Great at Alexandria's Shallalat Gardens",
+        "url": "https://www.academia.edu/182065274/The_Sema_of_Alexandria_Archaeological_Architectural_and_Topographical_Evidence_for_the_Monumental_Mausoleum_at_the_Shallalat_Gardens",
+        "score": 153,
+        "comments": 26,
+        "hn_id": 50728683,
+        "published": "2026-12-02 13:18",
         "source": "Hacker News",
         "icon": "HN",
         "priority": 0,
-        "hotness": 46.2,
+        "hotness": 38.2,
         "hotness_reasons": [
-          "HN:76pts",
-          "クロスソース:7社"
+          "HN:153pts",
+          "クロスソース:1社"
         ],
-        "easy": "「A growing number of heists target cargoes of kit for data centres」についてのニュースです。",
+        "easy": "「Evidence for the Tomb of Alexander the Great at Alexandria's Shallalat Gardens」についてのニュースです。",
         "why": "テック業界の動向を把握するために注目されています。",
         "glossary": [],
         "tags": [
@@ -513,38 +545,37 @@
         "impact": 50,
         "reactions": [
           {
-            "user": "AngryData",
-            "text": "For the value of these parts now of course there is more theft. They are shipping the equivalent of gold bars using minimal cost labor. One of these trucks is worth a lifetime of work in a warehouse o",
+            "user": "vintagedave",
+            "text": "If true this is an extraordinary find - I gather it is one of the classic mysteries in archeology.From the abstract, it sounds like they examined plausible foundations of the tomb, underwater, but the",
             "platform": "HN"
           },
           {
-            "user": "tartoran",
-            "text": "https:&#x2F;&#x2F;wallhop.io&#x2F;https:&#x2F;&#x2F;www.economist.com&#x2F;united-states&#x2F;2...",
+            "user": "Frummy",
+            "text": "I actually walked around here and took two pictures and in this album theres also 48 other pictures of the national museum like 50 meters away https:&#x2F;&#x2F;imgur.com&#x2F;a&#x2F;alexandria-shalla",
             "platform": "HN"
           },
           {
-            "user": "Papazsazsa",
-            "text": "For what it&#x27;s worth, almost all material-related thefts are inside jobs. It&#x27;s a real problem in supply chain&#x2F;construction and always has been.",
+            "user": "ibobev",
+            "text": "It’s very interesting to consider whether his remains will be found there. If so, his appearance can be reconstructed and compared with his modern representation in literature and cinema. Recently, I ",
             "platform": "HN"
           }
         ]
       },
       {
-        "title": "AWS Introduces Greenlight to Draft and Formally Verify Policies for AI Agents",
-        "url": "https://www.infoq.com/news/2026/12/aws-greenlight-agents/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-        "summary": "AWS has put Greenlight into preview, a service that drafts agent rules from documents and traces, checks them with automated reasoning, and enforces approved policies outside the agent. By Daniel Dominguez",
-        "published": "2026-12-04 10:33",
-        "source": "InfoQ",
-        "icon": "IQ",
-        "priority": 1,
-        "freshness": 40.640578991388885,
-        "lang": "en",
-        "hotness": 46.0,
+        "title": "I get bureaucrats to consider my ideas (a.k.a. why context matters)",
+        "url": "https://citizen-first.org/2026/12/07/how-i-get-bureaucrats-to-consider-my-ideas-aka-why-context-matters/",
+        "score": 3,
+        "comments": 0,
+        "hn_id": 50790315,
+        "published": "2026-12-07 02:34",
+        "source": "Hacker News",
+        "icon": "HN",
+        "priority": 0,
+        "hotness": 38.2,
         "hotness_reasons": [
-          "HN関連(182pts)",
-          "クロスソース:8社"
+          "クロスソース:4社"
         ],
-        "easy": "「AWS Introduces Greenlight to Draft and Formally Verify Policies for AI Agents」についてのニュースです。",
+        "easy": "「I get bureaucrats to consider my ideas (a.k.a. why context matters)」についてのニュースです。",
         "why": "テック業界の動向を把握するために注目されています。",
         "glossary": [],
         "tags": [
@@ -561,36 +592,13 @@
         "source": "Publickey",
         "icon": "JP",
         "priority": 1,
-        "freshness": 59.70001229611111,
+        "freshness": 83.904116515,
         "lang": "ja",
         "hotness": 34.9,
         "hotness_reasons": [
-          "クロスソース:7社"
+          "クロスソース:5社"
         ],
         "easy": "「「AWS AI Factories」、顧客のデータセンターでClaudeやOpenAI ChatGPTを提供へ」についてのニュースです。",
-        "why": "テック業界の動向を把握するために注目されています。",
-        "glossary": [],
-        "tags": [
-          "ニュース"
-        ],
-        "impact": 50,
-        "reactions": []
-      },
-      {
-        "title": "野良AIエージェントを許さずAWS、Azure、Google Cloudで稼働するすべてのAIエージェントを自動的に検出、把握する「AWS Continuum for agents」プレビュー公開",
-        "url": "https://www.publickey1.jp/blog/26/aiawsazuregoogle_cloudaiaws_continuum_for_agents.html",
-        "summary": "Amazon Web Services（AWS）は、米ラスベガスで11月30日から開催中の年次イベント「AWS re:Invent 2026」で、マルチクラウドに対応したAIエージェントの発見機能を備える「AWS Continuum for...",
-        "published": "2026-12-02 15:53",
-        "source": "Publickey",
-        "icon": "JP",
-        "priority": 1,
-        "freshness": 83.29806785166666,
-        "lang": "ja",
-        "hotness": 34.9,
-        "hotness_reasons": [
-          "クロスソース:7社"
-        ],
-        "easy": "「野良AIエージェントを許さずAWS、Azure、Google Cloudで稼働するすべてのAIエージェントを自動的に検出、把握する「AWS Continuum for agents」プレビュー公開」についてのニュースです。",
         "why": "テック業界の動向を把握するために注目されています。",
         "glossary": [],
         "tags": [
@@ -602,114 +610,21 @@
     ],
     "data_dx": [
       {
-        "title": "What keeps CTOs up at night? An AI agent’s next move.",
-        "url": "https://thenewstack.io/kubernetes-ai-agent-approvals/",
-        "summary": "The Kubernetes dashboard is green. The customer record is gone. For a CTO running AI agents in production, the question\nThe post What keeps CTOs up at night? An AI agent’s next move. appeared first on The New Stack.",
-        "published": "2026-12-04 21:36",
-        "source": "The New Stack",
-        "icon": "NS",
-        "priority": 1,
-        "freshness": 29.58812588888889,
-        "lang": "en",
-        "hotness": 43.9,
-        "hotness_reasons": [
-          "HN関連(140pts)",
-          "クロスソース:7社"
-        ],
-        "easy": "「What keeps CTOs up at night? An AI agent’s next move.」についてのニュースです。",
-        "why": "テック業界の動向を把握するために注目されています。",
-        "glossary": [],
-        "tags": [
-          "ニュース"
-        ],
-        "impact": 50,
-        "reactions": []
-      },
-      {
-        "title": "Amazon Ergo vs. GPT-6.2 Astra: Nearly identical performance at 2x the cost and 280% slower",
-        "url": "https://thenewstack.io/amazon-ergo-vs-chatgpt-astra/",
-        "summary": "AWS Ergo, which debuted on Tuesday at the annual AWS re:Invent conference, is an AI model built for coding work.\nThe post Amazon Ergo vs. GPT-6.2 Astra: Nearly identical performance at 2x the cost and 280% slower appeared first on The New Stack.",
-        "published": "2026-12-05 17:30",
-        "source": "The New Stack",
-        "icon": "NS",
-        "priority": 1,
-        "freshness": 9.691737,
-        "lang": "en",
-        "hotness": 41.9,
-        "hotness_reasons": [
-          "クロスソース:1社"
-        ],
-        "easy": "「Amazon Ergo vs. GPT-6.2 Astra: Nearly identical performance at 2x the cost and 280% slower」についてのニュースです。",
-        "why": "テック業界の動向を把握するために注目されています。",
-        "glossary": [],
-        "tags": [
-          "ニュース"
-        ],
-        "impact": 50,
-        "reactions": []
-      },
-      {
-        "title": "We have high output but low confidence: 11 leaders on the AI agent trust problem",
-        "url": "https://thenewstack.io/ai-agent-trust-gap/",
-        "summary": "Over the past month, The New Stack recorded podcast interviews at two conferences: AGNTCon + MCPCon in San Jose, California,\nThe post We have high output but low confidence: 11 leaders on the AI agent trust problem appeared first on The New Stack.",
-        "published": "2026-12-05 17:00",
-        "source": "The New Stack",
-        "icon": "NS",
-        "priority": 1,
-        "freshness": 10.191737,
-        "lang": "en",
-        "hotness": 41.9,
-        "hotness_reasons": [
-          "クロスソース:4社"
-        ],
-        "easy": "「We have high output but low confidence: 11 leaders on the AI agent trust problem」についてのニュースです。",
-        "why": "テック業界の動向を把握するために注目されています。",
-        "glossary": [],
-        "tags": [
-          "ニュース"
-        ],
-        "impact": 50,
-        "reactions": []
-      },
-      {
-        "title": "Anthropic packaged the software factory. Verification is the piece you need to build.",
-        "url": "https://thenewstack.io/claude-ship-verification-bottleneck/",
-        "summary": "Anthropic has introduced Claude Ship, a set of agents that take a pull request (PR) from opened to approved. Code\nThe post Anthropic packaged the software factory. Verification is the piece you need to build. appeared first on The New Stack.",
-        "published": "2026-12-05 15:30",
-        "source": "The New Stack",
-        "icon": "NS",
-        "priority": 1,
-        "freshness": 11.691737,
-        "lang": "en",
-        "hotness": 41.9,
-        "hotness_reasons": [
-          "クロスソース:3社"
-        ],
-        "easy": "「Anthropic packaged the software factory. Verification is the piece you need to build.」についてのニュースです。",
-        "why": "テック業界の動向を把握するために注目されています。",
-        "glossary": [],
-        "tags": [
-          "ニュース"
-        ],
-        "impact": 50,
-        "reactions": []
-      },
-      {
-        "title": "How OpenAlex went from week-long batches to daily releases on Databricks",
-        "url": "https://www.databricks.com/blog/how-openalex-went-week-long-batches-daily-releases-databricks",
-        "summary": "OpenAlex is a non-profit that develops a free and open catalog of the world's research...",
-        "published": "2026-12-03 17:00",
+        "title": "Fair and adaptive admission control for multi-tenant systems",
+        "url": "https://www.databricks.com/blog/fair-and-adaptive-admission-control-multi-tenant-systems",
+        "summary": "IntroductionAt Databricks, operating a large-scale, shared platform where hundreds...",
+        "published": "2026-12-04 21:20",
         "source": "Databricks",
         "icon": "DB",
         "priority": 2,
-        "freshness": 58.191906071944445,
+        "freshness": 54.06267072,
         "lang": "en",
-        "hotness": 41.6,
+        "hotness": 51.6,
         "hotness_reasons": [
-          "はてブ関連(25ブクマ)",
-          "クロスソース:3社"
+          "HN関連(581pts)",
+          "クロスソース:2社"
         ],
-        "easy": "「How OpenAlex went from week-long batches to daily releases on Databricks」についてのニュースです。",
+        "easy": "「Fair and adaptive admission control for multi-tenant systems」についてのニュースです。",
         "why": "テック業界の動向を把握するために注目されています。",
         "glossary": [],
         "tags": [
@@ -726,14 +641,124 @@
         "source": "Databricks",
         "icon": "DB",
         "priority": 2,
-        "freshness": 53.893017183055555,
+        "freshness": 78.09711516444445,
         "lang": "en",
-        "hotness": 38.6,
+        "hotness": 51.6,
         "hotness_reasons": [
-          "HN関連(140pts)",
-          "クロスソース:10社"
+          "HN関連(814pts)",
+          "クロスソース:11社"
         ],
         "easy": "「Beyond the semantic model: composable metrics for AI agents」についてのニュースです。",
+        "why": "テック業界の動向を把握するために注目されています。",
+        "glossary": [],
+        "tags": [
+          "ニュース"
+        ],
+        "impact": 50,
+        "reactions": []
+      },
+      {
+        "title": "Opus 5.5 quietly changed business instructions in 42.8% of enterprise prompts",
+        "url": "https://twitter.com/rohanpaul_ai/status/2128994665320079536",
+        "score": 144,
+        "comments": 52,
+        "hn_id": 50788570,
+        "published": "2026-12-06 22:32",
+        "source": "Hacker News",
+        "icon": "HN",
+        "priority": 0,
+        "hotness": 38.2,
+        "hotness_reasons": [
+          "HN:144pts",
+          "クロスソース:1社"
+        ],
+        "easy": "「Opus 5.5 quietly changed business instructions in 42.8% of enterprise prompts」についてのニュースです。",
+        "why": "テック業界の動向を把握するために注目されています。",
+        "glossary": [],
+        "tags": [
+          "ニュース"
+        ],
+        "impact": 50,
+        "reactions": [
+          {
+            "user": "kevin_nisbet",
+            "text": "If I&#x27;m following the post and abstract correctly, an LLM produced an unexpected result and changed something in the output, and then they asked why it did that. I&#x27;m kind of curious why askin",
+            "platform": "HN"
+          },
+          {
+            "user": "dooglius",
+            "text": "This PDF was clearly not reviewed by a human, text even on the first page flows off the visible area. The &quot;Full Verbatim Input–Output Transcripts&quot; at the end is not verbatim at all, but just",
+            "platform": "HN"
+          },
+          {
+            "user": "kakugawa",
+            "text": "Opus will constantly henpeck and argue about every minor detail it has even the slightest disagreement with. It&#x27;s so un-aligned that it&#x27;s unpleasant to work with. We just had no choice befor",
+            "platform": "HN"
+          }
+        ]
+      },
+      {
+        "title": "Amazon Ergo vs. GPT-6.2 Astra: Nearly identical performance at 2x the cost and 280% slower",
+        "url": "https://thenewstack.io/amazon-ergo-vs-chatgpt-astra/",
+        "summary": "AWS Ergo, which debuted on Tuesday at the annual AWS re:Invent conference, is an AI model built for coding work.\nThe post Amazon Ergo vs. GPT-6.2 Astra: Nearly identical performance at 2x the cost and 280% slower appeared first on The New Stack.",
+        "published": "2026-12-05 17:30",
+        "source": "The New Stack",
+        "icon": "NS",
+        "priority": 1,
+        "freshness": 33.895836280833336,
+        "lang": "en",
+        "hotness": 36.9,
+        "hotness_reasons": [
+          "クロスソース:1社"
+        ],
+        "easy": "「Amazon Ergo vs. GPT-6.2 Astra: Nearly identical performance at 2x the cost and 280% slower」についてのニュースです。",
+        "why": "テック業界の動向を把握するために注目されています。",
+        "glossary": [],
+        "tags": [
+          "ニュース"
+        ],
+        "impact": 50,
+        "reactions": []
+      },
+      {
+        "title": "Build end-to-end ML workflows with Genie Code",
+        "url": "https://www.databricks.com/blog/build-end-end-ml-workflows-genie-code",
+        "summary": "Building a machine learning model is only one part of putting ML into production....",
+        "published": "2026-12-03 19:20",
+        "source": "Databricks",
+        "icon": "DB",
+        "priority": 2,
+        "freshness": 80.06072627555557,
+        "lang": "en",
+        "hotness": 36.0,
+        "hotness_reasons": [
+          "HN関連(89pts)",
+          "クロスソース:6社"
+        ],
+        "easy": "「Build end-to-end ML workflows with Genie Code」についてのニュースです。",
+        "why": "テック業界の動向を把握するために注目されています。",
+        "glossary": [],
+        "tags": [
+          "ニュース"
+        ],
+        "impact": 50,
+        "reactions": []
+      },
+      {
+        "title": "野良AIエージェントを許さずAWS、Azure、Google Cloudで稼働するすべてのAIエージェントを自動的に検出、把握する「AWS Continuum for agents」プレビュー公開",
+        "url": "https://www.publickey1.jp/blog/26/aiawsazuregoogle_cloudaiaws_continuum_for_agents.html",
+        "summary": "Amazon Web Services（AWS）は、米ラスベガスで11月30日から開催中の年次イベント「AWS re:Invent 2026」で、マルチクラウドに対応したAIエージェントの発見機能を備える「AWS Continuum for...",
+        "published": "2026-12-02 15:53",
+        "source": "Publickey",
+        "icon": "JP",
+        "priority": 1,
+        "freshness": 107.50343069388889,
+        "lang": "ja",
+        "hotness": 34.9,
+        "hotness_reasons": [
+          "クロスソース:10社"
+        ],
+        "easy": "「野良AIエージェントを許さずAWS、Azure、Google Cloudで稼働するすべてのAIエージェントを自動的に検出、把握する「AWS Continuum for agents」プレビュー公開」についてのニュースです。",
         "why": "テック業界の動向を把握するために注目されています。",
         "glossary": [],
         "tags": [
@@ -750,13 +775,36 @@
         "source": "Publickey",
         "icon": "JP",
         "priority": 1,
-        "freshness": 102.46014832472221,
+        "freshness": 126.66426402722222,
         "lang": "ja",
+        "hotness": 34.9,
+        "hotness_reasons": [
+          "クロスソース:4社"
+        ],
+        "easy": "「［速報］AWS、独自開発のオープンウェイトモデル「Amazon Ergo」公開。ソフトウェア開発やAIエージェント向けに最適化された推論モデル」についてのニュースです。",
+        "why": "テック業界の動向を把握するために注目されています。",
+        "glossary": [],
+        "tags": [
+          "ニュース"
+        ],
+        "impact": 50,
+        "reactions": []
+      },
+      {
+        "title": "The migration pattern that turns rollback into a config change, not a fire drill",
+        "url": "https://thenewstack.io/compute-pointer-migration-rollback/",
+        "summary": "Every data platform migration has the same hidden variable: the cost of a bad rollback. That one number &#8212; how\nThe post The migration pattern that turns rollback into a config change, not a fire drill appeared first on The New Stack.",
+        "published": "2026-12-06 16:30",
+        "source": "The New Stack",
+        "icon": "NS",
+        "priority": 1,
+        "freshness": 10.895836280833333,
+        "lang": "en",
         "hotness": 34.9,
         "hotness_reasons": [
           "クロスソース:2社"
         ],
-        "easy": "「［速報］AWS、独自開発のオープンウェイトモデル「Amazon Ergo」公開。ソフトウェア開発やAIエージェント向けに最適化された推論モデル」についてのニュースです。",
+        "easy": "「The migration pattern that turns rollback into a config change, not a fire drill」についてのニュースです。",
         "why": "テック業界の動向を把握するために注目されています。",
         "glossary": [],
         "tags": [
@@ -773,11 +821,12 @@
         "source": "Databricks",
         "icon": "DB",
         "priority": 2,
-        "freshness": 33.191906071944445,
+        "freshness": 57.396004053333336,
         "lang": "en",
-        "hotness": 33.6,
+        "hotness": 32.0,
         "hotness_reasons": [
-          "クロスソース:4社"
+          "HN関連(7pts)",
+          "クロスソース:3社"
         ],
         "easy": "「How partners use Lakebase Postgres branching on Azure Databricks」についてのニュースです。",
         "why": "テック業界の動向を把握するために注目されています。",
@@ -789,43 +838,20 @@
         "reactions": []
       },
       {
-        "title": "AWSとOpenAIが協力してFDE（Forward Deployed Engineering）を展開へ",
-        "url": "https://www.publickey1.jp/blog/26/awsopenaifdeforward_deployed_engineering.html",
-        "summary": "Amazon Web Services（AWS）は、米ラスベガスで11月30日から年次イベント「AWS re:Invent 2026」を開催中です。 日本時間12月2日未明に開催されたCEOキーノートでは、OpenAIのサム・アルトマンCE...",
-        "published": "2026-12-02 15:55",
+        "title": "Next.js 16.5でGo言語によるWebアプリケーション開発が可能に。AI時代にはJS/TSの開発生産性だけでなく、コンパイル言語の効率性も重要に",
+        "url": "https://www.publickey1.jp/blog/26/nextjs_165gowebaijsts.html",
+        "summary": "Vercelは同社が開発するWebアプリケーションフレームワークの最新版となる「Next.js 16.5」をリリースしました。 Next.jsは、ReactをベースとしたオープンソースのWebアプリケーションフレームワークです。ルーティング...",
+        "published": "2026-12-06 15:58",
         "source": "Publickey",
         "icon": "JP",
         "priority": 1,
-        "freshness": 83.25959276916666,
+        "freshness": 11.423986249444445,
         "lang": "ja",
-        "hotness": 27.9,
+        "hotness": 26.9,
         "hotness_reasons": [
-          "クロスソース:2社"
+          "はてブ関連(17ブクマ)"
         ],
-        "easy": "「AWSとOpenAIが協力してFDE（Forward Deployed Engineering）を展開へ」についてのニュースです。",
-        "why": "テック業界の動向を把握するために注目されています。",
-        "glossary": [],
-        "tags": [
-          "ニュース"
-        ],
-        "impact": 50,
-        "reactions": []
-      },
-      {
-        "title": "［速報］AWS、数学的に厳密なデバッグを行える「Project C2」発表。AIエージェントに仕様とコードからLeanコードを生成させて論理的に検証",
-        "url": "https://www.publickey1.jp/blog/26/awsproject_c2ailean.html",
-        "summary": "Amazon Web Servicesは、米ラスベガスで11月30日から開催中の年次イベント「AWS re:Invent 2026」で、AIエージェントと数学的な論理の検証を用いて、非常に稀にしか発生しないようなバグであっても発見し修正する...",
-        "published": "2026-12-01 06:09",
-        "source": "Publickey",
-        "icon": "JP",
-        "priority": 1,
-        "freshness": 117.03181499138888,
-        "lang": "ja",
-        "hotness": 19.9,
-        "hotness_reasons": [
-          "クロスソース:1社"
-        ],
-        "easy": "「［速報］AWS、数学的に厳密なデバッグを行える「Project C2」発表。AIエージェントに仕様とコードからLeanコードを生成させて論理的に検証」についてのニュースです。",
+        "easy": "「Next.js 16.5でGo言語によるWebアプリケーション開発が可能に。AI時代にはJS/TSの開発生産性だけでなく、コンパイル言語の効率性も重要に」についてのニュースです。",
         "why": "テック業界の動向を把握するために注目されています。",
         "glossary": [],
         "tags": [
@@ -837,6 +863,30 @@
     ],
     "cloud": [
       {
+        "title": "AWS builds for more ambitious agents",
+        "url": "https://aws.amazon.com/blogs/aws/aws-builds-for-more-ambitious-agents/",
+        "summary": "At re:Invent, AWS announced Amazon Ergo, AWS Greenlight, and new Bedrock, Graviton5, and Trainium capabilities to help customers run AI agents at scale with the right quality, cost, and control.",
+        "published": "2026-12-01 17:52",
+        "source": "AWS Blog",
+        "icon": "AW",
+        "priority": 1,
+        "freshness": 129.52363035277776,
+        "lang": "en",
+        "hotness": 54.9,
+        "hotness_reasons": [
+          "HN関連(581pts)",
+          "クロスソース:10社"
+        ],
+        "easy": "「AWS builds for more ambitious agents」についてのニュースです。",
+        "why": "テック業界の動向を把握するために注目されています。",
+        "glossary": [],
+        "tags": [
+          "ニュース"
+        ],
+        "impact": 50,
+        "reactions": []
+      },
+      {
         "title": "AWS is making a higher standard of security possible",
         "url": "https://aws.amazon.com/blogs/aws/aws-is-making-a-higher-standard-of-security-possible/",
         "summary": "At AWS re:Invent, AWS expanded AWS Continuum with new capabilities for software supply chain, threats, and agents, launched AWS Assurance, and added AWS WAF and Certificate Manager features, helping security teams use AI to set a higher standard of security.",
@@ -844,12 +894,12 @@
         "source": "AWS Blog",
         "icon": "AW",
         "priority": 1,
-        "freshness": 106.64724193166667,
+        "freshness": 130.85140813055554,
         "lang": "en",
-        "hotness": 45.6,
+        "hotness": 42.6,
         "hotness_reasons": [
-          "HN関連(214pts)",
-          "クロスソース:6社"
+          "HN関連(154pts)",
+          "クロスソース:5社"
         ],
         "easy": "「AWS is making a higher standard of security possible」についてのニュースです。",
         "why": "テック業界の動向を把握するために注目されています。",
@@ -868,38 +918,14 @@
         "source": "AWS Blog",
         "icon": "AW",
         "priority": 1,
-        "freshness": 82.67557526499999,
+        "freshness": 106.87974146388888,
         "lang": "en",
-        "hotness": 41.9,
+        "hotness": 39.2,
         "hotness_reasons": [
-          "HN関連(140pts)",
+          "HN関連(87pts)",
           "クロスソース:11社"
         ],
         "easy": "「AWS helps agents do more with your data」についてのニュースです。",
-        "why": "テック業界の動向を把握するために注目されています。",
-        "glossary": [],
-        "tags": [
-          "ニュース"
-        ],
-        "impact": 50,
-        "reactions": []
-      },
-      {
-        "title": "AWS builds for more ambitious agents",
-        "url": "https://aws.amazon.com/blogs/aws/aws-builds-for-more-ambitious-agents/",
-        "summary": "At re:Invent, AWS announced Amazon Ergo, AWS Greenlight, and new Bedrock, Graviton5, and Trainium capabilities to help customers run AI agents at scale with the right quality, cost, and control.",
-        "published": "2026-12-01 17:52",
-        "source": "AWS Blog",
-        "icon": "AW",
-        "priority": 1,
-        "freshness": 105.31946415388889,
-        "lang": "en",
-        "hotness": 41.9,
-        "hotness_reasons": [
-          "HN関連(140pts)",
-          "クロスソース:8社"
-        ],
-        "easy": "「AWS builds for more ambitious agents」についてのニュースです。",
         "why": "テック業界の動向を把握するために注目されています。",
         "glossary": [],
         "tags": [
@@ -916,11 +942,11 @@
         "source": "AWS Blog",
         "icon": "AW",
         "priority": 1,
-        "freshness": 119.67946415388889,
+        "freshness": 143.88363035277777,
         "lang": "en",
         "hotness": 34.9,
         "hotness_reasons": [
-          "クロスソース:3社"
+          "クロスソース:5社"
         ],
         "easy": "「AWS builds new paths from idea to app for developers」についてのニュースです。",
         "why": "テック業界の動向を把握するために注目されています。",
@@ -932,21 +958,21 @@
         "reactions": []
       },
       {
-        "title": "Post-quantum cryptography is still safe",
-        "url": "https://blog.cloudflare.com/pq-is-still-safe/",
-        "summary": "Anthropic published new math on the lattice problems behind post-quantum cryptography. The attacks need quantum computers that don't exist, and runtimes longer than the life of the galaxy. Your encrypted data and Internet connections are still safe. Here's what the research shows.",
-        "published": "2026-12-01 01:04",
-        "source": "Cloudflare Blog",
-        "icon": "CF",
+        "title": "From sovereign datacenters to the factory floor: Azure on your terms at Microsoft Ignite 2026",
+        "url": "https://azure.microsoft.com/en-us/blog/from-sovereign-datacenters-to-the-factory-floor-azure-on-your-terms-at-microsoft-ignite-2026/",
+        "summary": "Customers need cloud and AI capabilities that can adapt, including environments where connectivity is limited and critical operations must continue.\nThe post From sovereign datacenters to the factory floor: Azure on your terms at Microsoft Ignite 2026 appeared first on Microsoft Azure Blog.",
+        "published": "2026-12-02 17:00",
+        "source": "Azure Blog",
+        "icon": "AZ",
         "priority": 2,
-        "freshness": 122.12526630305555,
+        "freshness": 106.39984058722222,
         "lang": "en",
-        "hotness": 26.9,
+        "hotness": 32.2,
         "hotness_reasons": [
-          "HN関連(46pts)",
+          "HN関連(153pts)",
           "クロスソース:2社"
         ],
-        "easy": "「Post-quantum cryptography is still safe」についてのニュースです。",
+        "easy": "「From sovereign datacenters to the factory floor: Azure on your terms at Microsoft Ignite 2026」についてのニュースです。",
         "why": "テック業界の動向を把握するために注目されています。",
         "glossary": [],
         "tags": [
@@ -956,20 +982,21 @@
         "reactions": []
       },
       {
-        "title": "Varlock is joining Cloudflare",
-        "url": "https://blog.cloudflare.com/varlock-joins-cloudflare/",
-        "summary": "Varlock is joining Cloudflare to bring structured schema validation and security guardrails to environment variables. Together, we are building open standards to protect secrets across local development, production, and AI workflows.",
-        "published": "2026-12-02 14:00",
-        "source": "Cloudflare Blog",
-        "icon": "CF",
-        "priority": 2,
-        "freshness": 85.19582185861111,
+        "title": "We have high output but low confidence: 11 leaders on the AI agent trust problem",
+        "url": "https://thenewstack.io/ai-agent-trust-gap/",
+        "summary": "Over the past month, The New Stack recorded podcast interviews at two conferences: AGNTCon + MCPCon in San Jose, California,\nThe post We have high output but low confidence: 11 leaders on the AI agent trust problem appeared first on The New Stack.",
+        "published": "2026-12-05 17:00",
+        "source": "The New Stack",
+        "icon": "NS",
+        "priority": 1,
+        "freshness": 34.39692453638889,
         "lang": "en",
-        "hotness": 22.0,
+        "hotness": 30.4,
         "hotness_reasons": [
-          "HN関連(309pts)"
+          "HN関連(10pts)",
+          "クロスソース:2社"
         ],
-        "easy": "「Varlock is joining Cloudflare」についてのニュースです。",
+        "easy": "「We have high output but low confidence: 11 leaders on the AI agent trust problem」についてのニュースです。",
         "why": "テック業界の動向を把握するために注目されています。",
         "glossary": [],
         "tags": [
@@ -979,18 +1006,64 @@
         "reactions": []
       },
       {
-        "title": "Your coffee breaks could be driving up your Claude API bill — Anthropic explains why",
-        "url": "https://thenewstack.io/claude-prompt-cache-costs/",
-        "summary": "During a Claude Opus 5.5 coding session carrying 210,000 tokens of context, an eight-minute coffee break can turn a $0.04\nThe post Your coffee breaks could be driving up your Claude API bill — Anthropic explains why appeared first on The New Stack.",
+        "title": "Anthropic packaged the software factory. Verification is the piece you need to build.",
+        "url": "https://thenewstack.io/claude-ship-verification-bottleneck/",
+        "summary": "Anthropic has introduced Claude Ship, a set of agents that take a pull request (PR) from opened to approved. Code\nThe post Anthropic packaged the software factory. Verification is the piece you need to build. appeared first on The New Stack.",
         "published": "2026-12-05 15:30",
         "source": "The New Stack",
         "icon": "NS",
         "priority": 1,
-        "freshness": 11.692761946111112,
+        "freshness": 35.89692453638889,
         "lang": "en",
+        "hotness": 29.9,
+        "hotness_reasons": [
+          "クロスソース:2社"
+        ],
+        "easy": "「Anthropic packaged the software factory. Verification is the piece you need to build.」についてのニュースです。",
+        "why": "テック業界の動向を把握するために注目されています。",
+        "glossary": [],
+        "tags": [
+          "ニュース"
+        ],
+        "impact": 50,
+        "reactions": []
+      },
+      {
+        "title": "AWSとOpenAIが協力してFDE（Forward Deployed Engineering）を展開へ",
+        "url": "https://www.publickey1.jp/blog/26/awsopenaifdeforward_deployed_engineering.html",
+        "summary": "Amazon Web Services（AWS）は、米ラスベガスで11月30日から年次イベント「AWS re:Invent 2026」を開催中です。 日本時間12月2日未明に開催されたCEOキーノートでは、OpenAIのサム・アルトマンCE...",
+        "published": "2026-12-02 15:55",
+        "source": "Publickey",
+        "icon": "JP",
+        "priority": 1,
+        "freshness": 107.46713125138889,
+        "lang": "ja",
+        "hotness": 19.9,
+        "hotness_reasons": [
+          "クロスソース:1社"
+        ],
+        "easy": "「AWSとOpenAIが協力してFDE（Forward Deployed Engineering）を展開へ」についてのニュースです。",
+        "why": "テック業界の動向を把握するために注目されています。",
+        "glossary": [],
+        "tags": [
+          "ニュース"
+        ],
+        "impact": 50,
+        "reactions": []
+      },
+      {
+        "title": "ミッチェル・ハシモト氏が開発を主導するターミナルマルチプレクサ「Rex」Mac版が正式リリース、Windows版もアーリーアクセスで提供開始",
+        "url": "https://www.publickey1.jp/blog/26/rexmacwindows.html",
+        "summary": "HashiCorpの共同創業者ミッチェル・ハシモト氏が現在CEO兼創業者を務めるSuperlogicalは、同社初のプロダクトとなるターミナルマルチプレクサ「Rex」のMac版を正式にリリースしました。 iOS版も提供が開始され、Windo...",
+        "published": "2026-12-06 16:01",
+        "source": "Publickey",
+        "icon": "JP",
+        "priority": 1,
+        "freshness": 11.369075695833335,
+        "lang": "ja",
         "hotness": 16.9,
         "hotness_reasons": [],
-        "easy": "「Your coffee breaks could be driving up your Claude API bill — Anthropic explains why」についてのニュースです。",
+        "easy": "「ミッチェル・ハシモト氏が開発を主導するターミナルマルチプレクサ「Rex」Mac版が正式リリース、Windows版もアーリーアクセスで提供開始」についてのニュースです。",
         "why": "テック業界の動向を把握するために注目されています。",
         "glossary": [],
         "tags": [
@@ -1007,7 +1080,7 @@
         "source": "Publickey",
         "icon": "JP",
         "priority": 1,
-        "freshness": 59.627505326111105,
+        "freshness": 83.83157569583334,
         "lang": "ja",
         "hotness": 9.9,
         "hotness_reasons": [],
@@ -1019,68 +1092,25 @@
         ],
         "impact": 50,
         "reactions": []
-      },
-      {
-        "title": "［速報］AWS、「DuckDB SQL」をAWS共通のデータ分析言語に採用。Amazon Athena、Amazon EMR、Amazon Redshiftが同じクエリ言語に",
-        "url": "https://www.publickey1.jp/blog/26/awsduckdb_sqlawsamazon_athenaamazon_emramazon_redshift.html",
-        "summary": "Amazon Web Services（AWS）は、米ラスベガスで11月30日から年次イベント「AWS re:Invent 2026」を開催中です。 日本時間12月2日未明に開催されたCEOキーノートにおいて、同社CEOのMatt Garm...",
-        "published": "2026-12-01 20:39",
-        "source": "Publickey",
-        "icon": "JP",
-        "priority": 1,
-        "freshness": 102.53583865944445,
-        "lang": "ja",
-        "hotness": 9.9,
-        "hotness_reasons": [],
-        "easy": "「［速報］AWS、「DuckDB SQL」をAWS共通のデータ分析言語に採用。Amazon Athena、Amazon EMR、Amazon Redshiftが同じクエリ言語に」についてのニュースです。",
-        "why": "テック業界の動向を把握するために注目されています。",
-        "glossary": [],
-        "tags": [
-          "ニュース"
-        ],
-        "impact": 50,
-        "reactions": []
-      },
-      {
-        "title": "［速報］AWS、多数のDuckDBによる大規模分散処理を可能にする「DuckDB Scales」発表",
-        "url": "https://www.publickey1.jp/blog/26/awsduckdbduckdb_scales.html",
-        "summary": "Amazon Web Services（AWS）は、米ラスベガスで11月30日から年次イベント「AWS re:Invent 2026」を開催中です。 日本時間12月2日未明に開催されたCEOキーノートにおいて、AWS傘下のDuckLabs共...",
-        "published": "2026-12-01 20:36",
-        "source": "Publickey",
-        "icon": "JP",
-        "priority": 1,
-        "freshness": 102.58611643722223,
-        "lang": "ja",
-        "hotness": 9.9,
-        "hotness_reasons": [],
-        "easy": "「［速報］AWS、多数のDuckDBによる大規模分散処理を可能にする「DuckDB Scales」発表」についてのニュースです。",
-        "why": "テック業界の動向を把握するために注目されています。",
-        "glossary": [],
-        "tags": [
-          "ニュース"
-        ],
-        "impact": 50,
-        "reactions": []
       }
     ],
     "security": [
       {
-        "title": "Anthropic, OpenAI confirm flaws in cryptography securing the internet",
-        "url": "https://www.bleepingcomputer.com/news/security/anthropic-openai-confirm-flaws-in-cryptography-securing-the-internet/",
-        "summary": "Anthropic and OpenAI have disclosed that researchers at both companies independently discovered weaknesses in cryptography currently used to secure the internet. [...]",
-        "published": "2026-12-05 19:29",
+        "title": "Mixpanel discloses new security breach impacting customers",
+        "url": "https://www.bleepingcomputer.com/news/security/mixpanel-discloses-new-security-breach-impacting-customers/",
+        "summary": "Analytics platform Mixpanel has disclosed a new security incident after threat actors exploited a vulnerability in third-party software to gain unauthorized access to its systems. [...]",
+        "published": "2026-12-05 20:33",
         "source": "BleepingComputer",
         "icon": "BC",
         "priority": 1,
-        "freshness": 7.709714435277778,
+        "freshness": 30.841823854444442,
         "lang": "en",
-        "hotness": 71.9,
+        "hotness": 56.9,
         "hotness_reasons": [
-          "HN関連(944pts)",
-          "はてブ関連(13ブクマ)",
-          "クロスソース:10社"
+          "HN関連(502pts)",
+          "クロスソース:5社"
         ],
-        "easy": "「Anthropic, OpenAI confirm flaws in cryptography securing the internet」についてのニュースです。",
+        "easy": "「Mixpanel discloses new security breach impacting customers」についてのニュースです。",
         "why": "テック業界の動向を把握するために注目されています。",
         "glossary": [],
         "tags": [
@@ -1097,65 +1127,14 @@
         "source": "The Hacker News",
         "icon": "HN",
         "priority": 1,
-        "freshness": 8.98786489361111,
+        "freshness": 33.19198885111111,
         "lang": "en",
-        "hotness": 71.9,
+        "hotness": 56.9,
         "hotness_reasons": [
-          "HN関連(944pts)",
-          "はてブ関連(13ブクマ)",
-          "クロスソース:13社"
+          "HN関連(1222pts)",
+          "クロスソース:10社"
         ],
         "easy": "「OpenAI and Anthropic Confirm Internet Cryptography Weaknesses Found During AI Model Testing」についてのニュースです。",
-        "why": "テック業界の動向を把握するために注目されています。",
-        "glossary": [],
-        "tags": [
-          "ニュース"
-        ],
-        "impact": 50,
-        "reactions": []
-      },
-      {
-        "title": "Google Chrome to block ECDSA P-256 CA certs amid cryptography warnings",
-        "url": "https://www.bleepingcomputer.com/news/security/google-chrome-to-block-ecdsa-p-256-ca-certs-amid-cryptography-warnings/",
-        "summary": "Google has announced that Chrome will stop trusting digital certificates issued by certificate authorities using ECDSA P-256 keys in March 2027, as the company accelerates its transition to post-quantum cryptography. [...]",
-        "published": "2026-12-04 18:09",
-        "source": "BleepingComputer",
-        "icon": "BC",
-        "priority": 1,
-        "freshness": 33.032492213055555,
-        "lang": "en",
-        "hotness": 66.9,
-        "hotness_reasons": [
-          "HN関連(944pts)",
-          "はてブ関連(13ブクマ)",
-          "クロスソース:2社"
-        ],
-        "easy": "「Google Chrome to block ECDSA P-256 CA certs amid cryptography warnings」についてのニュースです。",
-        "why": "テック業界の動向を把握するために注目されています。",
-        "glossary": [],
-        "tags": [
-          "ニュース"
-        ],
-        "impact": 50,
-        "reactions": []
-      },
-      {
-        "title": "Pressure Mounts for PQC Migration as AI Finds Cracks in Cryptographic Armor",
-        "url": "https://www.darkreading.com/cybersecurity-operations/us-post-quantum-encryption-warning-ai-cracks-armor",
-        "summary": "US government agencies, tech companies, and cybersecurity experts warn of new weaknesses in widespread encryption standards, though the details remain unclear.",
-        "published": "2026-12-04 14:14",
-        "source": "Dark Reading",
-        "icon": "DR",
-        "priority": 1,
-        "freshness": 36.9468431475,
-        "lang": "en",
-        "hotness": 66.9,
-        "hotness_reasons": [
-          "HN関連(944pts)",
-          "はてブ関連(13ブクマ)",
-          "クロスソース:5社"
-        ],
-        "easy": "「Pressure Mounts for PQC Migration as AI Finds Cracks in Cryptographic Armor」についてのニュースです。",
         "why": "テック業界の動向を把握するために注目されています。",
         "glossary": [],
         "tags": [
@@ -1172,12 +1151,11 @@
         "source": "The Hacker News",
         "icon": "HN",
         "priority": 1,
-        "freshness": 15.916198226944445,
+        "freshness": 40.12032218444444,
         "lang": "en",
         "hotness": 56.9,
         "hotness_reasons": [
-          "HN関連(140pts)",
-          "はてブ関連(25ブクマ)",
+          "HN関連(581pts)",
           "クロスソース:9社"
         ],
         "easy": "「The State of Cybersecurity in the Age of AI」についてのニュースです。",
@@ -1190,22 +1168,45 @@
         "reactions": []
       },
       {
-        "title": "British Spy Chief Warns of AI’s ‘Catastrophic Risks’ and Cyber Disruption Ahead",
-        "url": "https://www.securityweek.com/british-spy-chief-warns-of-ais-catastrophic-risks-and-cyber-disruption-ahead/",
-        "summary": "She urged developers to open their labs and technologies to testing and keep humans involved in all key decisions.\nThe post British Spy Chief Warns of AI’s ‘Catastrophic Risks’ and Cyber Disruption Ahead appeared first on SecurityWeek.",
-        "published": "2026-12-05 18:48",
+        "title": "Who's Responsible for the AI Agents Running in Your Network?",
+        "url": "https://www.darkreading.com/vulnerabilities-threats/who-is-accountable-ai-agents-running-your-network",
+        "summary": "If no one can explain who authorized an agent, what it can change, how to stop it, and who owns the consequences, it's not ready to deploy.",
+        "published": "2026-12-04 15:00",
+        "source": "Dark Reading",
+        "icon": "DR",
+        "priority": 1,
+        "freshness": 60.40092939722222,
+        "lang": "en",
+        "hotness": 54.9,
+        "hotness_reasons": [
+          "HN関連(581pts)",
+          "クロスソース:12社"
+        ],
+        "easy": "「Who's Responsible for the AI Agents Running in Your Network?」についてのニュースです。",
+        "why": "テック業界の動向を把握するために注目されています。",
+        "glossary": [],
+        "tags": [
+          "ニュース"
+        ],
+        "impact": 50,
+        "reactions": []
+      },
+      {
+        "title": "In Other News: Exploited Veeam Bugs, AI-Assisted Linux Hacking, PLC2Shell Vulnerabilities",
+        "url": "https://www.securityweek.com/in-other-news-exploited-veeam-bugs-ai-assisted-linux-hacking-plc2shell-vulnerabilities/",
+        "summary": "Noteworthy stories that might have slipped under the radar: Nvidia chips tied to Iran satellite AI, Perplexity fends off AI attacker, OpenEMR exploitation, Gemini CLI flaw.\nThe post In Other News: Exploited Veeam Bugs, AI-Assisted Linux Hacking, PLC2Shell Vulnerabilities appeared first on SecurityWeek.",
+        "published": "2026-12-04 15:13",
         "source": "SecurityWeek",
         "icon": "SW",
         "priority": 1,
-        "freshness": 8.390202123888889,
+        "freshness": 60.169569661666664,
         "lang": "en",
-        "hotness": 54.3,
+        "hotness": 54.9,
         "hotness_reasons": [
-          "HN関連(48pts)",
-          "はてブ関連(13ブクマ)",
-          "クロスソース:3社"
+          "HN関連(814pts)",
+          "クロスソース:4社"
         ],
-        "easy": "「British Spy Chief Warns of AI’s ‘Catastrophic Risks’ and Cyber Disruption Ahead」についてのニュースです。",
+        "easy": "「In Other News: Exploited Veeam Bugs, AI-Assisted Linux Hacking, PLC2Shell Vulnerabilities」についてのニュースです。",
         "why": "テック業界の動向を把握するために注目されています。",
         "glossary": [],
         "tags": [
@@ -1215,21 +1216,45 @@
         "reactions": []
       },
       {
-        "title": "Vibe hacking: AI lowers the bar for tinkerers and attackers",
-        "url": "https://www.bleepingcomputer.com/news/security/vibe-hacking-ai-lowers-the-bar-for-tinkerers-and-attackers/",
-        "summary": "AI-assisted \"vibe hacking\" is making it easier for people to modify their devices, conduct security research, and carry out cyberattacks. Gen Digital examines how AI is lowering the technical barriers to hacking and the importance of monitoring AI agent actions before they execute. [...]",
-        "published": "2026-12-04 15:00",
+        "title": "DoorDash User Information Compromised in AI-Assisted Attack",
+        "url": "https://www.securityweek.com/doordash-user-information-compromised-in-ai-assisted-attack/",
+        "summary": "The attackers accessed names, email addresses, phone numbers, and delivery locations.\nThe post DoorDash User Information Compromised in AI-Assisted Attack appeared first on SecurityWeek.",
+        "published": "2026-12-04 11:50",
+        "source": "SecurityWeek",
+        "icon": "SW",
+        "priority": 1,
+        "freshness": 63.56456966166667,
+        "lang": "en",
+        "hotness": 54.9,
+        "hotness_reasons": [
+          "HN関連(412pts)",
+          "クロスソース:4社"
+        ],
+        "easy": "「DoorDash User Information Compromised in AI-Assisted Attack」についてのニュースです。",
+        "why": "テック業界の動向を把握するために注目されています。",
+        "glossary": [],
+        "tags": [
+          "ニュース"
+        ],
+        "impact": 50,
+        "reactions": []
+      },
+      {
+        "title": "FBI urges automated defenses against AI-powered cyberattacks",
+        "url": "https://www.bleepingcomputer.com/news/security/fbi-urges-automated-defenses-against-ai-powered-cyberattacks/",
+        "summary": "The FBI is warning that hackers are using artificial intelligence to automate cyberattacks against government agencies and private sector organizations worldwide, urging defenders to automate incident response to counter the speed of these attacks. [...]",
+        "published": "2026-12-06 17:23",
         "source": "BleepingComputer",
         "icon": "BC",
         "priority": 1,
-        "freshness": 36.19332554638889,
+        "freshness": 10.012934965555555,
         "lang": "en",
-        "hotness": 54.0,
+        "hotness": 51.3,
         "hotness_reasons": [
-          "HN関連(342pts)",
-          "クロスソース:8社"
+          "HN関連(188pts)",
+          "クロスソース:3社"
         ],
-        "easy": "「Vibe hacking: AI lowers the bar for tinkerers and attackers」についてのニュースです。",
+        "easy": "「FBI urges automated defenses against AI-powered cyberattacks」についてのニュースです。",
         "why": "テック業界の動向を把握するために注目されています。",
         "glossary": [],
         "tags": [
@@ -1239,43 +1264,21 @@
         "reactions": []
       },
       {
-        "title": "OpenAIとSalesforceが提携拡大　ChatGPTから商談更新、AIエージェント「dots」にも対応",
-        "url": "https://www.itmedia.co.jp/enterprise/articles/2612/04/news034.html",
-        "summary": "ChatGPTから、Salesforceの営業やマーケティングの業務を進められるようになった。AIエージェント「dots」に継続的な作業を任せることもできる。AIが顧客情報の更新に関わる場面で、権限外の操作を防ぐ統制はどこに置かれているのか。",
-        "published": "2026-12-03 22:00",
-        "source": "ITmedia エンタープライズ",
-        "icon": "JP",
-        "priority": 2,
-        "freshness": 53.19679442944444,
-        "lang": "ja",
-        "hotness": 31.6,
-        "hotness_reasons": [
-          "クロスソース:5社"
-        ],
-        "easy": "「OpenAIとSalesforceが提携拡大　ChatGPTから商談更新、AIエージェント「dots」にも対応」についてのニュースです。",
-        "why": "テック業界の動向を把握するために注目されています。",
-        "glossary": [],
-        "tags": [
-          "ニュース"
-        ],
-        "impact": 50,
-        "reactions": []
-      },
-      {
-        "title": "物理メディアの大勝利？ いったんは終了したBlu-rayソフトの販売、米Best Buyが再開へ【やじうまWatch】",
-        "url": "https://internet.watch.impress.co.jp/docs/yajiuma/2161915.html",
-        "summary": "米国の家電量販店Best Buyが、いったんは取り扱いを終了したBlu-rayソフトを販売再開したことが明らかになり、界隈で話題になっている。",
-        "published": "2026-12-04 03:02",
+        "title": "Google ChromeとMozilla Firefox、耐量子計算機暗号への移行加速を発表",
+        "url": "https://internet.watch.impress.co.jp/docs/news/2162365.html",
+        "summary": "Googleは12月3日（現地時間）、Google Security Blogの記事でChromeの耐量子計算機暗号（PQC：post-quantum cryptography）への移行の取り組みについて発表し、2027年3月15日以降、現在広く使われている「P-256」（secp256r1） を使用した認証局（CA）の鍵を信頼しないようにする予定を発表した。同日にMozillaも、ブログにてP-256などからの脱却に向けた対策を検討していると発表した。",
+        "published": "2026-12-07 01:27",
         "source": "INTERNET Watch",
         "icon": "JP",
         "priority": 1,
-        "freshness": 48.15993978694444,
+        "freshness": 1.939593325,
         "lang": "ja",
-        "hotness": 27.9,
+        "hotness": 47.9,
         "hotness_reasons": [
-          "クロスソース:1社"
+          "はてブ関連(6ブクマ)",
+          "クロスソース:2社"
         ],
-        "easy": "「物理メディアの大勝利？ いったんは終了したBlu-rayソフトの販売、米Best Buyが再開へ【やじうまWatch】」についてのニュースです。",
+        "easy": "「Google ChromeとMozilla Firefox、耐量子計算機暗号への移行加速を発表」についてのニュースです。",
         "why": "テック業界の動向を把握するために注目されています。",
         "glossary": [],
         "tags": [
@@ -1285,20 +1288,41 @@
         "reactions": []
       },
       {
-        "title": "Microsoft、Windowsに搭載されているIEEE 1394ドライバーを非推奨に【やじうまWatch】",
-        "url": "https://internet.watch.impress.co.jp/docs/yajiuma/2161893.html",
-        "summary": "Windowsに搭載されているIEEE 1394ドライバーが非推奨となったことが明らかになった。",
-        "published": "2026-12-04 03:01",
+        "title": "1万円以下でノートPCを10GbE化!! だけど性能はPC次第？ バッファローの有線LANアダプターの実力を動画で解説【清水理史の「イニシャルB」チャンネル】",
+        "url": "https://internet.watch.impress.co.jp/docs/column/shimizumovie/2162119.html",
+        "summary": "ノートPCを10GbE化するのに必要なUSB接続の有線LANアダプター。",
+        "published": "2026-12-07 03:00",
         "source": "INTERNET Watch",
         "icon": "JP",
         "priority": 1,
-        "freshness": 48.16438423138889,
+        "freshness": 0.40125999166666665,
+        "lang": "ja",
+        "hotness": 29.9,
+        "hotness_reasons": [
+          "はてブ関連(12ブクマ)"
+        ],
+        "easy": "「1万円以下でノートPCを10GbE化!! だけど性能はPC次第？ バッファローの有線LANアダプターの実力を動画で解説【清水理史の「イニシャルB」チャンネル】」についてのニュースです。",
+        "why": "テック業界の動向を把握するために注目されています。",
+        "glossary": [],
+        "tags": [
+          "ニュース"
+        ],
+        "impact": 50,
+        "reactions": []
+      },
+      {
+        "title": "ゼンハイザー製完全ワイヤレスイヤホンが安い！　Amazonブラックフライデー最終日　スポーツ向け完全ワイヤレスイヤホン「SPORT True Wireless」が9800円",
+        "url": "https://internet.watch.impress.co.jp/docs/shopping/2162339.html",
+        "summary": "Amazon.co.jpのビッグセール「ブラックフライデー」も本日が最終日。現在、ゼンハイザー（Sennheiser）ストアページでは、同社の各種ブランドの完全ワイヤレスイヤホンがセール価格で販売中だ。",
+        "published": "2026-12-07 03:15",
+        "source": "INTERNET Watch",
+        "icon": "JP",
+        "priority": 1,
+        "freshness": 0.15125999166666668,
         "lang": "ja",
         "hotness": 19.9,
-        "hotness_reasons": [
-          "クロスソース:1社"
-        ],
-        "easy": "「Microsoft、Windowsに搭載されているIEEE 1394ドライバーを非推奨に【やじうまWatch】」についてのニュースです。",
+        "hotness_reasons": [],
+        "easy": "「ゼンハイザー製完全ワイヤレスイヤホンが安い！　Amazonブラックフライデー最終日　スポーツ向け完全ワイヤレスイヤホン「SPORT True Wireless」が9800円」についてのニュースです。",
         "why": "テック業界の動向を把握するために注目されています。",
         "glossary": [],
         "tags": [
@@ -1310,93 +1334,21 @@
     ],
     "hardware": [
       {
-        "title": "Pebble’s $75 ring puts AI agents at your fingertips",
-        "url": "https://techcrunch.com/2026/12/05/pebbles-75-ring-puts-ai-agents-at-your-fingertips/",
-        "summary": "Pebble's Index 01 can take good notes and reminders, even if you don't use AI.",
-        "published": "2026-12-05 16:15",
-        "source": "TechCrunch HW",
-        "icon": "TC",
-        "priority": 2,
-        "freshness": 10.947070647222223,
-        "lang": "en",
-        "hotness": 49.3,
-        "hotness_reasons": [
-          "HN関連(214pts)",
-          "クロスソース:13社"
-        ],
-        "easy": "「Pebble’s $75 ring puts AI agents at your fingertips」についてのニュースです。",
-        "why": "テック業界の動向を把握するために注目されています。",
-        "glossary": [],
-        "tags": [
-          "ニュース"
-        ],
-        "impact": 50,
-        "reactions": []
-      },
-      {
-        "title": "A great new app for saving almost anything",
-        "url": "https://www.theverge.com/tech/1050578/basicclips-bookmarking-ray-gunn-installer",
-        "summary": "Hi, friends! Welcome to Installer No. 154, your guide to the best and Verge-iest stuff in the world. (If you're new here, welcome, happy Wrapped Week, and also you can read all the old editions at the Installer homepage.) This week, I've been reading about Warren Buffett and Sarah Guo and Aaron Rodgers and Blade [&#8230;]",
-        "published": "2026-12-05 13:00",
-        "source": "The Verge Tech",
-        "icon": "TV",
-        "priority": 1,
-        "freshness": 14.197059886666667,
-        "lang": "en",
-        "hotness": 47.0,
-        "hotness_reasons": [
-          "HN関連(143pts)",
-          "クロスソース:3社"
-        ],
-        "easy": "「A great new app for saving almost anything」についてのニュースです。",
-        "why": "テック業界の動向を把握するために注目されています。",
-        "glossary": [],
-        "tags": [
-          "ニュース"
-        ],
-        "impact": 50,
-        "reactions": []
-      },
-      {
-        "title": "Chamberlain is giving itself a permanent license to your data and may use it to train AI",
-        "url": "https://www.theverge.com/tech/1050757/chamberlain-garage-door-smart-home-camera-tos-terms-service-train-ai-license",
-        "summary": "Chamberlain Group, the company behind the vast majority of garage door openers in the United States through its LiftMaster, MyQ, and Chamberlain brands, seems to be giving itself the right to reach into your home and do anything it likes with what it sees. On January 6th, 2027, it's overhauling its Terms of Service to [&#8230;]",
-        "published": "2026-12-04 23:32",
-        "source": "The Verge Tech",
-        "icon": "TV",
-        "priority": 1,
-        "freshness": 27.654004331111114,
-        "lang": "en",
-        "hotness": 46.9,
-        "hotness_reasons": [
-          "はてブ関連(25ブクマ)",
-          "クロスソース:9社"
-        ],
-        "easy": "「Chamberlain is giving itself a permanent license to your data and may use it to train AI」についてのニュースです。",
-        "why": "テック業界の動向を把握するために注目されています。",
-        "glossary": [],
-        "tags": [
-          "ニュース"
-        ],
-        "impact": 50,
-        "reactions": []
-      },
-      {
-        "title": "Show HN: Post-quantum secure boot for the ESP32 and Pico 2",
-        "url": "https://github.com/microtun/microtun-boot",
-        "score": 82,
-        "comments": 28,
-        "hn_id": 50772972,
-        "published": "2026-12-05 12:50",
+        "title": "Lutnick Meddled in Nvidia Probes So Much That His Deputies Went to FBI",
+        "url": "https://newrepublic.com/post/218584/lutnick-intefered-nvidia-probes-deputies-fbi",
+        "score": 501,
+        "comments": 299,
+        "hn_id": 50787332,
+        "published": "2026-12-06 20:21",
         "source": "Hacker News",
         "icon": "HN",
         "priority": 0,
-        "hotness": 46.2,
+        "hotness": 53.2,
         "hotness_reasons": [
-          "HN:82pts",
-          "クロスソース:7社"
+          "HN:501pts(超注目)",
+          "クロスソース:1社"
         ],
-        "easy": "「Show HN: Post-quantum secure boot for the ESP32 and Pico 2」についてのニュースです。",
+        "easy": "「Lutnick Meddled in Nvidia Probes So Much That His Deputies Went to FBI」についてのニュースです。",
         "why": "テック業界の動向を把握するために注目されています。",
         "glossary": [],
         "tags": [
@@ -1405,85 +1357,78 @@
         "impact": 50,
         "reactions": [
           {
-            "user": "Tharre",
-            "text": "At least for the Pico 2 &#x2F; RP2350 this is anything but post-quantum secure. From the README:&gt; Two independent keys protect the chain: the ROM checks microtun boot against the secp256k1 key in O",
+            "user": "jjcm",
+            "text": "&gt; In all, “there were 50 or 60 investigations”So this isn&#x27;t a one off event. One thing worth noting: Lutnick previously chaired Cantor Fitzgerald, which reported 3.5 million shares of NVDA in ",
             "platform": "HN"
           },
           {
-            "user": "obnauticus",
-            "text": "Still waiting for HW roots of trust with PQ signature support to become commonly available.Unfortunately it will probably be a number of years until that hardware IP finally makes its way into low cos",
+            "user": "armchairhacker",
+            "text": "I don’t understand why anyone cares that China is getting chips. The US government doesn’t care. China releases open models and are nowhere near US capabilities.",
             "platform": "HN"
           },
           {
-            "user": "fiberniche491",
-            "text": "Post quantum signatures are huge, how much boot time does that cost on a pico",
+            "user": "jmyeet",
+            "text": "Have we forgotten who Howard Lutnick? After losing the majority of his employees at Cantor Fitzgerald at the WTC on 9&#x2F;11, he sued American Airlines, won over $100M in compensation and... largely ",
             "platform": "HN"
           }
         ]
       },
       {
-        "title": "Yo, one of the most pointless apps ever, is back",
-        "url": "https://www.theverge.com/tech/1050940/yo-social-app-back",
-        "summary": "A decade after it originally shut down, Yo is back. In 2014, one of the silliest apps ever created, Yo, debuted. It allowed you to send a \"yo\" to a friend - literally just the word \"yo\" - and then they could send one back. That was it. It eventually added some actual features, but [&#8230;]",
-        "published": "2026-12-05 20:55",
-        "source": "The Verge Tech",
-        "icon": "TV",
-        "priority": 1,
-        "freshness": 6.264559886666667,
-        "lang": "en",
-        "hotness": 44.2,
+        "title": "Project Gutenberg stuck offline after vandal turns book pages into link farm",
+        "url": "https://www.theregister.com/security/2026/12/04/project-gutenberg-stuck-offline-after-vandal-turns-book-pages-into-smut-link-farm/5314326",
+        "score": 140,
+        "comments": 45,
+        "hn_id": 50785118,
+        "published": "2026-12-06 16:32",
+        "source": "Hacker News",
+        "icon": "HN",
+        "priority": 0,
+        "hotness": 53.2,
         "hotness_reasons": [
-          "HN関連(46pts)",
-          "クロスソース:3社"
-        ],
-        "easy": "「Yo, one of the most pointless apps ever, is back」についてのニュースです。",
-        "why": "テック業界の動向を把握するために注目されています。",
-        "glossary": [],
-        "tags": [
-          "ニュース"
-        ],
-        "impact": 50,
-        "reactions": []
-      },
-      {
-        "title": "Next-gen CPU startup Nuvacore hits $2.2B valuation",
-        "url": "https://techcrunch.com/2026/11/30/next-gen-cpu-startup-nuvacore-hits-2-2b-valuation/",
-        "summary": "The eight-month-old startup raised a $200 million Series A led by Coatue.",
-        "published": "2026-11-30 14:11",
-        "source": "TechCrunch HW",
-        "icon": "TC",
-        "priority": 2,
-        "freshness": 133.00179286944444,
-        "lang": "en",
-        "hotness": 42.3,
-        "hotness_reasons": [
-          "HN関連(214pts)",
+          "HN:140pts",
           "クロスソース:2社"
         ],
-        "easy": "「Next-gen CPU startup Nuvacore hits $2.2B valuation」についてのニュースです。",
+        "easy": "「Project Gutenberg stuck offline after vandal turns book pages into link farm」についてのニュースです。",
         "why": "テック業界の動向を把握するために注目されています。",
         "glossary": [],
         "tags": [
           "ニュース"
         ],
         "impact": 50,
-        "reactions": []
+        "reactions": [
+          {
+            "user": "dublinben",
+            "text": "&quot;In the meantime, anyone hoping to get stuck into a bit of Dickens&quot; can rely on Standard EBooks who has these and many other public domain books available: https:&#x2F;&#x2F;standardebooks.o",
+            "platform": "HN"
+          },
+          {
+            "user": "thrownaway561",
+            "text": "They just came back onlinehttps:&#x2F;&#x2F;www.gutenberg.org&#x2F;",
+            "platform": "HN"
+          },
+          {
+            "user": "ghaff",
+            "text": "It seems pretty reasonable for UNC to want to go through a security checklist before bring things back online.",
+            "platform": "HN"
+          }
+        ]
       },
       {
-        "title": "Car owner uses Claude AI to correctly diagnose car problem from 2-minute audio recording",
-        "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/car-owner-uses-claude-to-diagnose-car-problem-from-2-minute-audio-recording-ai-identifies-odd-throbbing-sound-qualified-mechanic-confirms-claudes-spectrogram-analysis-diagnosis",
-        "summary": "The AI tool used audio spectrography and NVH analysis to determine what's wrong with the car.",
-        "published": "2026-12-05 12:42",
+        "title": "Steam game lets you build your own GPU from scratch",
+        "url": "https://www.tomshardware.com/video-games/pc-gaming/steam-game-lets-you-build-your-own-gpu-from-scratch-title-turns-engineering-problems-into-a-factory-simulation-while-teaching-you-about-logic",
+        "summary": "It's an engineering game, a puzzle game, a logic game, a systems optimization game, and a factory simulation game, all in one.",
+        "published": "2026-12-06 14:20",
         "source": "Tom's Hardware",
         "icon": "TH",
         "priority": 1,
-        "freshness": 14.487722741666667,
+        "freshness": 13.056997569166668,
         "lang": "en",
-        "hotness": 39.9,
+        "hotness": 49.6,
         "hotness_reasons": [
-          "クロスソース:5社"
+          "HN関連(194pts)",
+          "クロスソース:3社"
         ],
-        "easy": "「Car owner uses Claude AI to correctly diagnose car problem from 2-minute audio recording」についてのニュースです。",
+        "easy": "「Steam game lets you build your own GPU from scratch」についてのニュースです。",
         "why": "テック業界の動向を把握するために注目されています。",
         "glossary": [],
         "tags": [
@@ -1493,64 +1438,156 @@
         "reactions": []
       },
       {
-        "title": "【今すぐ読みたい！人気記事】新機能が少ないのに更新すべき？Windows 11「26H2」の中身を確かめた - PC Watch",
-        "url": "https://pc.watch.impress.co.jp/docs/topic/readitnow/2162224.html",
-        "summary": "画面下部に固定されてきたWindows 11のタスクバーが、上や左右にも置けるようになった。Microsoftは9月29日、Windows 11の最新バージョンとなる「Windows 11 2026 Update」、バージョン26H2の一般提供を開始した。OSのビルド番号は25H2の「26200」番台から「26300」番台へと更新される。何が変わるのかをチェックしてみた。",
-        "published": "2026-12-04 21:09",
+        "title": "Apple could build an App Store for AI agents",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store",
+        "summary": "We know Apple is racing to turn Siri into a fully agentic AI chatbot and is working to integrate it with third-party services. There had been speculation that those third-party extensions could get their own section of the App Store. But the latest from Bloomberg's Mark Gurman suggests the company might go further, essentially bundling [&#8230;]",
+        "published": "2026-12-06 19:11",
+        "source": "The Verge Tech",
+        "icon": "TV",
+        "priority": 1,
+        "freshness": 8.202205718333333,
+        "lang": "en",
+        "hotness": 49.6,
+        "hotness_reasons": [
+          "HN関連(154pts)",
+          "クロスソース:14社"
+        ],
+        "easy": "「Apple could build an App Store for AI agents」についてのニュースです。",
+        "why": "テック業界の動向を把握するために注目されています。",
+        "glossary": [],
+        "tags": [
+          "ニュース"
+        ],
+        "impact": 50,
+        "reactions": []
+      },
+      {
+        "title": "Wrist-mounted radar turns your forearm into a multi-finger, force-sensitive trackpad",
+        "url": "https://www.tomshardware.com/peripherals/wearable-tech/wrist-mounted-radar-turns-your-forearm-into-a-multi-finger-force-sensitive-trackpad-millimeter-wave-radar-fits-in-a-4-to-5mm-watch-bezel-achieves-over-92-percent-gesture-accuracy-after-a-4-minute-ai-calibration",
+        "summary": "A new device called the EpiPad allows users to interact with their forearms for device control.",
+        "published": "2026-12-06 14:40",
+        "source": "Tom's Hardware",
+        "icon": "TH",
+        "priority": 1,
+        "freshness": 12.735053124722223,
+        "lang": "en",
+        "hotness": 46.9,
+        "hotness_reasons": [
+          "HN関連(140pts)",
+          "クロスソース:1社"
+        ],
+        "easy": "「Wrist-mounted radar turns your forearm into a multi-finger, force-sensitive trackpad」についてのニュースです。",
+        "why": "テック業界の動向を把握するために注目されています。",
+        "glossary": [],
+        "tags": [
+          "ニュース"
+        ],
+        "impact": 50,
+        "reactions": []
+      },
+      {
+        "title": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
+        "summary": "OpenAI and Anthropic released a joint statement saying they had separately identified weaknesses in the cryptography that underlies internet security. These flaws are baked into the mathematics of our current cryptographic systems. The companies say they immediately disclosed these weaknesses to the US government and acknowledged that they were the \"frontier SI companies\" referred to [&#8230;]",
+        "published": "2026-12-05 19:49",
+        "source": "The Verge Tech",
+        "icon": "TV",
+        "priority": 1,
+        "freshness": 31.576372385,
+        "lang": "en",
+        "hotness": 46.3,
+        "hotness_reasons": [
+          "HN関連(188pts)",
+          "クロスソース:7社"
+        ],
+        "easy": "「OpenAI and Anthropic found ‘weaknesses’ in internet cryptography」についてのニュースです。",
+        "why": "テック業界の動向を把握するために注目されています。",
+        "glossary": [],
+        "tags": [
+          "ニュース"
+        ],
+        "impact": 50,
+        "reactions": []
+      },
+      {
+        "title": "The uncredited father of the CD has died",
+        "url": "https://www.theverge.com/tech/1051076/the-uncredited-father-of-the-cd-has-died",
+        "summary": "James T. Russell conceived the idea of replacing the phonograph needle with a beam of light and storing music digitally as far back as 1964. He even developed an error correction process that could go back over digitally encoded music and remove cracks and pops. Unlike CDs, his version of optical music storage would have [&#8230;]",
+        "published": "2026-12-06 18:25",
+        "source": "The Verge Tech",
+        "icon": "TV",
+        "priority": 1,
+        "freshness": 8.97776127388889,
+        "lang": "en",
+        "hotness": 42.4,
+        "hotness_reasons": [
+          "HN関連(10pts)",
+          "クロスソース:4社"
+        ],
+        "easy": "「The uncredited father of the CD has died」についてのニュースです。",
+        "why": "テック業界の動向を把握するために注目されています。",
+        "glossary": [],
+        "tags": [
+          "ニュース"
+        ],
+        "impact": 50,
+        "reactions": []
+      },
+      {
+        "title": "【本日みつけたお買い得品】HHKBやREALFORCEなどコンパクトキーボードがAmazonでセールに",
+        "url": "https://pc.watch.impress.co.jp/docs/news/todays_sales/2162385.html",
+        "summary": "Amazonは本日までブラックフライデーを実施中だ。コンパクトキーボードのPFU「HHKB Professional HYBRID Type-S」は、直近価格から3,850円引きで、3万3,000円にて購入できる。",
+        "published": "2026-12-07 01:58",
         "source": "PC Watch",
         "icon": "JP",
         "priority": 1,
-        "freshness": 30.047369942222222,
+        "freshness": 1.4328117425,
         "lang": "ja",
-        "hotness": 21.9,
-        "hotness_reasons": [
-          "クロスソース:1社"
-        ],
-        "easy": "「【今すぐ読みたい！人気記事】新機能が少ないのに更新すべき？Windows 11「26H2」の中身を確かめた - PC Watch」についてのニュースです。",
-        "why": "テック業界の動向を把握するために注目されています。",
-        "glossary": [],
-        "tags": [
-          "ニュース"
-        ],
-        "impact": 50,
-        "reactions": []
-      },
-      {
-        "title": "音声モデル「Gemini 4 Live」登場。音声出力も翻訳も待ち時間が短縮",
-        "url": "https://pc.watch.impress.co.jp/docs/news/2162008.html",
-        "summary": "Googleは、従来モデルからレイテンシを低減したリアルタイム音声モデル「Gemini 4 Live」およびリアルタイム音声翻訳モデル「Gemini 4 Live Translate」を発表した。前者はAntigravityおよびGeminiアプリで利用可能となっているほか、Google検索に順次展開中。後者はGoogle翻訳およびGoogle Meet(対象のGoogle AIサブスクリプション加入者向け)に順次展開されている。そのほか、Google AI Studioでも利用できる。",
-        "published": "2026-12-04 06:54",
-        "source": "PC Watch",
-        "icon": "JP",
-        "priority": 1,
-        "freshness": 44.29570327555555,
-        "lang": "ja",
-        "hotness": 21.9,
-        "hotness_reasons": [
-          "クロスソース:1社"
-        ],
-        "easy": "「音声モデル「Gemini 4 Live」登場。音声出力も翻訳も待ち時間が短縮」についてのニュースです。",
-        "why": "テック業界の動向を把握するために注目されています。",
-        "glossary": [],
-        "tags": [
-          "ニュース"
-        ],
-        "impact": 50,
-        "reactions": []
-      },
-      {
-        "title": "YouTubeの煽りすぎのタイトルとサムネイル画像を自動的に置き換えるブラウザ拡張機能「DeArrow」",
-        "url": "https://gigazine.net/news/20261206-dearrow/",
-        "summary": "近年のYouTube動画は視聴者の注意を引くために「クリックベイト」と呼ばれる手法が蔓延しており、やたらと誇張されたり正確さを欠いたりするタイトルやサムネイルだらけになっています。YouTube動画によく見られる「扇情的な表現」に業を煮やしたアジャイ・ラマチャンドラン氏が作ったブラウザ拡張機能が「DeArrow」です。煽情的なタイトルやサムネイルを適切なものに置き換えることができるようになります。続きを読む...",
-        "published": "2026-12-06 03:00",
-        "source": "GIGAZINE",
-        "icon": "JP",
-        "priority": 2,
-        "freshness": 0.19738363750000001,
-        "lang": "ja",
-        "hotness": 16.6,
+        "hotness": 19.9,
         "hotness_reasons": [],
-        "easy": "「YouTubeの煽りすぎのタイトルとサムネイル画像を自動的に置き換えるブラウザ拡張機能「DeArrow」」についてのニュースです。",
+        "easy": "「【本日みつけたお買い得品】HHKBやREALFORCEなどコンパクトキーボードがAmazonでセールに」についてのニュースです。",
+        "why": "テック業界の動向を把握するために注目されています。",
+        "glossary": [],
+        "tags": [
+          "ニュース"
+        ],
+        "impact": 50,
+        "reactions": []
+      },
+      {
+        "title": "国産LLMの生成が最大約2倍速に！LLM-jp-4.1向けドラフトモデル",
+        "url": "https://pc.watch.impress.co.jp/docs/news/2162361.html",
+        "summary": "国産LLMの生成が速くなる。国立情報学研究所(NII)の大規模言語モデル研究開発センター(LLMC)は12月4日、LLM「LLM-jp-4.1 Thinking」シリーズ向けに、投機的デコーディング用のドラフトモデル3種をHugging Faceで公開した。ライセンスはApache 2.0。",
+        "published": "2026-12-07 01:54",
+        "source": "PC Watch",
+        "icon": "JP",
+        "priority": 1,
+        "freshness": 1.5019784091666666,
+        "lang": "ja",
+        "hotness": 19.9,
+        "hotness_reasons": [],
+        "easy": "「国産LLMの生成が最大約2倍速に！LLM-jp-4.1向けドラフトモデル」についてのニュースです。",
+        "why": "テック業界の動向を把握するために注目されています。",
+        "glossary": [],
+        "tags": [
+          "ニュース"
+        ],
+        "impact": 50,
+        "reactions": []
+      },
+      {
+        "title": "【本日みつけたお買い得品】ソニーのワイヤレスイヤフォンが4千円引きに。ゼンハイザーは約1万9千円オフ！",
+        "url": "https://pc.watch.impress.co.jp/docs/news/todays_sales/2162371.html",
+        "summary": "Amazonは本日までブラックフライデーを実施している。ソニーのワイヤレスイヤフォン「WF-1000XM6」は、直近価格から4,000円引きで、3万6,000円にて購入可能だ。",
+        "published": "2026-12-07 01:40",
+        "source": "PC Watch",
+        "icon": "JP",
+        "priority": 1,
+        "freshness": 1.7205895202777777,
+        "lang": "ja",
+        "hotness": 19.9,
+        "hotness_reasons": [],
+        "easy": "「【本日みつけたお買い得品】ソニーのワイヤレスイヤフォンが4千円引きに。ゼンハイザーは約1万9千円オフ！」についてのニュースです。",
         "why": "テック業界の動向を把握するために注目されています。",
         "glossary": [],
         "tags": [
@@ -1562,22 +1599,21 @@
     ],
     "funding": [
       {
-        "title": "The Frontier Is Now Priced. Next Comes The Hard Part.",
-        "url": "https://news.crunchbase.com/ai/anthropic-ipo-analysis-economic-impact-pricing-ai-alexander-kardos-nyheim-thomson-reuters-safe-sign-technologies/",
-        "summary": "Capability describes what a system can do on its best day. Economic value depends on what it does every time, especially in complex settings where mistakes are expensive.",
-        "published": "2026-12-03 12:00",
+        "title": "Biotech Startup Funding Hits Highest Level In Four Years",
+        "url": "https://news.crunchbase.com/health-wellness-biotech/startup-funding-2026-ai-isomorphic-data/",
+        "summary": "Companies at the intersection of biotech and AI have raised about $15 billion this year. That’s more than double last year’s total, and the highest on record by a long shot.",
+        "published": "2026-12-04 12:00",
         "source": "Crunchbase News",
         "icon": "CB",
         "priority": 1,
-        "freshness": 63.19605104833334,
+        "freshness": 63.3914944825,
         "lang": "en",
-        "hotness": 52.0,
+        "hotness": 48.5,
         "hotness_reasons": [
-          "HN関連(143pts)",
-          "はてブ関連(13ブクマ)",
-          "クロスソース:4社"
+          "HN関連(273pts)",
+          "クロスソース:3社"
         ],
-        "easy": "「The Frontier Is Now Priced. Next Comes The Hard Part.」についてのニュースです。",
+        "easy": "「Biotech Startup Funding Hits Highest Level In Four Years」についてのニュースです。",
         "why": "テック業界の動向を把握するために注目されています。",
         "glossary": [],
         "tags": [
@@ -1587,21 +1623,20 @@
         "reactions": []
       },
       {
-        "title": "Biotech Startup Funding Hits Highest Level In Four Years",
-        "url": "https://news.crunchbase.com/health-wellness-biotech/startup-funding-2026-ai-isomorphic-data/",
-        "summary": "Companies at the intersection of biotech and AI have raised about $15 billion this year. That’s more than double last year’s total, and the highest on record by a long shot.",
-        "published": "2026-12-04 12:00",
-        "source": "Crunchbase News",
-        "icon": "CB",
-        "priority": 1,
-        "freshness": 39.18660660388889,
+        "title": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
+        "url": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
+        "summary": "Anything is recommending that its app-building customers migrate to rival Replit.",
+        "published": "2026-12-06 21:42",
+        "source": "TechCrunch Startups",
+        "icon": "TC",
+        "priority": 2,
+        "freshness": 5.688749726111111,
         "lang": "en",
-        "hotness": 46.9,
+        "hotness": 41.6,
         "hotness_reasons": [
-          "はてブ関連(13ブクマ)",
-          "クロスソース:3社"
+          "クロスソース:4社"
         ],
-        "easy": "「Biotech Startup Funding Hits Highest Level In Four Years」についてのニュースです。",
+        "easy": "「Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation」についてのニュースです。",
         "why": "テック業界の動向を把握するために注目されています。",
         "glossary": [],
         "tags": [
@@ -1618,11 +1653,11 @@
         "source": "TechCrunch VC",
         "icon": "TC",
         "priority": 1,
-        "freshness": 50.54850544138889,
+        "freshness": 74.75339388555557,
         "lang": "en",
-        "hotness": 41.9,
+        "hotness": 41.0,
         "hotness_reasons": [
-          "HN関連(140pts)",
+          "HN関連(122pts)",
           "クロスソース:4社"
         ],
         "easy": "「T. Rowe Price raises $880M for late-stage startups」についてのニュースです。",
@@ -1635,21 +1670,92 @@
         "reactions": []
       },
       {
-        "title": "Vibe-coding startups look to advertising for growth, but spam risks loom",
-        "url": "https://techcrunch.com/2026/12/03/vibe-coding-startups-look-to-advertising-for-growth-but-spam-risks-loom/",
-        "summary": "Google-backed Emergent and Silicon Valley startup Replit are integrating Google Ads into their AI coding platforms to help users attract customers.",
-        "published": "2026-12-03 22:22",
+        "title": "Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’",
+        "url": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/",
+        "summary": "Even Pangram CEO Max Spero thinks that it’s a mistake to treat the startup’s AI detection tool as “infallible.”",
+        "published": "2026-12-06 16:32",
         "source": "TechCrunch Startups",
         "icon": "TC",
         "priority": 2,
-        "freshness": 52.82026840361111,
+        "freshness": 10.859027503888889,
         "lang": "en",
-        "hotness": 41.6,
+        "hotness": 38.6,
         "hotness_reasons": [
-          "はてブ関連(13ブクマ)",
-          "クロスソース:5社"
+          "クロスソース:2社"
         ],
-        "easy": "「Vibe-coding startups look to advertising for growth, but spam risks loom」についてのニュースです。",
+        "easy": "「Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’」についてのニュースです。",
+        "why": "テック業界の動向を把握するために注目されています。",
+        "glossary": [],
+        "tags": [
+          "ニュース"
+        ],
+        "impact": 50,
+        "reactions": []
+      },
+      {
+        "title": "Why European Founders Should Go To Silicon Valley Early",
+        "url": "https://news.crunchbase.com/startups/why-european-founders-should-go-to-silicon-valley-early/",
+        "summary": "Silicon Valley's best investors have decided they can back Europe from California. What does that mean for European founders?",
+        "published": "2026-12-04 12:00",
+        "source": "Crunchbase News",
+        "icon": "CB",
+        "priority": 1,
+        "freshness": 63.39843892694444,
+        "lang": "en",
+        "hotness": 37.0,
+        "hotness_reasons": [
+          "HN関連(43pts)",
+          "クロスソース:4社"
+        ],
+        "easy": "「Why European Founders Should Go To Silicon Valley Early」についてのニュースです。",
+        "why": "テック業界の動向を把握するために注目されています。",
+        "glossary": [],
+        "tags": [
+          "ニュース"
+        ],
+        "impact": 50,
+        "reactions": []
+      },
+      {
+        "title": "The Frontier Is Now Priced. Next Comes The Hard Part.",
+        "url": "https://news.crunchbase.com/ai/anthropic-ipo-analysis-economic-impact-pricing-ai-alexander-kardos-nyheim-thomson-reuters-safe-sign-technologies/",
+        "summary": "Capability describes what a system can do on its best day. Economic value depends on what it does every time, especially in complex settings where mistakes are expensive.",
+        "published": "2026-12-03 12:00",
+        "source": "Crunchbase News",
+        "icon": "CB",
+        "priority": 1,
+        "freshness": 87.40093892694445,
+        "lang": "en",
+        "hotness": 36.8,
+        "hotness_reasons": [
+          "HN関連(38pts)",
+          "クロスソース:3社"
+        ],
+        "easy": "「The Frontier Is Now Priced. Next Comes The Hard Part.」についてのニュースです。",
+        "why": "テック業界の動向を把握するために注目されています。",
+        "glossary": [],
+        "tags": [
+          "ニュース"
+        ],
+        "impact": 50,
+        "reactions": []
+      },
+      {
+        "title": "India gives global startup investors a clearer tax playbook after Tiger Global setback",
+        "url": "https://techcrunch.com/2026/12/04/india-gives-global-startup-investors-a-clearer-tax-playbook-after-tiger-global-setback/",
+        "summary": "Months of industry lobbying have led to clarity on how overseas investors claim tax treaty benefits in India.",
+        "published": "2026-12-04 20:51",
+        "source": "TechCrunch VC",
+        "icon": "TC",
+        "priority": 1,
+        "freshness": 54.55061610777778,
+        "lang": "en",
+        "hotness": 35.2,
+        "hotness_reasons": [
+          "HN関連(7pts)",
+          "クロスソース:2社"
+        ],
+        "easy": "「India gives global startup investors a clearer tax playbook after Tiger Global setback」についてのニュースです。",
         "why": "テック業界の動向を把握するために注目されています。",
         "glossary": [],
         "tags": [
@@ -1666,37 +1772,13 @@
         "source": "TechCrunch VC",
         "icon": "TC",
         "priority": 1,
-        "freshness": 108.85017210805556,
+        "freshness": 133.05506055222222,
         "lang": "en",
-        "hotness": 39.0,
+        "hotness": 34.9,
         "hotness_reasons": [
-          "HN関連(82pts)",
           "クロスソース:4社"
         ],
         "easy": "「Khosla Ventures files to raise more than $6B across three new funds」についてのニュースです。",
-        "why": "テック業界の動向を把握するために注目されています。",
-        "glossary": [],
-        "tags": [
-          "ニュース"
-        ],
-        "impact": 50,
-        "reactions": []
-      },
-      {
-        "title": "The Week’s 10 Biggest Funding Rounds: Pair Of $3B AI Megadeals Lead Busy Lineup",
-        "url": "https://news.crunchbase.com/venture/biggest-startup-rounds-cognition-baseten/",
-        "summary": "This week brought a bevy of ultra-large funding rounds, primarily for startups with an AI bent.",
-        "published": "2026-12-04 18:40",
-        "source": "Crunchbase News",
-        "icon": "CB",
-        "priority": 1,
-        "freshness": 32.530495492777774,
-        "lang": "en",
-        "hotness": 36.9,
-        "hotness_reasons": [
-          "クロスソース:6社"
-        ],
-        "easy": "「The Week’s 10 Biggest Funding Rounds: Pair Of $3B AI Megadeals Lead Busy Lineup」についてのニュースです。",
         "why": "テック業界の動向を把握するために注目されています。",
         "glossary": [],
         "tags": [
@@ -1713,11 +1795,11 @@
         "source": "TechCrunch VC",
         "icon": "TC",
         "priority": 1,
-        "freshness": 115.19739433027777,
+        "freshness": 139.40228277444444,
         "lang": "en",
         "hotness": 34.9,
         "hotness_reasons": [
-          "クロスソース:8社"
+          "クロスソース:7社"
         ],
         "easy": "「AI rollup startup Aries Global lands $500M in nondilutive funding from General Catalyst」についてのニュースです。",
         "why": "テック業界の動向を把握するために注目されています。",
@@ -1729,66 +1811,20 @@
         "reactions": []
       },
       {
-        "title": "Africa’s LoftyInc Capital closes $60M fund to back early-stage startups",
-        "url": "https://techcrunch.com/2026/11/30/africas-loftyinc-capital-announces-60m-fund-to-back-companies-across-the-continent/",
-        "summary": "Since its founding in 2017, LofyInc Capital has backed more than 150 companies across 15 African markets, including Kenya, Nigeria, and South Africa.",
-        "published": "2026-12-01 06:00",
-        "source": "TechCrunch VC",
-        "icon": "TC",
-        "priority": 1,
-        "freshness": 117.19739433027777,
-        "lang": "en",
-        "hotness": 34.9,
-        "hotness_reasons": [
-          "クロスソース:2社"
-        ],
-        "easy": "「Africa’s LoftyInc Capital closes $60M fund to back early-stage startups」についてのニュースです。",
-        "why": "テック業界の動向を把握するために注目されています。",
-        "glossary": [],
-        "tags": [
-          "ニュース"
-        ],
-        "impact": 50,
-        "reactions": []
-      },
-      {
-        "title": "Exclusive: Brazil’s Fly Media Raises $10M To Bring Its Animated Characters To The U.S.",
-        "url": "https://news.crunchbase.com/media-entertainment/fly-media-brazil-malu-sinistra-ai-youtube-influencers/",
-        "summary": "Malu Sinistra’s bid to become Brazil’s biggest influencer began in a series of short videos. Her animated soap opera now runs for half an hour or more each week on YouTube, and fans ask about her clothes and her life, according to Fly Media co-founder and CEO Victor “Eagle” Trindade. Malu is one of several [&#8230;]",
-        "published": "2026-12-03 14:30",
+        "title": "The Week’s 10 Biggest Funding Rounds: Pair Of $3B AI Megadeals Lead Busy Lineup",
+        "url": "https://news.crunchbase.com/venture/biggest-startup-rounds-cognition-baseten/",
+        "summary": "This week brought a bevy of ultra-large funding rounds, primarily for startups with an AI bent.",
+        "published": "2026-12-04 18:40",
         "source": "Crunchbase News",
         "icon": "CB",
         "priority": 1,
-        "freshness": 60.68327327055556,
+        "freshness": 56.73538337138889,
         "lang": "en",
         "hotness": 34.9,
         "hotness_reasons": [
-          "クロスソース:3社"
+          "クロスソース:6社"
         ],
-        "easy": "「Exclusive: Brazil’s Fly Media Raises $10M To Bring Its Animated Characters To The U.S.」についてのニュースです。",
-        "why": "テック業界の動向を把握するために注目されています。",
-        "glossary": [],
-        "tags": [
-          "ニュース"
-        ],
-        "impact": 50,
-        "reactions": []
-      },
-      {
-        "title": "11 Companies Raised More Than Half Of November’s $50B In Startup Funding",
-        "url": "https://news.crunchbase.com/venture/november-2026-global-startup-funding-anthropic-ipo-numbers/",
-        "summary": "Global venture funding rose 18% year over year to $50 billion in November, Crunchbase data shows. More than half of that money went to just 11 AI-related companies, each of which raised at least $500 million after already raising capital earlier this year. While the month&#8217;s biggest deal — Anthropic’s record-setting IPO — happened outside the [&#8230;]",
-        "published": "2026-12-03 12:00",
-        "source": "Crunchbase News",
-        "icon": "CB",
-        "priority": 1,
-        "freshness": 63.18855104833334,
-        "lang": "en",
-        "hotness": 34.9,
-        "hotness_reasons": [
-          "クロスソース:4社"
-        ],
-        "easy": "「11 Companies Raised More Than Half Of November’s $50B In Startup Funding」についてのニュースです。",
+        "easy": "「The Week’s 10 Biggest Funding Rounds: Pair Of $3B AI Megadeals Lead Busy Lineup」についてのニュースです。",
         "why": "テック業界の動向を把握するために注目されています。",
         "glossary": [],
         "tags": [
@@ -1801,33 +1837,32 @@
   },
   "hn_top": [
     {
-      "title": "Owls in Towels",
-      "url": "https://owlsintowels.org/",
-      "score": 173,
-      "comments": 18,
-      "hn_id": 50761662,
-      "published": "2026-12-04 14:55",
+      "title": "Anonymous Lean proof of resolution of singularities",
+      "url": "https://www.math.ias.edu/~bhatt/resolutions/index.html",
+      "score": 88,
+      "comments": 23,
+      "hn_id": 50790089,
+      "published": "2026-12-07 01:58",
       "source": "Hacker News",
       "icon": "HN",
       "priority": 0
     },
     {
-      "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
-      "url": "https://www.anthropic.com/news/joint-statement-cryptography",
-      "score": 944,
-      "comments": 678,
-      "hn_id": 50775641,
-      "published": "2026-12-05 17:22",
+      "title": "Making open-source models reliable research assistants for mathematicians",
+      "url": "https://hy.tencent.ai/research/hymath?langVersion=en",
+      "score": 814,
+      "comments": 296,
+      "hn_id": 50784883,
+      "published": "2026-12-06 16:04",
       "source": "Hacker News",
       "icon": "HN",
       "priority": 0,
-      "hotness": 78.2,
+      "hotness": 68.2,
       "hotness_reasons": [
-        "HN:944pts(超注目)",
-        "はてブ関連(13ブクマ)",
-        "クロスソース:11社"
+        "HN:814pts(超注目)",
+        "クロスソース:7社"
       ],
-      "easy": "「Joint statement from Anthropic and OpenAI on recent advances in cryptography」についてのニュースです。",
+      "easy": "「Making open-source models reliable research assistants for mathematicians」についてのニュースです。",
       "why": "テック業界の動向を把握するために注目されています。",
       "glossary": [],
       "tags": [
@@ -1836,135 +1871,209 @@
       "impact": 50,
       "reactions": [
         {
-          "user": "ollin",
-          "text": "Related, the most promising hypothesis for what was discovered https:&#x2F;&#x2F;www.johndcook.com&#x2F;blog&#x2F;2026&#x2F;12&#x2F;05&#x2F;dlp-attack&#x2F;&gt; At first there were vague posts saying ",
+          "user": "lsb",
+          "text": "What&#x27;s most impressive is that they&#x27;re only a 35 on the Artificial Analysis Intelligence index, and some of the models that they compare themselves to are triple the size (hy4 is 800b parame",
           "platform": "HN"
         },
         {
-          "user": "bawolff",
-          "text": "I still think this secrecy cannot be justified.Both companies independently found this. Presumably anybody with the same resources and the current public info could also find this.The break is apparen",
+          "user": "albert_e",
+          "text": "Since there is some confusion about whether 65 is the total number of problems solved or just the age (in years) of one problem solved ...&gt; A total of 65 open mathematical problems were solved by T",
           "platform": "HN"
         },
         {
-          "user": "GrantMoyer",
-          "text": "These two adjacent sentences seem at odds:&gt; As the Turing Award-winning cryptographer Shafi Goldwasser wrote this week, slowing legitimate research will not prevent adversaries from making similar ",
+          "user": "buildbot",
+          "text": "Interestingly, it looks like Hy4-Flash is extremely good at lean as well - I have been running AutoFormBench[1,2], a Lean formalization benchmark on some locally hosted and cloud models. On the same s",
           "platform": "HN"
         }
       ]
     },
     {
-      "title": "The bitter lesson for agent memory",
-      "url": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
-      "score": 140,
-      "comments": 43,
-      "hn_id": 50779419,
-      "published": "2026-12-06 00:06",
+      "title": "Open source firmware for MediaTek MT7601U USB WiFi cards",
+      "url": "https://github.com/matu6968/open-mt7601u-fw",
+      "score": 122,
+      "comments": 33,
+      "hn_id": 50788025,
+      "published": "2026-12-06 21:33",
+      "source": "Hacker News",
+      "icon": "HN",
+      "priority": 0
+    },
+    {
+      "title": "NSA weighing restrictions on AI-powered cryptography work",
+      "url": "https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/",
+      "score": 188,
+      "comments": 163,
+      "hn_id": 50787397,
+      "published": "2026-12-06 20:29",
       "source": "Hacker News",
       "icon": "HN",
       "priority": 0,
       "hotness": 53.2,
       "hotness_reasons": [
-        "HN:140pts",
-        "クロスソース:8社"
+        "HN:188pts",
+        "クロスソース:10社"
+      ],
+      "easy": "「NSA weighing restrictions on AI-powered cryptography work」についてのニュースです。",
+      "why": "テック業界の動向を把握するために注目されています。",
+      "glossary": [],
+      "tags": [
+        "ニュース"
+      ],
+      "impact": 50,
+      "reactions": [
+        {
+          "user": "ComplexSystems",
+          "text": "I don&#x27;t even know what to make of this.On the one hand, it reminds me of the ban on encryption we had in the 90s.On the other hand, I&#x27;m increasingly feeling like encryption may simply just b",
+          "platform": "HN"
+        },
+        {
+          "user": "dantillberg",
+          "text": "This move suggests to me that NSA believes that there exist major classical cryptanalytical weakness in popular cryptographic schemes, either beyond or more broadly applicable than eg the n^1&#x2F;3 a",
+          "platform": "HN"
+        },
+        {
+          "user": "davesque",
+          "text": "This was a concern I had when I heard that frontier labs were working with the NSA. My thinking was that this might lead the government to fear frontier labs and to imagine that they might be justifie",
+          "platform": "HN"
+        }
       ]
     },
     {
-      "title": "Linux 7.3 on a stock 4 MB Macintosh Plus",
-      "url": "https://github.com/ActionRetro/nugget-linux",
-      "score": 63,
-      "comments": 16,
-      "hn_id": 50779630,
-      "published": "2026-12-06 00:37",
+      "title": "Cracking the cryptogram in a Zürich law firm's window",
+      "url": "https://www.dogatekin.com/blog/zurich-cryptogram/",
+      "score": 448,
+      "comments": 75,
+      "hn_id": 50785014,
+      "published": "2026-12-06 16:20",
       "source": "Hacker News",
       "icon": "HN",
       "priority": 0
     },
     {
-      "title": "OpenBridge, a modern standard for industrial UIs",
-      "url": "https://www.openbridge.no",
-      "score": 214,
-      "comments": 37,
-      "hn_id": 50778049,
-      "published": "2026-12-05 21:31",
-      "source": "Hacker News",
-      "icon": "HN",
-      "priority": 0
-    },
-    {
-      "title": "I gave Claude a $100 drone and some instructions",
-      "url": "https://oleksgorpynich.com/blog/claude-drone",
-      "score": 48,
-      "comments": 10,
-      "hn_id": 50778976,
-      "published": "2026-12-05 23:13",
+      "title": "I randomly started caring about coconut water",
+      "url": "https://natewooding.com/blog/how-i-randomly-started-caring-about-coconut-water.html",
+      "score": 359,
+      "comments": 232,
+      "hn_id": 50716851,
+      "published": "2026-12-01 16:14",
       "source": "Hacker News",
       "icon": "HN",
       "priority": 0,
-      "hotness": 38.2,
+      "hotness": 56.2,
       "hotness_reasons": [
-        "クロスソース:4社"
+        "HN:359pts(注目)",
+        "クロスソース:2社"
+      ],
+      "easy": "「I randomly started caring about coconut water」についてのニュースです。",
+      "why": "テック業界の動向を把握するために注目されています。",
+      "glossary": [],
+      "tags": [
+        "ニュース"
+      ],
+      "impact": 50,
+      "reactions": [
+        {
+          "user": "saturn8601",
+          "text": "I miss &quot;CocoZona&quot; It was Arizona Beverage Company&#x27;s attempt to enter this market. It evokes memories of summer 2011: some of the most carefree times in my life. I finally stopped screwi",
+          "platform": "HN"
+        },
+        {
+          "user": "bordercontrol",
+          "text": "I am happy for OP, but it&#x27;s so weird for me to see this, as I care a lot about coconuts too, but fresh ones. I&#x27;ve been living in the Asia-Pacific region for years now, and I always buy fresh",
+          "platform": "HN"
+        },
+        {
+          "user": "manmal",
+          "text": "Fun fact, coconut water is one of the very few relevant sources of queuine (unpasteurized is best):&gt; Because queuine is necessary for healthy cellular function in animals, but is produced exclusive",
+          "platform": "HN"
+        }
       ]
     },
     {
-      "title": "Open Music Theory",
-      "url": "https://viva.pressbooks.pub/openmusictheory/",
-      "score": 25,
+      "title": "The Arraylist That Never Moves",
+      "url": "https://shkhuz.github.io/blog/the-arraylist-that-never-moves.html",
+      "score": 10,
+      "comments": 1,
+      "hn_id": 50758346,
+      "published": "2026-12-04 09:11",
+      "source": "Hacker News",
+      "icon": "HN",
+      "priority": 0
+    },
+    {
+      "title": "LLM UI smells and how to avoid them",
+      "url": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
+      "score": 797,
+      "comments": 286,
+      "hn_id": 50783703,
+      "published": "2026-12-06 13:36",
+      "source": "Hacker News",
+      "icon": "HN",
+      "priority": 0,
+      "hotness": 68.2,
+      "hotness_reasons": [
+        "HN:797pts(超注目)",
+        "クロスソース:3社"
+      ],
+      "easy": "「LLM UI smells and how to avoid them」についてのニュースです。",
+      "why": "テック業界の動向を把握するために注目されています。",
+      "glossary": [],
+      "tags": [
+        "ニュース"
+      ],
+      "impact": 50,
+      "reactions": [
+        {
+          "user": "taylorfinley",
+          "text": "&quot;Author&quot; here. I didn&#x27;t submit this to HN and never intended it to be shared on the front page. Certainly not how I would write anything I was trying to share broadly. This is intended ",
+          "platform": "HN"
+        },
+        {
+          "user": "sunrunner",
+          "text": "&gt; The exact same sickness has infected AI-generated software.I&#x27;m not sure that AI is the only cause of this, even if it is exacerbating the trend. Apple have been doing this presumably from hu",
+          "platform": "HN"
+        },
+        {
+          "user": "bonplan23",
+          "text": "I always imagined it like this: If you prompt an agent to &quot;build me good and professional looking thing x&quot; you basically get the most average thing that matches that description. Essentially",
+          "platform": "HN"
+        }
+      ]
+    },
+    {
+      "title": "Show HN: German Enigma Machine Walkthrough",
+      "url": "https://raemond.com/enigma/",
+      "score": 87,
+      "comments": 8,
+      "hn_id": 50788058,
+      "published": "2026-12-06 21:36",
+      "source": "Hacker News",
+      "icon": "HN",
+      "priority": 0
+    },
+    {
+      "title": "A Wave of Data Leaks in Japan Comes from a Single Marketing Tool",
+      "url": "https://unseen-japan.com/karte-data-leak-japan-banks/",
+      "score": 43,
       "comments": 6,
-      "hn_id": 50780145,
-      "published": "2026-12-06 02:03",
+      "hn_id": 50788834,
+      "published": "2026-12-06 22:59",
       "source": "Hacker News",
       "icon": "HN",
       "priority": 0
-    },
-    {
-      "title": "Your Attention Costs $100k",
-      "url": "https://tornikeo.com/your-attention-costs-100k/",
-      "score": 1065,
-      "comments": 451,
-      "hn_id": 50772169,
-      "published": "2026-12-05 10:41",
-      "source": "Hacker News",
-      "icon": "HN",
-      "priority": 0
-    },
-    {
-      "title": "NSF – Accelerated Bachelor's to PhD (AccelPhD)",
-      "url": "https://www.nsf.gov/funding/opportunities/accelphd-accelerated-bachelors-phd",
-      "score": 13,
-      "comments": 5,
-      "hn_id": 50780292,
-      "published": "2026-12-06 02:29",
-      "source": "Hacker News",
-      "icon": "HN",
-      "priority": 0
-    },
-    {
-      "title": "Show HN: Bebox – back end in a box, inside a single process",
-      "url": "https://bebox.run",
-      "score": 8,
-      "comments": 0,
-      "hn_id": 50780266,
-      "published": "2026-12-06 02:25",
-      "source": "Hacker News",
-      "icon": "HN",
-      "priority": 0,
-      "hotness": 23.2,
-      "hotness_reasons": [
-        "クロスソース:1社"
-      ]
     }
   ],
   "breaking": [
     {
-      "text": "「Joint statement from Anthropic and OpenAI on recent advances in cryptography」についてのニュースです。",
+      "text": "「Making open-source models reliable research assistants for mathematicians」についてのニュースです。",
       "level": "orange"
     },
     {
-      "text": "「Anthropic is not living up to its ideals」についてのニュースです。",
+      "text": "「LLM UI smells and how to avoid them」についてのニュースです。",
       "level": "orange"
     },
     {
-      "text": "「OpenAI and Anthropic found ‘weaknesses’ in internet cryptography」についてのニュースです。",
+      "text": "「The bitter lesson for agent memory」についてのニュースです。",
       "level": "orange"
     }
   ]
